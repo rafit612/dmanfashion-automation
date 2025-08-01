@@ -1,0 +1,259 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>D-man Fashion Sequential Automation Report</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #f5f7fa; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 20px; }
+        .header { background: linear-gradient(135deg, #28a745 0%, #20c997 100%); color: white; text-align: center; padding: 40px 20px; border-radius: 10px; margin-bottom: 30px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        .header h1 { font-size: 2.5em; margin-bottom: 10px; }
+        .header p { font-size: 1.2em; opacity: 0.9; }
+        .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; margin-bottom: 30px; }
+        .stat-card { background: white; padding: 25px; border-radius: 10px; text-align: center; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        .stat-card h3 { font-size: 2em; margin-bottom: 10px; }
+        .stat-card p { color: #666; font-size: 1.1em; }
+        .success { color: #28a745; }
+        .danger { color: #dc3545; }
+        .info { color: #17a2b8; }
+        .warning { color: #ffc107; }
+        .progress-bar { width: 100%; height: 20px; background: #e9ecef; border-radius: 10px; overflow: hidden; margin: 10px 0; }
+        .progress-fill { height: 100%; background: linear-gradient(90deg, #28a745, #20c997); transition: width 0.3s ease; }
+        .execution-mode { background: #e7f3ff; border: 2px solid #007bff; border-radius: 10px; padding: 20px; margin: 20px 0; text-align: center; }
+        .execution-mode h3 { color: #007bff; margin-bottom: 10px; }
+        .retry-section { background: white; border-radius: 10px; padding: 30px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); margin-top: 20px; }
+        .retry-badge { background: #fff3cd; color: #856404; padding: 5px 15px; border-radius: 20px; font-size: 0.9em; display: inline-block; margin: 5px; }
+        .status-success { background: #d4edda; color: #155724; padding: 5px 15px; border-radius: 20px; }
+        .status-failed { background: #f8d7da; color: #721c24; padding: 5px 15px; border-radius: 20px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🔄 D-man Fashion Sequential Automation Report</h1>
+            <p>Sequential E-commerce Testing Results</p>
+        </div>
+        
+        <div class="execution-mode">
+            <h3>📊 Sequential Execution Mode</h3>
+            <p>Tests executed one after another for reliable results</p>
+        </div>
+        
+        <div class="stats">
+            <div class="stat-card">
+                <h3 class="info">20</h3>
+                <p>Total Tests</p>
+            </div>
+            <div class="stat-card">
+                <h3 class="success">0</h3>
+                <p>Passed</p>
+            </div>
+            <div class="stat-card">
+                <h3 class="danger">20</h3>
+                <p>Failed</p>
+            </div>
+            <div class="stat-card">
+                <h3 class="warning">0.00%</h3>
+                <p>Success Rate</p>
+            </div>
+        </div>
+        
+        <div class="stats">
+            <div class="stat-card">
+                <h3 class="info">78.88s</h3>
+                <p>Total Duration</p>
+            </div>
+            <div class="stat-card">
+                <h3 class="info">Sequential</h3>
+                <p>Execution Mode</p>
+            </div>
+            <div class="stat-card">
+                <h3 class="info">2025-08-01 17:10:19</h3>
+                <p>Start Time</p>
+            </div>
+            <div class="stat-card">
+                <h3 class="info">2025-08-01 17:11:38</h3>
+                <p>End Time</p>
+            </div>
+        </div>
+        
+        <div class="progress-bar">
+            <div class="progress-fill" style="width: 0.00%"></div>
+        </div>
+        
+        
+        <div class="retry-section">
+            <h2>🔄 Retry Results</h2>
+            <p>The following failed tests were automatically retried:</p>
+            <div style="margin-top: 15px;">
+                
+                <div style="margin: 10px 0;">
+                    <span class="retry-badge">RETRY-1</span>
+                    
+                    <span class="status-failed">❌ RETRY FAILED</span>
+                    
+                </div>
+                
+                <div style="margin: 10px 0;">
+                    <span class="retry-badge">RETRY-2</span>
+                    
+                    <span class="status-failed">❌ RETRY FAILED</span>
+                    
+                </div>
+                
+                <div style="margin: 10px 0;">
+                    <span class="retry-badge">RETRY-3</span>
+                    
+                    <span class="status-failed">❌ RETRY FAILED</span>
+                    
+                </div>
+                
+                <div style="margin: 10px 0;">
+                    <span class="retry-badge">RETRY-4</span>
+                    
+                    <span class="status-failed">❌ RETRY FAILED</span>
+                    
+                </div>
+                
+                <div style="margin: 10px 0;">
+                    <span class="retry-badge">RETRY-5</span>
+                    
+                    <span class="status-failed">❌ RETRY FAILED</span>
+                    
+                </div>
+                
+                <div style="margin: 10px 0;">
+                    <span class="retry-badge">RETRY-6</span>
+                    
+                    <span class="status-failed">❌ RETRY FAILED</span>
+                    
+                </div>
+                
+                <div style="margin: 10px 0;">
+                    <span class="retry-badge">RETRY-7</span>
+                    
+                    <span class="status-failed">❌ RETRY FAILED</span>
+                    
+                </div>
+                
+                <div style="margin: 10px 0;">
+                    <span class="retry-badge">RETRY-8</span>
+                    
+                    <span class="status-failed">❌ RETRY FAILED</span>
+                    
+                </div>
+                
+                <div style="margin: 10px 0;">
+                    <span class="retry-badge">RETRY-9</span>
+                    
+                    <span class="status-failed">❌ RETRY FAILED</span>
+                    
+                </div>
+                
+                <div style="margin: 10px 0;">
+                    <span class="retry-badge">RETRY-10</span>
+                    
+                    <span class="status-failed">❌ RETRY FAILED</span>
+                    
+                </div>
+                
+                <div style="margin: 10px 0;">
+                    <span class="retry-badge">RETRY-11</span>
+                    
+                    <span class="status-failed">❌ RETRY FAILED</span>
+                    
+                </div>
+                
+                <div style="margin: 10px 0;">
+                    <span class="retry-badge">RETRY-12</span>
+                    
+                    <span class="status-failed">❌ RETRY FAILED</span>
+                    
+                </div>
+                
+                <div style="margin: 10px 0;">
+                    <span class="retry-badge">RETRY-13</span>
+                    
+                    <span class="status-failed">❌ RETRY FAILED</span>
+                    
+                </div>
+                
+                <div style="margin: 10px 0;">
+                    <span class="retry-badge">RETRY-14</span>
+                    
+                    <span class="status-failed">❌ RETRY FAILED</span>
+                    
+                </div>
+                
+                <div style="margin: 10px 0;">
+                    <span class="retry-badge">RETRY-15</span>
+                    
+                    <span class="status-failed">❌ RETRY FAILED</span>
+                    
+                </div>
+                
+                <div style="margin: 10px 0;">
+                    <span class="retry-badge">RETRY-16</span>
+                    
+                    <span class="status-failed">❌ RETRY FAILED</span>
+                    
+                </div>
+                
+                <div style="margin: 10px 0;">
+                    <span class="retry-badge">RETRY-17</span>
+                    
+                    <span class="status-failed">❌ RETRY FAILED</span>
+                    
+                </div>
+                
+                <div style="margin: 10px 0;">
+                    <span class="retry-badge">RETRY-18</span>
+                    
+                    <span class="status-failed">❌ RETRY FAILED</span>
+                    
+                </div>
+                
+                <div style="margin: 10px 0;">
+                    <span class="retry-badge">RETRY-19</span>
+                    
+                    <span class="status-failed">❌ RETRY FAILED</span>
+                    
+                </div>
+                
+                <div style="margin: 10px 0;">
+                    <span class="retry-badge">RETRY-20</span>
+                    
+                    <span class="status-failed">❌ RETRY FAILED</span>
+                    
+                </div>
+                
+            </div>
+        </div>
+        
+        
+        <div class="retry-section">
+            <h2>📈 Execution Summary</h2>
+            <ul style="list-style: none; padding: 0;">
+                <li style="margin: 10px 0; padding: 10px; background: #f8f9fa; border-radius: 5px;">
+                    ✅ <strong>0</strong> tests completed successfully
+                </li>
+                <li style="margin: 10px 0; padding: 10px; background: #f8f9fa; border-radius: 5px;">
+                    ❌ <strong>20</strong> tests failed initially
+                </li>
+                
+                <li style="margin: 10px 0; padding: 10px; background: #f8f9fa; border-radius: 5px;">
+                    🔄 <strong>20</strong> tests were retried
+                </li>
+                
+                <li style="margin: 10px 0; padding: 10px; background: #e7f3ff; border-radius: 5px;">
+                    📊 Overall success rate: <strong>0.00%</strong>
+                </li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
+            

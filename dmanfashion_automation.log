@@ -1,0 +1,4135 @@
+2025-08-01 14:45:08,996 - INFO - Chrome driver initialized successfully
+2025-08-01 14:45:08,997 - INFO - Starting full automation test
+2025-08-01 14:45:08,998 - INFO - Navigating to homepage
+2025-08-01 14:45:11,532 - INFO - Homepage loaded successfully
+2025-08-01 14:45:11,532 - INFO - Testing navigation menu
+2025-08-01 14:45:21,745 - WARNING - No navigation menu found
+2025-08-01 14:45:21,745 - INFO - Testing search functionality
+2025-08-01 14:45:21,822 - WARNING - Search input not found
+2025-08-01 14:45:21,823 - INFO - Navigating to shop page
+2025-08-01 14:45:23,176 - INFO - Shop page loaded successfully
+2025-08-01 14:45:23,176 - INFO - Testing product listing
+2025-08-01 14:45:23,247 - WARNING - No products found on shop page
+2025-08-01 14:45:23,247 - INFO - Testing add to cart functionality
+2025-08-01 14:45:23,306 - WARNING - Add to cart button not found
+2025-08-01 14:45:23,306 - INFO - Navigating to cart page
+2025-08-01 14:45:26,256 - INFO - Cart page loaded successfully
+2025-08-01 14:45:26,256 - INFO - Testing cart functionality
+2025-08-01 14:45:26,333 - INFO - Cart element found: [class*='cart']
+2025-08-01 14:45:26,412 - WARNING - Checkout button not found
+2025-08-01 14:45:26,412 - INFO - Navigating to checkout page
+2025-08-01 14:45:28,706 - INFO - Checkout page loaded successfully
+2025-08-01 14:45:28,706 - INFO - Testing checkout form
+2025-08-01 14:45:28,782 - WARNING - Checkout form not found
+2025-08-01 14:45:28,783 - INFO - Automation test completed
+2025-08-01 14:45:28,783 - INFO - Results: {'homepage_navigation': True, 'navigation_menu': False, 'search_functionality': False, 'shop_navigation': True, 'product_listing': False, 'add_to_cart': False, 'cart_navigation': True, 'cart_functionality': False, 'checkout_navigation': True, 'checkout_form': False}
+2025-08-01 14:45:28,917 - INFO - Browser closed
+2025-08-01 15:19:52,739 - INFO - Chrome driver initialized successfully
+2025-08-01 15:19:52,740 - INFO - Starting full automation test
+2025-08-01 15:19:52,740 - INFO - Navigating to homepage
+2025-08-01 15:19:56,590 - INFO - Homepage loaded successfully
+2025-08-01 15:19:56,590 - INFO - Testing navigation menu
+2025-08-01 15:20:06,809 - WARNING - No navigation menu found
+2025-08-01 15:20:06,809 - INFO - Testing search functionality
+2025-08-01 15:20:06,867 - WARNING - Search input not found
+2025-08-01 15:20:06,867 - INFO - Navigating to shop page
+2025-08-01 15:20:08,611 - INFO - Shop page loaded successfully
+2025-08-01 15:20:08,611 - INFO - Testing product listing
+2025-08-01 15:20:08,651 - WARNING - No products found on shop page
+2025-08-01 15:20:08,651 - INFO - Testing add to cart functionality
+2025-08-01 15:20:08,699 - WARNING - Add to cart button not found
+2025-08-01 15:20:08,699 - INFO - Navigating to cart page
+2025-08-01 15:20:10,653 - INFO - Cart page loaded successfully
+2025-08-01 15:20:10,653 - INFO - Testing cart functionality
+2025-08-01 15:20:10,712 - INFO - Cart element found: [class*='cart']
+2025-08-01 15:20:10,779 - WARNING - Checkout button not found
+2025-08-01 15:20:10,779 - INFO - Navigating to checkout page
+2025-08-01 15:20:12,422 - INFO - Checkout page loaded successfully
+2025-08-01 15:20:12,422 - INFO - Testing checkout form
+2025-08-01 15:20:12,494 - WARNING - Checkout form not found
+2025-08-01 15:20:12,494 - INFO - Automation test completed
+2025-08-01 15:20:12,494 - INFO - Results: {'homepage_navigation': True, 'navigation_menu': False, 'search_functionality': False, 'shop_navigation': True, 'product_listing': False, 'add_to_cart': False, 'cart_navigation': True, 'cart_functionality': False, 'checkout_navigation': True, 'checkout_form': False}
+2025-08-01 15:20:12,616 - INFO - Browser closed
+2025-08-01 15:23:17,216 - INFO - Chrome driver initialized successfully
+2025-08-01 15:23:17,216 - INFO - Starting full automation test
+2025-08-01 15:23:17,216 - INFO - Navigating to homepage
+2025-08-01 15:23:22,795 - INFO - Homepage loaded successfully
+2025-08-01 15:23:22,795 - INFO - Testing navigation menu
+2025-08-01 15:23:33,005 - WARNING - No navigation menu found
+2025-08-01 15:23:33,005 - INFO - Testing search functionality
+2025-08-01 15:23:33,058 - WARNING - Search input not found
+2025-08-01 15:23:33,058 - INFO - Navigating to shop page
+2025-08-01 15:23:34,785 - INFO - Shop page loaded successfully
+2025-08-01 15:23:34,785 - INFO - Testing product listing
+2025-08-01 15:23:34,830 - WARNING - No products found on shop page
+2025-08-01 15:23:34,830 - INFO - Testing add to cart functionality
+2025-08-01 15:23:34,876 - WARNING - Add to cart button not found
+2025-08-01 15:23:34,876 - INFO - Navigating to cart page
+2025-08-01 15:23:36,235 - INFO - Cart page loaded successfully
+2025-08-01 15:23:36,235 - INFO - Testing cart functionality
+2025-08-01 15:23:36,294 - INFO - Cart element found: [class*='cart']
+2025-08-01 15:23:36,369 - WARNING - Checkout button not found
+2025-08-01 15:23:36,369 - INFO - Navigating to checkout page
+2025-08-01 15:23:38,245 - INFO - Checkout page loaded successfully
+2025-08-01 15:23:38,246 - INFO - Testing checkout form
+2025-08-01 15:23:38,319 - WARNING - Checkout form not found
+2025-08-01 15:23:38,320 - INFO - Automation test completed
+2025-08-01 15:23:38,320 - INFO - Results: {'homepage_navigation': True, 'navigation_menu': False, 'search_functionality': False, 'shop_navigation': True, 'product_listing': False, 'add_to_cart': False, 'cart_navigation': True, 'cart_functionality': False, 'checkout_navigation': True, 'checkout_form': False}
+2025-08-01 15:23:38,422 - INFO - Browser closed
+2025-08-01 15:26:09,928 - INFO - Chrome driver initialized successfully
+2025-08-01 15:26:09,928 - INFO - Starting full automation test
+2025-08-01 15:26:09,928 - INFO - Navigating to homepage
+2025-08-01 15:26:16,437 - INFO - Homepage loaded successfully
+2025-08-01 15:26:16,437 - INFO - Testing navigation menu
+2025-08-01 15:26:26,655 - WARNING - No navigation menu found
+2025-08-01 15:26:26,655 - INFO - Testing search functionality
+2025-08-01 15:26:26,710 - WARNING - Search input not found
+2025-08-01 15:26:26,710 - INFO - Navigating to shop page
+2025-08-01 15:26:28,663 - INFO - Shop page loaded successfully
+2025-08-01 15:26:28,663 - INFO - Testing product listing
+2025-08-01 15:26:28,712 - WARNING - No products found on shop page
+2025-08-01 15:26:28,712 - INFO - Testing add to cart functionality
+2025-08-01 15:26:28,757 - WARNING - Add to cart button not found
+2025-08-01 15:26:28,757 - INFO - Navigating to cart page
+2025-08-01 15:26:30,895 - INFO - Cart page loaded successfully
+2025-08-01 15:26:30,895 - INFO - Testing cart functionality
+2025-08-01 15:26:30,956 - INFO - Cart element found: [class*='cart']
+2025-08-01 15:26:31,025 - WARNING - Checkout button not found
+2025-08-01 15:26:31,025 - INFO - Navigating to checkout page
+2025-08-01 15:26:32,959 - INFO - Checkout page loaded successfully
+2025-08-01 15:26:32,960 - INFO - Testing checkout form
+2025-08-01 15:26:33,111 - WARNING - Checkout form not found
+2025-08-01 15:26:33,111 - INFO - Automation test completed
+2025-08-01 15:26:33,111 - INFO - Results: {'homepage_navigation': True, 'navigation_menu': False, 'search_functionality': False, 'shop_navigation': True, 'product_listing': False, 'add_to_cart': False, 'cart_navigation': True, 'cart_functionality': False, 'checkout_navigation': True, 'checkout_form': False}
+2025-08-01 15:26:33,254 - INFO - Browser closed
+2025-08-01 15:26:51,031 - INFO - Chrome driver initialized successfully
+2025-08-01 15:26:51,031 - INFO - Starting full automation test
+2025-08-01 15:26:51,032 - INFO - Navigating to homepage
+2025-08-01 15:26:56,664 - INFO - Homepage loaded successfully
+2025-08-01 15:26:56,664 - INFO - Testing navigation menu
+2025-08-01 15:27:07,006 - WARNING - No navigation menu found
+2025-08-01 15:27:07,006 - INFO - Testing search functionality
+2025-08-01 15:27:07,104 - WARNING - Search input not found
+2025-08-01 15:27:07,104 - INFO - Navigating to shop page
+2025-08-01 15:27:09,146 - INFO - Shop page loaded successfully
+2025-08-01 15:27:09,146 - INFO - Testing product listing
+2025-08-01 15:27:09,216 - WARNING - No products found on shop page
+2025-08-01 15:27:09,216 - INFO - Testing add to cart functionality
+2025-08-01 15:27:09,287 - WARNING - Add to cart button not found
+2025-08-01 15:27:09,288 - INFO - Navigating to cart page
+2025-08-01 15:27:11,528 - INFO - Cart page loaded successfully
+2025-08-01 15:27:11,529 - INFO - Testing cart functionality
+2025-08-01 15:27:11,624 - INFO - Cart element found: [class*='cart']
+2025-08-01 15:27:11,714 - WARNING - Checkout button not found
+2025-08-01 15:27:11,715 - INFO - Navigating to checkout page
+2025-08-01 15:27:13,515 - INFO - Checkout page loaded successfully
+2025-08-01 15:27:13,516 - INFO - Testing checkout form
+2025-08-01 15:27:13,721 - WARNING - Checkout form not found
+2025-08-01 15:27:13,721 - INFO - Automation test completed
+2025-08-01 15:27:13,721 - INFO - Results: {'homepage_navigation': True, 'navigation_menu': False, 'search_functionality': False, 'shop_navigation': True, 'product_listing': False, 'add_to_cart': False, 'cart_navigation': True, 'cart_functionality': False, 'checkout_navigation': True, 'checkout_form': False}
+2025-08-01 15:27:13,851 - INFO - Browser closed
+2025-08-01 15:28:39,590 - INFO - Chrome driver initialized successfully
+2025-08-01 15:28:39,590 - INFO - Starting automation
+2025-08-01 15:28:39,590 - INFO - Navigating to homepage
+2025-08-01 15:28:45,757 - INFO - Homepage loaded successfully
+2025-08-01 15:28:45,757 - INFO - Clicking random product
+2025-08-01 15:28:48,883 - INFO - Random product clicked successfully
+2025-08-01 15:28:51,883 - INFO - Automation completed
+2025-08-01 15:28:51,883 - INFO - Results: {'homepage_navigation': True, 'random_product_click': True}
+2025-08-01 15:28:51,984 - INFO - Browser closed
+2025-08-01 15:32:36,484 - INFO - Chrome driver initialized successfully
+2025-08-01 15:32:36,484 - INFO - Starting automation
+2025-08-01 15:32:36,484 - INFO - Navigating to homepage
+2025-08-01 15:32:41,465 - INFO - Homepage loaded successfully
+2025-08-01 15:32:41,465 - INFO - Clicking random product
+2025-08-01 15:32:44,681 - INFO - Random product clicked successfully
+2025-08-01 15:32:47,682 - INFO - Selecting random size
+2025-08-01 15:32:47,748 - INFO - Random size selected
+2025-08-01 15:32:48,749 - INFO - Setting random quantity
+2025-08-01 15:32:48,848 - INFO - Quantity set to 1
+2025-08-01 15:32:49,848 - INFO - Clicking add to cart
+2025-08-01 15:32:49,954 - INFO - Add to cart clicked
+2025-08-01 15:32:52,954 - INFO - Clicking view cart
+2025-08-01 15:32:52,961 - ERROR - Error clicking view cart: Alert Text: Please select some product options before adding this product to your cart.
+Message: unexpected alert open: {Alert text : Please select some product options before adding this product to your cart.}
+  (Session info: chrome=138.0.7204.168)
+Stacktrace:
+#0 0x59e24af582ca <unknown>
+#1 0x59e24a9ff550 <unknown>
+#2 0x59e24aa9d403 <unknown>
+#3 0x59e24aa76993 <unknown>
+#4 0x59e24aa42d6b <unknown>
+#5 0x59e24aa44141 <unknown>
+#6 0x59e24af1d2ab <unknown>
+#7 0x59e24af210b9 <unknown>
+#8 0x59e24af04139 <unknown>
+#9 0x59e24af21c68 <unknown>
+#10 0x59e24aee860f <unknown>
+#11 0x59e24af461f8 <unknown>
+#12 0x59e24af463d6 <unknown>
+#13 0x59e24af575e6 <unknown>
+#14 0x70896fe9caa4 <unknown>
+#15 0x70896ff29c3c <unknown>
+
+2025-08-01 15:32:52,961 - INFO - Automation completed
+2025-08-01 15:32:52,961 - INFO - Results: {'homepage_navigation': True, 'random_product_click': True, 'random_size_selection': True, 'random_quantity_set': True, 'add_to_cart_click': True, 'view_cart_click': False}
+2025-08-01 15:32:53,069 - INFO - Browser closed
+2025-08-01 15:33:02,658 - INFO - Chrome driver initialized successfully
+2025-08-01 15:33:02,658 - INFO - Starting automation
+2025-08-01 15:33:02,658 - INFO - Navigating to homepage
+2025-08-01 15:33:05,518 - INFO - Homepage loaded successfully
+2025-08-01 15:33:05,518 - INFO - Clicking random product
+2025-08-01 15:33:08,313 - INFO - Random product clicked successfully
+2025-08-01 15:33:11,313 - INFO - Selecting random size
+2025-08-01 15:33:11,395 - INFO - Random size selected
+2025-08-01 15:33:12,396 - INFO - Setting random quantity
+2025-08-01 15:33:12,499 - INFO - Quantity set to 8
+2025-08-01 15:33:13,500 - INFO - Clicking add to cart
+2025-08-01 15:33:15,669 - INFO - Add to cart clicked
+2025-08-01 15:33:18,669 - INFO - Clicking view cart
+2025-08-01 15:33:20,558 - INFO - View cart clicked
+2025-08-01 15:33:23,558 - INFO - Automation completed
+2025-08-01 15:33:23,558 - INFO - Results: {'homepage_navigation': True, 'random_product_click': True, 'random_size_selection': True, 'random_quantity_set': True, 'add_to_cart_click': True, 'view_cart_click': True}
+2025-08-01 15:33:23,685 - INFO - Browser closed
+2025-08-01 15:34:46,888 - INFO - Chrome driver initialized successfully
+2025-08-01 15:34:46,888 - INFO - Starting automation
+2025-08-01 15:34:46,889 - INFO - Navigating to homepage
+2025-08-01 15:34:51,091 - INFO - Homepage loaded successfully
+2025-08-01 15:34:51,091 - INFO - Clicking random product
+2025-08-01 15:34:54,017 - INFO - Random product clicked successfully
+2025-08-01 15:34:57,017 - INFO - Selecting random size
+2025-08-01 15:35:00,111 - INFO - Random size selected
+2025-08-01 15:35:02,111 - INFO - Setting random quantity
+2025-08-01 15:35:05,201 - INFO - Quantity set to 3
+2025-08-01 15:35:07,202 - INFO - Clicking add to cart
+2025-08-01 15:35:11,144 - INFO - Add to cart clicked
+2025-08-01 15:35:16,144 - INFO - Clicking view cart
+2025-08-01 15:35:19,935 - INFO - View cart clicked
+2025-08-01 15:35:24,935 - INFO - Automation completed
+2025-08-01 15:35:24,935 - INFO - Results: {'homepage_navigation': True, 'random_product_click': True, 'random_size_selection': True, 'random_quantity_set': True, 'add_to_cart_click': True, 'view_cart_click': True}
+2025-08-01 15:35:25,035 - INFO - Browser closed
+2025-08-01 16:15:18,122 - INFO - Chrome driver initialized successfully
+2025-08-01 16:15:18,414 - INFO - Loaded 6 customer records
+2025-08-01 16:15:18,416 - INFO - Starting automation
+2025-08-01 16:15:18,417 - INFO - Navigating to homepage
+2025-08-01 16:15:24,828 - INFO - Homepage loaded successfully
+2025-08-01 16:15:24,829 - INFO - Clicking random product
+2025-08-01 16:15:29,054 - INFO - Random product clicked successfully
+2025-08-01 16:15:32,055 - INFO - Selecting random size
+2025-08-01 16:15:32,215 - INFO - Random size selected
+2025-08-01 16:15:32,215 - INFO - Setting random quantity
+2025-08-01 16:15:32,370 - INFO - Quantity set to 3
+2025-08-01 16:15:32,370 - INFO - Clicking add to cart
+2025-08-01 16:15:35,134 - INFO - Add to cart clicked
+2025-08-01 16:15:35,135 - INFO - Clicking view cart
+2025-08-01 16:15:38,687 - INFO - View cart clicked
+2025-08-01 16:15:38,687 - INFO - Clicking Order Now button
+2025-08-01 16:15:42,069 - INFO - Order Now clicked
+2025-08-01 16:15:42,070 - INFO - Filling checkout form
+2025-08-01 16:15:42,070 - INFO - Using customer data: {'name': 'John Smith', 'email': 'h6q2bfj2@hotmail.com', 'phone': '+880 1712-345678', 'city': 'Dhaka', 'address': 'Gulshan, Dhaka'}
+2025-08-01 16:15:43,383 - INFO - Checkout form filled successfully
+2025-08-01 16:15:43,383 - INFO - Clicking Place Order button
+2025-08-01 16:15:43,956 - ERROR - Error clicking Place Order: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=138.0.7204.168); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Stacktrace:
+#0 0x55643239d2ca <unknown>
+#1 0x556431e44550 <unknown>
+#2 0x556431e4b198 <unknown>
+#3 0x556431e4da28 <unknown>
+#4 0x556431e4dab3 <unknown>
+#5 0x556431e9ce69 <unknown>
+#6 0x556431e9adc2 <unknown>
+#7 0x556431e98462 <unknown>
+#8 0x556431e97b80 <unknown>
+#9 0x556431e8a2ea <unknown>
+#10 0x556431ebbbc2 <unknown>
+#11 0x556431e89c6a <unknown>
+#12 0x556431ebbd8e <unknown>
+#13 0x556431ee19e6 <unknown>
+#14 0x556431ebb993 <unknown>
+#15 0x556431e87d6b <unknown>
+#16 0x556431e89141 <unknown>
+#17 0x5564323622ab <unknown>
+#18 0x5564323660b9 <unknown>
+#19 0x556432349139 <unknown>
+#20 0x556432366c68 <unknown>
+#21 0x55643232d60f <unknown>
+#22 0x55643238b1f8 <unknown>
+#23 0x55643238b3d6 <unknown>
+#24 0x55643239c5e6 <unknown>
+#25 0x7eda4ae9caa4 <unknown>
+#26 0x7eda4af29c3c <unknown>
+
+2025-08-01 16:15:43,956 - INFO - Automation completed
+2025-08-01 16:15:43,957 - INFO - Results: {'homepage_navigation': True, 'random_product_click': True, 'random_size_selection': True, 'random_quantity_set': True, 'add_to_cart_click': True, 'view_cart_click': True, 'order_now_click': True, 'checkout_form_fill': True, 'place_order_click': False}
+2025-08-01 16:15:44,106 - INFO - Browser closed
+2025-08-01 16:16:36,408 - INFO - Chrome driver initialized successfully
+2025-08-01 16:16:36,565 - INFO - Loaded 6 customer records
+2025-08-01 16:16:36,565 - INFO - Starting automation
+2025-08-01 16:16:36,565 - INFO - Navigating to homepage
+2025-08-01 16:16:39,721 - INFO - Homepage loaded successfully
+2025-08-01 16:16:39,721 - INFO - Clicking random product
+2025-08-01 16:16:43,221 - INFO - Random product clicked successfully
+2025-08-01 16:16:46,221 - INFO - Selecting random size
+2025-08-01 16:16:46,391 - INFO - Random size selected
+2025-08-01 16:16:46,391 - INFO - Setting random quantity
+2025-08-01 16:16:46,528 - INFO - Quantity set to 2
+2025-08-01 16:16:46,528 - INFO - Clicking add to cart
+2025-08-01 16:16:49,502 - INFO - Add to cart clicked
+2025-08-01 16:16:49,502 - INFO - Clicking view cart
+2025-08-01 16:16:52,534 - INFO - View cart clicked
+2025-08-01 16:16:52,534 - INFO - Clicking Order Now button
+2025-08-01 16:16:56,498 - INFO - Order Now clicked
+2025-08-01 16:16:56,498 - INFO - Filling checkout form
+2025-08-01 16:16:56,498 - INFO - Using customer data: {'name': 'John Smith', 'email': 'y7el7zjg@outlook.com', 'phone': '+880 1712-345678', 'city': 'Dhaka', 'address': 'Banani, Dhaka'}
+2025-08-01 16:16:57,186 - INFO - Checkout form filled successfully
+2025-08-01 16:16:57,186 - INFO - Clicking Place Order button
+2025-08-01 16:16:57,290 - INFO - Place Order clicked
+2025-08-01 16:16:57,291 - INFO - Automation completed
+2025-08-01 16:16:57,291 - INFO - Results: {'homepage_navigation': True, 'random_product_click': True, 'random_size_selection': True, 'random_quantity_set': True, 'add_to_cart_click': True, 'view_cart_click': True, 'order_now_click': True, 'checkout_form_fill': True, 'place_order_click': True}
+2025-08-01 16:16:57,408 - INFO - Browser closed
+2025-08-01 16:18:41,675 - INFO - Chrome driver initialized successfully
+2025-08-01 16:18:41,810 - INFO - Loaded 6 customer records
+2025-08-01 16:18:41,810 - INFO - Starting automation
+2025-08-01 16:18:41,810 - INFO - Navigating to homepage
+2025-08-01 16:18:47,950 - INFO - Homepage loaded successfully
+2025-08-01 16:18:47,951 - INFO - Clicking random product
+2025-08-01 16:18:51,461 - INFO - Random product clicked successfully
+2025-08-01 16:18:54,462 - INFO - Selecting random size
+2025-08-01 16:18:54,567 - INFO - Random size selected
+2025-08-01 16:18:54,567 - INFO - Setting random quantity
+2025-08-01 16:18:54,701 - INFO - Quantity set to 7
+2025-08-01 16:18:54,702 - INFO - Clicking add to cart
+2025-08-01 16:18:54,827 - INFO - Add to cart clicked
+2025-08-01 16:18:54,827 - INFO - Clicking view cart
+2025-08-01 16:18:54,837 - ERROR - Error clicking view cart: Alert Text: Please select some product options before adding this product to your cart.
+Message: unexpected alert open: {Alert text : Please select some product options before adding this product to your cart.}
+  (Session info: chrome=138.0.7204.168)
+Stacktrace:
+#0 0x5f968d3452ca <unknown>
+#1 0x5f968cdec550 <unknown>
+#2 0x5f968ce8a403 <unknown>
+#3 0x5f968ce63993 <unknown>
+#4 0x5f968ce2fd6b <unknown>
+#5 0x5f968ce31141 <unknown>
+#6 0x5f968d30a2ab <unknown>
+#7 0x5f968d30e0b9 <unknown>
+#8 0x5f968d2f1139 <unknown>
+#9 0x5f968d30ec68 <unknown>
+#10 0x5f968d2d560f <unknown>
+#11 0x5f968d3331f8 <unknown>
+#12 0x5f968d3333d6 <unknown>
+#13 0x5f968d3445e6 <unknown>
+#14 0x7d213969caa4 <unknown>
+#15 0x7d2139729c3c <unknown>
+
+2025-08-01 16:18:54,837 - INFO - Clicking Order Now button
+2025-08-01 16:19:05,061 - ERROR - Error clicking Order Now: Message: 
+Stacktrace:
+#0 0x5f968d3452ca <unknown>
+#1 0x5f968cdec550 <unknown>
+#2 0x5f968ce3e0f0 <unknown>
+#3 0x5f968ce3e2e1 <unknown>
+#4 0x5f968ce8c5e4 <unknown>
+#5 0x5f968ce63bed <unknown>
+#6 0x5f968ce899e6 <unknown>
+#7 0x5f968ce63993 <unknown>
+#8 0x5f968ce2fd6b <unknown>
+#9 0x5f968ce31141 <unknown>
+#10 0x5f968d30a2ab <unknown>
+#11 0x5f968d30e0b9 <unknown>
+#12 0x5f968d2f1139 <unknown>
+#13 0x5f968d30ec68 <unknown>
+#14 0x5f968d2d560f <unknown>
+#15 0x5f968d3331f8 <unknown>
+#16 0x5f968d3333d6 <unknown>
+#17 0x5f968d3445e6 <unknown>
+#18 0x7d213969caa4 <unknown>
+#19 0x7d2139729c3c <unknown>
+
+2025-08-01 16:19:05,081 - INFO - Filling checkout form
+2025-08-01 16:19:05,081 - INFO - Using customer data: {'name': 'John Smith', 'email': 'nhkbt5jz@hotmail.com', 'phone': '+880 1712-345678', 'city': 'Dhaka', 'address': 'Gulshan, Dhaka'}
+2025-08-01 16:19:15,315 - ERROR - Error filling checkout form: Message: 
+Stacktrace:
+#0 0x5f968d3452ca <unknown>
+#1 0x5f968cdec550 <unknown>
+#2 0x5f968ce3e0f0 <unknown>
+#3 0x5f968ce3e2e1 <unknown>
+#4 0x5f968ce8c5e4 <unknown>
+#5 0x5f968ce63bed <unknown>
+#6 0x5f968ce899e6 <unknown>
+#7 0x5f968ce63993 <unknown>
+#8 0x5f968ce2fd6b <unknown>
+#9 0x5f968ce31141 <unknown>
+#10 0x5f968d30a2ab <unknown>
+#11 0x5f968d30e0b9 <unknown>
+#12 0x5f968d2f1139 <unknown>
+#13 0x5f968d30ec68 <unknown>
+#14 0x5f968d2d560f <unknown>
+#15 0x5f968d3331f8 <unknown>
+#16 0x5f968d3333d6 <unknown>
+#17 0x5f968d3445e6 <unknown>
+#18 0x7d213969caa4 <unknown>
+#19 0x7d2139729c3c <unknown>
+
+2025-08-01 16:19:15,315 - INFO - Clicking Place Order button
+2025-08-01 16:19:25,586 - ERROR - Error clicking Place Order: Message: 
+Stacktrace:
+#0 0x5f968d3452ca <unknown>
+#1 0x5f968cdec550 <unknown>
+#2 0x5f968ce3e0f0 <unknown>
+#3 0x5f968ce3e2e1 <unknown>
+#4 0x5f968ce8c5e4 <unknown>
+#5 0x5f968ce63bed <unknown>
+#6 0x5f968ce899e6 <unknown>
+#7 0x5f968ce63993 <unknown>
+#8 0x5f968ce2fd6b <unknown>
+#9 0x5f968ce31141 <unknown>
+#10 0x5f968d30a2ab <unknown>
+#11 0x5f968d30e0b9 <unknown>
+#12 0x5f968d2f1139 <unknown>
+#13 0x5f968d30ec68 <unknown>
+#14 0x5f968d2d560f <unknown>
+#15 0x5f968d3331f8 <unknown>
+#16 0x5f968d3333d6 <unknown>
+#17 0x5f968d3445e6 <unknown>
+#18 0x7d213969caa4 <unknown>
+#19 0x7d2139729c3c <unknown>
+
+2025-08-01 16:19:25,586 - INFO - Verifying purchase success
+2025-08-01 16:19:35,791 - ERROR - Error verifying purchase: Message: 
+Stacktrace:
+#0 0x5f968d3452ca <unknown>
+#1 0x5f968cdec550 <unknown>
+#2 0x5f968ce3e0f0 <unknown>
+#3 0x5f968ce3e2e1 <unknown>
+#4 0x5f968ce8c5e4 <unknown>
+#5 0x5f968ce63bed <unknown>
+#6 0x5f968ce899e6 <unknown>
+#7 0x5f968ce63993 <unknown>
+#8 0x5f968ce2fd6b <unknown>
+#9 0x5f968ce31141 <unknown>
+#10 0x5f968d30a2ab <unknown>
+#11 0x5f968d30e0b9 <unknown>
+#12 0x5f968d2f1139 <unknown>
+#13 0x5f968d30ec68 <unknown>
+#14 0x5f968d2d560f <unknown>
+#15 0x5f968d3331f8 <unknown>
+#16 0x5f968d3333d6 <unknown>
+#17 0x5f968d3445e6 <unknown>
+#18 0x7d213969caa4 <unknown>
+#19 0x7d2139729c3c <unknown>
+
+2025-08-01 16:19:35,791 - INFO - Automation completed
+2025-08-01 16:19:35,792 - INFO - Results: {'homepage_navigation': True, 'random_product_click': True, 'random_size_selection': True, 'random_quantity_set': True, 'add_to_cart_click': True, 'view_cart_click': False, 'order_now_click': False, 'checkout_form_fill': False, 'place_order_click': False, 'purchase_verification': False}
+2025-08-01 16:19:35,896 - INFO - Browser closed
+2025-08-01 16:24:07,613 - INFO - Chrome driver initialized successfully
+2025-08-01 16:24:07,759 - INFO - Loaded 6 customer records
+2025-08-01 16:24:07,759 - INFO - Starting full automation - 20 runs
+2025-08-01 16:24:07,760 - INFO - 
+=== RUN 1/20 ===
+2025-08-01 16:24:07,760 - INFO - Starting single automation run
+2025-08-01 16:24:07,760 - INFO - Navigating to homepage
+2025-08-01 16:24:13,956 - INFO - Homepage loaded successfully
+2025-08-01 16:24:13,956 - INFO - Clicking random product
+2025-08-01 16:24:17,129 - INFO - Random product clicked successfully
+2025-08-01 16:24:20,130 - INFO - Selecting random size
+2025-08-01 16:24:20,249 - INFO - Random size selected
+2025-08-01 16:24:20,251 - INFO - Setting random quantity
+2025-08-01 16:24:20,408 - INFO - Quantity set to 9
+2025-08-01 16:24:20,408 - INFO - Clicking add to cart
+2025-08-01 16:24:22,973 - INFO - Add to cart clicked
+2025-08-01 16:24:22,973 - INFO - Clicking view cart
+2025-08-01 16:24:26,090 - INFO - View cart clicked
+2025-08-01 16:24:26,090 - INFO - Clicking Order Now button
+2025-08-01 16:24:29,229 - INFO - Order Now clicked
+2025-08-01 16:24:29,231 - INFO - Filling checkout form
+2025-08-01 16:24:29,231 - INFO - Using customer data: {'name': 'John Smith', 'email': '7cxyojg0@hotmail.com', 'phone': '+880 1712-345678', 'city': 'Chittagong', 'address': 'Nasirabad, Chittagong'}
+2025-08-01 16:24:29,970 - INFO - Checkout form filled successfully
+2025-08-01 16:24:29,970 - INFO - Clicking Place Order button
+2025-08-01 16:24:30,069 - INFO - Place Order clicked
+2025-08-01 16:24:30,070 - INFO - Verifying purchase success and customer information
+2025-08-01 16:24:30,137 - WARNING - Thank you page not found
+2025-08-01 16:24:30,137 - INFO - Single run results: {'homepage_navigation': True, 'random_product_click': True, 'random_size_selection': True, 'random_quantity_set': True, 'add_to_cart_click': True, 'view_cart_click': True, 'order_now_click': True, 'checkout_form_fill': True, 'place_order_click': True, 'purchase_verification': False}
+2025-08-01 16:24:30,137 - INFO - All steps passed: False
+2025-08-01 16:24:30,137 - ERROR - ❌ RUN 1 - FAILED
+2025-08-01 16:24:30,137 - INFO - Progress: 0/1 successful
+2025-08-01 16:24:30,137 - INFO - 
+=== RUN 2/20 ===
+2025-08-01 16:24:30,137 - INFO - Starting single automation run
+2025-08-01 16:24:30,137 - INFO - Navigating to homepage
+2025-08-01 16:24:38,368 - INFO - Homepage loaded successfully
+2025-08-01 16:24:38,368 - INFO - Clicking random product
+2025-08-01 16:24:43,054 - INFO - Random product clicked successfully
+2025-08-01 16:24:46,054 - INFO - Selecting random size
+2025-08-01 16:24:46,170 - INFO - Random size selected
+2025-08-01 16:24:46,170 - INFO - Setting random quantity
+2025-08-01 16:24:46,327 - INFO - Quantity set to 6
+2025-08-01 16:24:46,327 - INFO - Clicking add to cart
+2025-08-01 16:24:48,685 - INFO - Add to cart clicked
+2025-08-01 16:24:48,685 - INFO - Clicking view cart
+2025-08-01 16:24:51,845 - INFO - View cart clicked
+2025-08-01 16:24:51,846 - INFO - Clicking Order Now button
+2025-08-01 16:24:54,781 - INFO - Order Now clicked
+2025-08-01 16:24:54,781 - INFO - Filling checkout form
+2025-08-01 16:24:54,781 - INFO - Using customer data: {'name': nan, 'email': 'iulua0qk@outlook.com', 'phone': '+880 1823-456789', 'city': 'Dhaka', 'address': 'Banani, Dhaka'}
+2025-08-01 16:24:55,520 - INFO - Checkout form filled successfully
+2025-08-01 16:24:55,521 - INFO - Clicking Place Order button
+2025-08-01 16:24:55,605 - INFO - Place Order clicked
+2025-08-01 16:24:55,605 - INFO - Verifying purchase success and customer information
+2025-08-01 16:24:55,629 - WARNING - Thank you page not found
+2025-08-01 16:24:55,629 - INFO - Single run results: {'homepage_navigation': True, 'random_product_click': True, 'random_size_selection': True, 'random_quantity_set': True, 'add_to_cart_click': True, 'view_cart_click': True, 'order_now_click': True, 'checkout_form_fill': True, 'place_order_click': True, 'purchase_verification': False}
+2025-08-01 16:24:55,630 - INFO - All steps passed: False
+2025-08-01 16:24:55,630 - ERROR - ❌ RUN 2 - FAILED
+2025-08-01 16:24:55,631 - INFO - Progress: 0/2 successful
+2025-08-01 16:24:55,631 - INFO - 
+=== RUN 3/20 ===
+2025-08-01 16:24:55,631 - INFO - Starting single automation run
+2025-08-01 16:24:55,631 - INFO - Navigating to homepage
+2025-08-01 16:25:04,868 - INFO - Homepage loaded successfully
+2025-08-01 16:25:04,868 - INFO - Clicking random product
+2025-08-01 16:25:08,737 - INFO - Random product clicked successfully
+2025-08-01 16:25:11,737 - INFO - Selecting random size
+2025-08-01 16:25:11,860 - INFO - Random size selected
+2025-08-01 16:25:11,860 - INFO - Setting random quantity
+2025-08-01 16:25:11,974 - INFO - Quantity set to 7
+2025-08-01 16:25:11,974 - INFO - Clicking add to cart
+2025-08-01 16:25:14,550 - INFO - Add to cart clicked
+2025-08-01 16:25:14,550 - INFO - Clicking view cart
+2025-08-01 16:25:18,469 - INFO - View cart clicked
+2025-08-01 16:25:18,469 - INFO - Clicking Order Now button
+2025-08-01 16:25:20,972 - INFO - Order Now clicked
+2025-08-01 16:25:20,972 - INFO - Filling checkout form
+2025-08-01 16:25:20,972 - INFO - Using customer data: {'name': 'Sarah Johnson', 'email': 'gyacu9az@gmail.com', 'phone': nan, 'city': 'Chittagong', 'address': 'Agrabad, Chittagong'}
+2025-08-01 16:25:21,890 - INFO - Checkout form filled successfully
+2025-08-01 16:25:21,890 - INFO - Clicking Place Order button
+2025-08-01 16:25:22,010 - INFO - Place Order clicked
+2025-08-01 16:25:22,010 - INFO - Verifying purchase success and customer information
+2025-08-01 16:25:22,028 - WARNING - Thank you page not found
+2025-08-01 16:25:22,028 - INFO - Single run results: {'homepage_navigation': True, 'random_product_click': True, 'random_size_selection': True, 'random_quantity_set': True, 'add_to_cart_click': True, 'view_cart_click': True, 'order_now_click': True, 'checkout_form_fill': True, 'place_order_click': True, 'purchase_verification': False}
+2025-08-01 16:25:22,028 - INFO - All steps passed: False
+2025-08-01 16:25:22,028 - ERROR - ❌ RUN 3 - FAILED
+2025-08-01 16:25:22,029 - INFO - Progress: 0/3 successful
+2025-08-01 16:25:22,029 - INFO - 
+=== RUN 4/20 ===
+2025-08-01 16:25:22,029 - INFO - Starting single automation run
+2025-08-01 16:25:22,029 - INFO - Navigating to homepage
+2025-08-01 16:25:34,097 - INFO - Homepage loaded successfully
+2025-08-01 16:25:34,097 - INFO - Clicking random product
+2025-08-01 16:25:37,331 - INFO - Random product clicked successfully
+2025-08-01 16:25:40,332 - INFO - Selecting random size
+2025-08-01 16:25:40,420 - INFO - Random size selected
+2025-08-01 16:25:40,420 - INFO - Setting random quantity
+2025-08-01 16:25:40,528 - INFO - Quantity set to 1
+2025-08-01 16:25:40,528 - INFO - Clicking add to cart
+2025-08-01 16:25:40,629 - INFO - Add to cart clicked
+2025-08-01 16:25:40,629 - INFO - Clicking view cart
+2025-08-01 16:25:40,645 - ERROR - Error clicking view cart: Alert Text: Please select some product options before adding this product to your cart.
+Message: unexpected alert open: {Alert text : Please select some product options before adding this product to your cart.}
+  (Session info: chrome=138.0.7204.168)
+Stacktrace:
+#0 0x55fcd12762ca <unknown>
+#1 0x55fcd0d1d550 <unknown>
+#2 0x55fcd0dbb403 <unknown>
+#3 0x55fcd0d94993 <unknown>
+#4 0x55fcd0d60d6b <unknown>
+#5 0x55fcd0d62141 <unknown>
+#6 0x55fcd123b2ab <unknown>
+#7 0x55fcd123f0b9 <unknown>
+#8 0x55fcd1222139 <unknown>
+#9 0x55fcd123fc68 <unknown>
+#10 0x55fcd120660f <unknown>
+#11 0x55fcd12641f8 <unknown>
+#12 0x55fcd12643d6 <unknown>
+#13 0x55fcd12755e6 <unknown>
+#14 0x71497789caa4 <unknown>
+#15 0x714977929c3c <unknown>
+
+2025-08-01 16:25:40,646 - INFO - Clicking Order Now button
+2025-08-01 16:25:50,893 - ERROR - Error clicking Order Now: Message: 
+Stacktrace:
+#0 0x55fcd12762ca <unknown>
+#1 0x55fcd0d1d550 <unknown>
+#2 0x55fcd0d6f0f0 <unknown>
+#3 0x55fcd0d6f2e1 <unknown>
+#4 0x55fcd0dbd5e4 <unknown>
+#5 0x55fcd0d94bed <unknown>
+#6 0x55fcd0dba9e6 <unknown>
+#7 0x55fcd0d94993 <unknown>
+#8 0x55fcd0d60d6b <unknown>
+#9 0x55fcd0d62141 <unknown>
+#10 0x55fcd123b2ab <unknown>
+#11 0x55fcd123f0b9 <unknown>
+#12 0x55fcd1222139 <unknown>
+#13 0x55fcd123fc68 <unknown>
+#14 0x55fcd120660f <unknown>
+#15 0x55fcd12641f8 <unknown>
+#16 0x55fcd12643d6 <unknown>
+#17 0x55fcd12755e6 <unknown>
+#18 0x71497789caa4 <unknown>
+#19 0x714977929c3c <unknown>
+
+2025-08-01 16:25:50,893 - INFO - Filling checkout form
+2025-08-01 16:25:50,893 - INFO - Using customer data: {'name': 'Mike Wilson', 'email': '333x2uwl@yahoo.com', 'phone': '+880 1934-567890', 'city': 'Chittagong', 'address': 'Nasirabad, Chittagong'}
+2025-08-01 16:26:01,109 - ERROR - Error filling checkout form: Message: 
+Stacktrace:
+#0 0x55fcd12762ca <unknown>
+#1 0x55fcd0d1d550 <unknown>
+#2 0x55fcd0d6f0f0 <unknown>
+#3 0x55fcd0d6f2e1 <unknown>
+#4 0x55fcd0dbd5e4 <unknown>
+#5 0x55fcd0d94bed <unknown>
+#6 0x55fcd0dba9e6 <unknown>
+#7 0x55fcd0d94993 <unknown>
+#8 0x55fcd0d60d6b <unknown>
+#9 0x55fcd0d62141 <unknown>
+#10 0x55fcd123b2ab <unknown>
+#11 0x55fcd123f0b9 <unknown>
+#12 0x55fcd1222139 <unknown>
+#13 0x55fcd123fc68 <unknown>
+#14 0x55fcd120660f <unknown>
+#15 0x55fcd12641f8 <unknown>
+#16 0x55fcd12643d6 <unknown>
+#17 0x55fcd12755e6 <unknown>
+#18 0x71497789caa4 <unknown>
+#19 0x714977929c3c <unknown>
+
+2025-08-01 16:26:01,109 - INFO - Clicking Place Order button
+2025-08-01 16:26:11,339 - ERROR - Error clicking Place Order: Message: 
+Stacktrace:
+#0 0x55fcd12762ca <unknown>
+#1 0x55fcd0d1d550 <unknown>
+#2 0x55fcd0d6f0f0 <unknown>
+#3 0x55fcd0d6f2e1 <unknown>
+#4 0x55fcd0dbd5e4 <unknown>
+#5 0x55fcd0d94bed <unknown>
+#6 0x55fcd0dba9e6 <unknown>
+#7 0x55fcd0d94993 <unknown>
+#8 0x55fcd0d60d6b <unknown>
+#9 0x55fcd0d62141 <unknown>
+#10 0x55fcd123b2ab <unknown>
+#11 0x55fcd123f0b9 <unknown>
+#12 0x55fcd1222139 <unknown>
+#13 0x55fcd123fc68 <unknown>
+#14 0x55fcd120660f <unknown>
+#15 0x55fcd12641f8 <unknown>
+#16 0x55fcd12643d6 <unknown>
+#17 0x55fcd12755e6 <unknown>
+#18 0x71497789caa4 <unknown>
+#19 0x714977929c3c <unknown>
+
+2025-08-01 16:26:11,339 - INFO - Verifying purchase success and customer information
+2025-08-01 16:26:18,739 - ERROR - Error verifying purchase: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=138.0.7204.168)
+Stacktrace:
+#0 0x55fcd12762ca <unknown>
+#1 0x55fcd0d1d550 <unknown>
+#2 0x55fcd0d0415e <unknown>
+#3 0x55fcd0d2c099 <unknown>
+#4 0x55fcd0d9d09f <unknown>
+#5 0x55fcd0dba38c <unknown>
+#6 0x55fcd0d94993 <unknown>
+#7 0x55fcd0d60d6b <unknown>
+#8 0x55fcd0d62141 <unknown>
+#9 0x55fcd123b2ab <unknown>
+#10 0x55fcd123f0b9 <unknown>
+#11 0x55fcd1222139 <unknown>
+#12 0x55fcd123fc68 <unknown>
+#13 0x55fcd120660f <unknown>
+#14 0x55fcd12641f8 <unknown>
+#15 0x55fcd12643d6 <unknown>
+#16 0x55fcd12755e6 <unknown>
+#17 0x71497789caa4 <unknown>
+#18 0x714977929c3c <unknown>
+
+2025-08-01 16:26:18,740 - INFO - Single run results: {'homepage_navigation': True, 'random_product_click': True, 'random_size_selection': True, 'random_quantity_set': True, 'add_to_cart_click': True, 'view_cart_click': False, 'order_now_click': False, 'checkout_form_fill': False, 'place_order_click': False, 'purchase_verification': False}
+2025-08-01 16:26:18,741 - INFO - All steps passed: False
+2025-08-01 16:26:18,741 - ERROR - ❌ RUN 4 - FAILED
+2025-08-01 16:26:18,742 - INFO - Progress: 0/4 successful
+2025-08-01 16:26:18,742 - INFO - 
+=== RUN 5/20 ===
+2025-08-01 16:26:18,742 - INFO - Starting single automation run
+2025-08-01 16:26:18,742 - INFO - Navigating to homepage
+2025-08-01 16:26:18,809 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x55fcd12762ca <unknown>
+#1 0x55fcd0d1d3a3 <unknown>
+#2 0x55fcd0d6069f <unknown>
+#3 0x55fcd0d94ac6 <unknown>
+#4 0x55fcd0d8f5c6 <unknown>
+#5 0x55fcd0d8e705 <unknown>
+#6 0x55fcd0ce53d8 <unknown>
+#7 0x55fcd123b2ab <unknown>
+#8 0x55fcd123f0b9 <unknown>
+#9 0x55fcd1222139 <unknown>
+#10 0x55fcd123fc68 <unknown>
+#11 0x55fcd120660f <unknown>
+#12 0x55fcd0ce31f2 <unknown>
+#13 0x71497782a1ca <unknown>
+#14 0x71497782a28b __libc_start_main
+#15 0x55fcd0caab2a _start
+
+2025-08-01 16:26:18,810 - ERROR - ❌ RUN 5 - FAILED
+2025-08-01 16:26:18,811 - INFO - Progress: 0/5 successful
+2025-08-01 16:26:18,811 - INFO - 
+=== RUN 6/20 ===
+2025-08-01 16:26:18,812 - INFO - Starting single automation run
+2025-08-01 16:26:18,812 - INFO - Navigating to homepage
+2025-08-01 16:26:18,828 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x55fcd12762ca <unknown>
+#1 0x55fcd0d1d3a3 <unknown>
+#2 0x55fcd0d6069f <unknown>
+#3 0x55fcd0d94ac6 <unknown>
+#4 0x55fcd0d8f5c6 <unknown>
+#5 0x55fcd0d8e705 <unknown>
+#6 0x55fcd0ce53d8 <unknown>
+#7 0x55fcd123b2ab <unknown>
+#8 0x55fcd123f0b9 <unknown>
+#9 0x55fcd1222139 <unknown>
+#10 0x55fcd123fc68 <unknown>
+#11 0x55fcd120660f <unknown>
+#12 0x55fcd0ce31f2 <unknown>
+#13 0x71497782a1ca <unknown>
+#14 0x71497782a28b __libc_start_main
+#15 0x55fcd0caab2a _start
+
+2025-08-01 16:26:18,828 - ERROR - ❌ RUN 6 - FAILED
+2025-08-01 16:26:18,828 - INFO - Progress: 0/6 successful
+2025-08-01 16:26:18,828 - INFO - 
+=== RUN 7/20 ===
+2025-08-01 16:26:18,828 - INFO - Starting single automation run
+2025-08-01 16:26:18,829 - INFO - Navigating to homepage
+2025-08-01 16:26:18,844 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x55fcd12762ca <unknown>
+#1 0x55fcd0d1d3a3 <unknown>
+#2 0x55fcd0d6069f <unknown>
+#3 0x55fcd0d94ac6 <unknown>
+#4 0x55fcd0d8f5c6 <unknown>
+#5 0x55fcd0d8e705 <unknown>
+#6 0x55fcd0ce53d8 <unknown>
+#7 0x55fcd123b2ab <unknown>
+#8 0x55fcd123f0b9 <unknown>
+#9 0x55fcd1222139 <unknown>
+#10 0x55fcd123fc68 <unknown>
+#11 0x55fcd120660f <unknown>
+#12 0x55fcd0ce31f2 <unknown>
+#13 0x71497782a1ca <unknown>
+#14 0x71497782a28b __libc_start_main
+#15 0x55fcd0caab2a _start
+
+2025-08-01 16:26:18,845 - ERROR - ❌ RUN 7 - FAILED
+2025-08-01 16:26:18,845 - INFO - Progress: 0/7 successful
+2025-08-01 16:26:18,845 - INFO - 
+=== RUN 8/20 ===
+2025-08-01 16:26:18,845 - INFO - Starting single automation run
+2025-08-01 16:26:18,845 - INFO - Navigating to homepage
+2025-08-01 16:26:18,859 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x55fcd12762ca <unknown>
+#1 0x55fcd0d1d3a3 <unknown>
+#2 0x55fcd0d6069f <unknown>
+#3 0x55fcd0d94ac6 <unknown>
+#4 0x55fcd0d8f5c6 <unknown>
+#5 0x55fcd0d8e705 <unknown>
+#6 0x55fcd0ce53d8 <unknown>
+#7 0x55fcd123b2ab <unknown>
+#8 0x55fcd123f0b9 <unknown>
+#9 0x55fcd1222139 <unknown>
+#10 0x55fcd123fc68 <unknown>
+#11 0x55fcd120660f <unknown>
+#12 0x55fcd0ce31f2 <unknown>
+#13 0x71497782a1ca <unknown>
+#14 0x71497782a28b __libc_start_main
+#15 0x55fcd0caab2a _start
+
+2025-08-01 16:26:18,860 - ERROR - ❌ RUN 8 - FAILED
+2025-08-01 16:26:18,860 - INFO - Progress: 0/8 successful
+2025-08-01 16:26:18,860 - INFO - 
+=== RUN 9/20 ===
+2025-08-01 16:26:18,861 - INFO - Starting single automation run
+2025-08-01 16:26:18,861 - INFO - Navigating to homepage
+2025-08-01 16:26:18,872 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x55fcd12762ca <unknown>
+#1 0x55fcd0d1d3a3 <unknown>
+#2 0x55fcd0d6069f <unknown>
+#3 0x55fcd0d94ac6 <unknown>
+#4 0x55fcd0d8f5c6 <unknown>
+#5 0x55fcd0d8e705 <unknown>
+#6 0x55fcd0ce53d8 <unknown>
+#7 0x55fcd123b2ab <unknown>
+#8 0x55fcd123f0b9 <unknown>
+#9 0x55fcd1222139 <unknown>
+#10 0x55fcd123fc68 <unknown>
+#11 0x55fcd120660f <unknown>
+#12 0x55fcd0ce31f2 <unknown>
+#13 0x71497782a1ca <unknown>
+#14 0x71497782a28b __libc_start_main
+#15 0x55fcd0caab2a _start
+
+2025-08-01 16:26:18,872 - ERROR - ❌ RUN 9 - FAILED
+2025-08-01 16:26:18,872 - INFO - Progress: 0/9 successful
+2025-08-01 16:26:18,872 - INFO - 
+=== RUN 10/20 ===
+2025-08-01 16:26:18,872 - INFO - Starting single automation run
+2025-08-01 16:26:18,872 - INFO - Navigating to homepage
+2025-08-01 16:26:18,882 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x55fcd12762ca <unknown>
+#1 0x55fcd0d1d3a3 <unknown>
+#2 0x55fcd0d6069f <unknown>
+#3 0x55fcd0d94ac6 <unknown>
+#4 0x55fcd0d8f5c6 <unknown>
+#5 0x55fcd0d8e705 <unknown>
+#6 0x55fcd0ce53d8 <unknown>
+#7 0x55fcd123b2ab <unknown>
+#8 0x55fcd123f0b9 <unknown>
+#9 0x55fcd1222139 <unknown>
+#10 0x55fcd123fc68 <unknown>
+#11 0x55fcd120660f <unknown>
+#12 0x55fcd0ce31f2 <unknown>
+#13 0x71497782a1ca <unknown>
+#14 0x71497782a28b __libc_start_main
+#15 0x55fcd0caab2a _start
+
+2025-08-01 16:26:18,883 - ERROR - ❌ RUN 10 - FAILED
+2025-08-01 16:26:18,883 - INFO - Progress: 0/10 successful
+2025-08-01 16:26:18,883 - INFO - 
+=== RUN 11/20 ===
+2025-08-01 16:26:18,883 - INFO - Starting single automation run
+2025-08-01 16:26:18,883 - INFO - Navigating to homepage
+2025-08-01 16:26:18,892 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x55fcd12762ca <unknown>
+#1 0x55fcd0d1d3a3 <unknown>
+#2 0x55fcd0d6069f <unknown>
+#3 0x55fcd0d94ac6 <unknown>
+#4 0x55fcd0d8f5c6 <unknown>
+#5 0x55fcd0d8e705 <unknown>
+#6 0x55fcd0ce53d8 <unknown>
+#7 0x55fcd123b2ab <unknown>
+#8 0x55fcd123f0b9 <unknown>
+#9 0x55fcd1222139 <unknown>
+#10 0x55fcd123fc68 <unknown>
+#11 0x55fcd120660f <unknown>
+#12 0x55fcd0ce31f2 <unknown>
+#13 0x71497782a1ca <unknown>
+#14 0x71497782a28b __libc_start_main
+#15 0x55fcd0caab2a _start
+
+2025-08-01 16:26:18,892 - ERROR - ❌ RUN 11 - FAILED
+2025-08-01 16:26:18,892 - INFO - Progress: 0/11 successful
+2025-08-01 16:26:18,892 - INFO - 
+=== RUN 12/20 ===
+2025-08-01 16:26:18,893 - INFO - Starting single automation run
+2025-08-01 16:26:18,893 - INFO - Navigating to homepage
+2025-08-01 16:26:18,900 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x55fcd12762ca <unknown>
+#1 0x55fcd0d1d3a3 <unknown>
+#2 0x55fcd0d6069f <unknown>
+#3 0x55fcd0d94ac6 <unknown>
+#4 0x55fcd0d8f5c6 <unknown>
+#5 0x55fcd0d8e705 <unknown>
+#6 0x55fcd0ce53d8 <unknown>
+#7 0x55fcd123b2ab <unknown>
+#8 0x55fcd123f0b9 <unknown>
+#9 0x55fcd1222139 <unknown>
+#10 0x55fcd123fc68 <unknown>
+#11 0x55fcd120660f <unknown>
+#12 0x55fcd0ce31f2 <unknown>
+#13 0x71497782a1ca <unknown>
+#14 0x71497782a28b __libc_start_main
+#15 0x55fcd0caab2a _start
+
+2025-08-01 16:26:18,900 - ERROR - ❌ RUN 12 - FAILED
+2025-08-01 16:26:18,901 - INFO - Progress: 0/12 successful
+2025-08-01 16:26:18,901 - INFO - 
+=== RUN 13/20 ===
+2025-08-01 16:26:18,901 - INFO - Starting single automation run
+2025-08-01 16:26:18,901 - INFO - Navigating to homepage
+2025-08-01 16:26:18,909 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x55fcd12762ca <unknown>
+#1 0x55fcd0d1d3a3 <unknown>
+#2 0x55fcd0d6069f <unknown>
+#3 0x55fcd0d94ac6 <unknown>
+#4 0x55fcd0d8f5c6 <unknown>
+#5 0x55fcd0d8e705 <unknown>
+#6 0x55fcd0ce53d8 <unknown>
+#7 0x55fcd123b2ab <unknown>
+#8 0x55fcd123f0b9 <unknown>
+#9 0x55fcd1222139 <unknown>
+#10 0x55fcd123fc68 <unknown>
+#11 0x55fcd120660f <unknown>
+#12 0x55fcd0ce31f2 <unknown>
+#13 0x71497782a1ca <unknown>
+#14 0x71497782a28b __libc_start_main
+#15 0x55fcd0caab2a _start
+
+2025-08-01 16:26:18,909 - ERROR - ❌ RUN 13 - FAILED
+2025-08-01 16:26:18,910 - INFO - Progress: 0/13 successful
+2025-08-01 16:26:18,910 - INFO - 
+=== RUN 14/20 ===
+2025-08-01 16:26:18,910 - INFO - Starting single automation run
+2025-08-01 16:26:18,910 - INFO - Navigating to homepage
+2025-08-01 16:26:18,925 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x55fcd12762ca <unknown>
+#1 0x55fcd0d1d3a3 <unknown>
+#2 0x55fcd0d6069f <unknown>
+#3 0x55fcd0d94ac6 <unknown>
+#4 0x55fcd0d8f5c6 <unknown>
+#5 0x55fcd0d8e705 <unknown>
+#6 0x55fcd0ce53d8 <unknown>
+#7 0x55fcd123b2ab <unknown>
+#8 0x55fcd123f0b9 <unknown>
+#9 0x55fcd1222139 <unknown>
+#10 0x55fcd123fc68 <unknown>
+#11 0x55fcd120660f <unknown>
+#12 0x55fcd0ce31f2 <unknown>
+#13 0x71497782a1ca <unknown>
+#14 0x71497782a28b __libc_start_main
+#15 0x55fcd0caab2a _start
+
+2025-08-01 16:26:18,927 - ERROR - ❌ RUN 14 - FAILED
+2025-08-01 16:26:18,927 - INFO - Progress: 0/14 successful
+2025-08-01 16:26:18,927 - INFO - 
+=== RUN 15/20 ===
+2025-08-01 16:26:18,928 - INFO - Starting single automation run
+2025-08-01 16:26:18,928 - INFO - Navigating to homepage
+2025-08-01 16:26:18,943 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x55fcd12762ca <unknown>
+#1 0x55fcd0d1d3a3 <unknown>
+#2 0x55fcd0d6069f <unknown>
+#3 0x55fcd0d94ac6 <unknown>
+#4 0x55fcd0d8f5c6 <unknown>
+#5 0x55fcd0d8e705 <unknown>
+#6 0x55fcd0ce53d8 <unknown>
+#7 0x55fcd123b2ab <unknown>
+#8 0x55fcd123f0b9 <unknown>
+#9 0x55fcd1222139 <unknown>
+#10 0x55fcd123fc68 <unknown>
+#11 0x55fcd120660f <unknown>
+#12 0x55fcd0ce31f2 <unknown>
+#13 0x71497782a1ca <unknown>
+#14 0x71497782a28b __libc_start_main
+#15 0x55fcd0caab2a _start
+
+2025-08-01 16:26:18,944 - ERROR - ❌ RUN 15 - FAILED
+2025-08-01 16:26:18,944 - INFO - Progress: 0/15 successful
+2025-08-01 16:26:18,944 - INFO - 
+=== RUN 16/20 ===
+2025-08-01 16:26:18,944 - INFO - Starting single automation run
+2025-08-01 16:26:18,944 - INFO - Navigating to homepage
+2025-08-01 16:26:18,954 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x55fcd12762ca <unknown>
+#1 0x55fcd0d1d3a3 <unknown>
+#2 0x55fcd0d6069f <unknown>
+#3 0x55fcd0d94ac6 <unknown>
+#4 0x55fcd0d8f5c6 <unknown>
+#5 0x55fcd0d8e705 <unknown>
+#6 0x55fcd0ce53d8 <unknown>
+#7 0x55fcd123b2ab <unknown>
+#8 0x55fcd123f0b9 <unknown>
+#9 0x55fcd1222139 <unknown>
+#10 0x55fcd123fc68 <unknown>
+#11 0x55fcd120660f <unknown>
+#12 0x55fcd0ce31f2 <unknown>
+#13 0x71497782a1ca <unknown>
+#14 0x71497782a28b __libc_start_main
+#15 0x55fcd0caab2a _start
+
+2025-08-01 16:26:18,955 - ERROR - ❌ RUN 16 - FAILED
+2025-08-01 16:26:18,955 - INFO - Progress: 0/16 successful
+2025-08-01 16:26:18,955 - INFO - 
+=== RUN 17/20 ===
+2025-08-01 16:26:18,955 - INFO - Starting single automation run
+2025-08-01 16:26:18,955 - INFO - Navigating to homepage
+2025-08-01 16:26:18,967 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x55fcd12762ca <unknown>
+#1 0x55fcd0d1d3a3 <unknown>
+#2 0x55fcd0d6069f <unknown>
+#3 0x55fcd0d94ac6 <unknown>
+#4 0x55fcd0d8f5c6 <unknown>
+#5 0x55fcd0d8e705 <unknown>
+#6 0x55fcd0ce53d8 <unknown>
+#7 0x55fcd123b2ab <unknown>
+#8 0x55fcd123f0b9 <unknown>
+#9 0x55fcd1222139 <unknown>
+#10 0x55fcd123fc68 <unknown>
+#11 0x55fcd120660f <unknown>
+#12 0x55fcd0ce31f2 <unknown>
+#13 0x71497782a1ca <unknown>
+#14 0x71497782a28b __libc_start_main
+#15 0x55fcd0caab2a _start
+
+2025-08-01 16:26:18,967 - ERROR - ❌ RUN 17 - FAILED
+2025-08-01 16:26:18,967 - INFO - Progress: 0/17 successful
+2025-08-01 16:26:18,967 - INFO - 
+=== RUN 18/20 ===
+2025-08-01 16:26:18,967 - INFO - Starting single automation run
+2025-08-01 16:26:18,968 - INFO - Navigating to homepage
+2025-08-01 16:26:18,981 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x55fcd12762ca <unknown>
+#1 0x55fcd0d1d3a3 <unknown>
+#2 0x55fcd0d6069f <unknown>
+#3 0x55fcd0d94ac6 <unknown>
+#4 0x55fcd0d8f5c6 <unknown>
+#5 0x55fcd0d8e705 <unknown>
+#6 0x55fcd0ce53d8 <unknown>
+#7 0x55fcd123b2ab <unknown>
+#8 0x55fcd123f0b9 <unknown>
+#9 0x55fcd1222139 <unknown>
+#10 0x55fcd123fc68 <unknown>
+#11 0x55fcd120660f <unknown>
+#12 0x55fcd0ce31f2 <unknown>
+#13 0x71497782a1ca <unknown>
+#14 0x71497782a28b __libc_start_main
+#15 0x55fcd0caab2a _start
+
+2025-08-01 16:26:18,981 - ERROR - ❌ RUN 18 - FAILED
+2025-08-01 16:26:18,982 - INFO - Progress: 0/18 successful
+2025-08-01 16:26:18,982 - INFO - 
+=== RUN 19/20 ===
+2025-08-01 16:26:18,982 - INFO - Starting single automation run
+2025-08-01 16:26:18,982 - INFO - Navigating to homepage
+2025-08-01 16:26:18,992 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x55fcd12762ca <unknown>
+#1 0x55fcd0d1d3a3 <unknown>
+#2 0x55fcd0d6069f <unknown>
+#3 0x55fcd0d94ac6 <unknown>
+#4 0x55fcd0d8f5c6 <unknown>
+#5 0x55fcd0d8e705 <unknown>
+#6 0x55fcd0ce53d8 <unknown>
+#7 0x55fcd123b2ab <unknown>
+#8 0x55fcd123f0b9 <unknown>
+#9 0x55fcd1222139 <unknown>
+#10 0x55fcd123fc68 <unknown>
+#11 0x55fcd120660f <unknown>
+#12 0x55fcd0ce31f2 <unknown>
+#13 0x71497782a1ca <unknown>
+#14 0x71497782a28b __libc_start_main
+#15 0x55fcd0caab2a _start
+
+2025-08-01 16:26:18,992 - ERROR - ❌ RUN 19 - FAILED
+2025-08-01 16:26:18,992 - INFO - Progress: 0/19 successful
+2025-08-01 16:26:18,992 - INFO - 
+=== RUN 20/20 ===
+2025-08-01 16:26:18,993 - INFO - Starting single automation run
+2025-08-01 16:26:18,993 - INFO - Navigating to homepage
+2025-08-01 16:26:19,003 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x55fcd12762ca <unknown>
+#1 0x55fcd0d1d3a3 <unknown>
+#2 0x55fcd0d6069f <unknown>
+#3 0x55fcd0d94ac6 <unknown>
+#4 0x55fcd0d8f5c6 <unknown>
+#5 0x55fcd0d8e705 <unknown>
+#6 0x55fcd0ce53d8 <unknown>
+#7 0x55fcd123b2ab <unknown>
+#8 0x55fcd123f0b9 <unknown>
+#9 0x55fcd1222139 <unknown>
+#10 0x55fcd123fc68 <unknown>
+#11 0x55fcd120660f <unknown>
+#12 0x55fcd0ce31f2 <unknown>
+#13 0x71497782a1ca <unknown>
+#14 0x71497782a28b __libc_start_main
+#15 0x55fcd0caab2a _start
+
+2025-08-01 16:26:19,004 - ERROR - ❌ RUN 20 - FAILED
+2025-08-01 16:26:19,004 - INFO - Progress: 0/20 successful
+2025-08-01 16:26:19,004 - INFO - 
+=== RETRYING 20 FAILED RUNS ===
+2025-08-01 16:26:19,004 - INFO - 
+=== RETRY 1/20 (Original Run #1) ===
+2025-08-01 16:26:19,004 - INFO - Starting single automation run
+2025-08-01 16:26:19,004 - INFO - Navigating to homepage
+2025-08-01 16:26:19,014 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x55fcd12762ca <unknown>
+#1 0x55fcd0d1d3a3 <unknown>
+#2 0x55fcd0d6069f <unknown>
+#3 0x55fcd0d94ac6 <unknown>
+#4 0x55fcd0d8f5c6 <unknown>
+#5 0x55fcd0d8e705 <unknown>
+#6 0x55fcd0ce53d8 <unknown>
+#7 0x55fcd123b2ab <unknown>
+#8 0x55fcd123f0b9 <unknown>
+#9 0x55fcd1222139 <unknown>
+#10 0x55fcd123fc68 <unknown>
+#11 0x55fcd120660f <unknown>
+#12 0x55fcd0ce31f2 <unknown>
+#13 0x71497782a1ca <unknown>
+#14 0x71497782a28b __libc_start_main
+#15 0x55fcd0caab2a _start
+
+2025-08-01 16:26:19,015 - ERROR - ❌ RETRY 1 - FAILED AGAIN
+2025-08-01 16:26:19,015 - INFO - 
+=== RETRY 2/20 (Original Run #2) ===
+2025-08-01 16:26:19,015 - INFO - Starting single automation run
+2025-08-01 16:26:19,015 - INFO - Navigating to homepage
+2025-08-01 16:26:19,025 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x55fcd12762ca <unknown>
+#1 0x55fcd0d1d3a3 <unknown>
+#2 0x55fcd0d6069f <unknown>
+#3 0x55fcd0d94ac6 <unknown>
+#4 0x55fcd0d8f5c6 <unknown>
+#5 0x55fcd0d8e705 <unknown>
+#6 0x55fcd0ce53d8 <unknown>
+#7 0x55fcd123b2ab <unknown>
+#8 0x55fcd123f0b9 <unknown>
+#9 0x55fcd1222139 <unknown>
+#10 0x55fcd123fc68 <unknown>
+#11 0x55fcd120660f <unknown>
+#12 0x55fcd0ce31f2 <unknown>
+#13 0x71497782a1ca <unknown>
+#14 0x71497782a28b __libc_start_main
+#15 0x55fcd0caab2a _start
+
+2025-08-01 16:26:19,025 - ERROR - ❌ RETRY 2 - FAILED AGAIN
+2025-08-01 16:26:19,025 - INFO - 
+=== RETRY 3/20 (Original Run #3) ===
+2025-08-01 16:26:19,025 - INFO - Starting single automation run
+2025-08-01 16:26:19,025 - INFO - Navigating to homepage
+2025-08-01 16:26:19,035 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x55fcd12762ca <unknown>
+#1 0x55fcd0d1d3a3 <unknown>
+#2 0x55fcd0d6069f <unknown>
+#3 0x55fcd0d94ac6 <unknown>
+#4 0x55fcd0d8f5c6 <unknown>
+#5 0x55fcd0d8e705 <unknown>
+#6 0x55fcd0ce53d8 <unknown>
+#7 0x55fcd123b2ab <unknown>
+#8 0x55fcd123f0b9 <unknown>
+#9 0x55fcd1222139 <unknown>
+#10 0x55fcd123fc68 <unknown>
+#11 0x55fcd120660f <unknown>
+#12 0x55fcd0ce31f2 <unknown>
+#13 0x71497782a1ca <unknown>
+#14 0x71497782a28b __libc_start_main
+#15 0x55fcd0caab2a _start
+
+2025-08-01 16:26:19,036 - ERROR - ❌ RETRY 3 - FAILED AGAIN
+2025-08-01 16:26:19,036 - INFO - 
+=== RETRY 4/20 (Original Run #4) ===
+2025-08-01 16:26:19,036 - INFO - Starting single automation run
+2025-08-01 16:26:19,036 - INFO - Navigating to homepage
+2025-08-01 16:26:19,052 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x55fcd12762ca <unknown>
+#1 0x55fcd0d1d3a3 <unknown>
+#2 0x55fcd0d6069f <unknown>
+#3 0x55fcd0d94ac6 <unknown>
+#4 0x55fcd0d8f5c6 <unknown>
+#5 0x55fcd0d8e705 <unknown>
+#6 0x55fcd0ce53d8 <unknown>
+#7 0x55fcd123b2ab <unknown>
+#8 0x55fcd123f0b9 <unknown>
+#9 0x55fcd1222139 <unknown>
+#10 0x55fcd123fc68 <unknown>
+#11 0x55fcd120660f <unknown>
+#12 0x55fcd0ce31f2 <unknown>
+#13 0x71497782a1ca <unknown>
+#14 0x71497782a28b __libc_start_main
+#15 0x55fcd0caab2a _start
+
+2025-08-01 16:26:19,054 - ERROR - ❌ RETRY 4 - FAILED AGAIN
+2025-08-01 16:26:19,055 - INFO - 
+=== RETRY 5/20 (Original Run #5) ===
+2025-08-01 16:26:19,056 - INFO - Starting single automation run
+2025-08-01 16:26:19,058 - INFO - Navigating to homepage
+2025-08-01 16:26:19,069 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x55fcd12762ca <unknown>
+#1 0x55fcd0d1d3a3 <unknown>
+#2 0x55fcd0d6069f <unknown>
+#3 0x55fcd0d94ac6 <unknown>
+#4 0x55fcd0d8f5c6 <unknown>
+#5 0x55fcd0d8e705 <unknown>
+#6 0x55fcd0ce53d8 <unknown>
+#7 0x55fcd123b2ab <unknown>
+#8 0x55fcd123f0b9 <unknown>
+#9 0x55fcd1222139 <unknown>
+#10 0x55fcd123fc68 <unknown>
+#11 0x55fcd120660f <unknown>
+#12 0x55fcd0ce31f2 <unknown>
+#13 0x71497782a1ca <unknown>
+#14 0x71497782a28b __libc_start_main
+#15 0x55fcd0caab2a _start
+
+2025-08-01 16:26:19,070 - ERROR - ❌ RETRY 5 - FAILED AGAIN
+2025-08-01 16:26:19,070 - INFO - 
+=== RETRY 6/20 (Original Run #6) ===
+2025-08-01 16:26:19,071 - INFO - Starting single automation run
+2025-08-01 16:26:19,071 - INFO - Navigating to homepage
+2025-08-01 16:26:19,083 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x55fcd12762ca <unknown>
+#1 0x55fcd0d1d3a3 <unknown>
+#2 0x55fcd0d6069f <unknown>
+#3 0x55fcd0d94ac6 <unknown>
+#4 0x55fcd0d8f5c6 <unknown>
+#5 0x55fcd0d8e705 <unknown>
+#6 0x55fcd0ce53d8 <unknown>
+#7 0x55fcd123b2ab <unknown>
+#8 0x55fcd123f0b9 <unknown>
+#9 0x55fcd1222139 <unknown>
+#10 0x55fcd123fc68 <unknown>
+#11 0x55fcd120660f <unknown>
+#12 0x55fcd0ce31f2 <unknown>
+#13 0x71497782a1ca <unknown>
+#14 0x71497782a28b __libc_start_main
+#15 0x55fcd0caab2a _start
+
+2025-08-01 16:26:19,083 - ERROR - ❌ RETRY 6 - FAILED AGAIN
+2025-08-01 16:26:19,084 - INFO - 
+=== RETRY 7/20 (Original Run #7) ===
+2025-08-01 16:26:19,084 - INFO - Starting single automation run
+2025-08-01 16:26:19,084 - INFO - Navigating to homepage
+2025-08-01 16:26:19,098 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x55fcd12762ca <unknown>
+#1 0x55fcd0d1d3a3 <unknown>
+#2 0x55fcd0d6069f <unknown>
+#3 0x55fcd0d94ac6 <unknown>
+#4 0x55fcd0d8f5c6 <unknown>
+#5 0x55fcd0d8e705 <unknown>
+#6 0x55fcd0ce53d8 <unknown>
+#7 0x55fcd123b2ab <unknown>
+#8 0x55fcd123f0b9 <unknown>
+#9 0x55fcd1222139 <unknown>
+#10 0x55fcd123fc68 <unknown>
+#11 0x55fcd120660f <unknown>
+#12 0x55fcd0ce31f2 <unknown>
+#13 0x71497782a1ca <unknown>
+#14 0x71497782a28b __libc_start_main
+#15 0x55fcd0caab2a _start
+
+2025-08-01 16:26:19,098 - ERROR - ❌ RETRY 7 - FAILED AGAIN
+2025-08-01 16:26:19,099 - INFO - 
+=== RETRY 8/20 (Original Run #8) ===
+2025-08-01 16:26:19,099 - INFO - Starting single automation run
+2025-08-01 16:26:19,099 - INFO - Navigating to homepage
+2025-08-01 16:26:19,110 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x55fcd12762ca <unknown>
+#1 0x55fcd0d1d3a3 <unknown>
+#2 0x55fcd0d6069f <unknown>
+#3 0x55fcd0d94ac6 <unknown>
+#4 0x55fcd0d8f5c6 <unknown>
+#5 0x55fcd0d8e705 <unknown>
+#6 0x55fcd0ce53d8 <unknown>
+#7 0x55fcd123b2ab <unknown>
+#8 0x55fcd123f0b9 <unknown>
+#9 0x55fcd1222139 <unknown>
+#10 0x55fcd123fc68 <unknown>
+#11 0x55fcd120660f <unknown>
+#12 0x55fcd0ce31f2 <unknown>
+#13 0x71497782a1ca <unknown>
+#14 0x71497782a28b __libc_start_main
+#15 0x55fcd0caab2a _start
+
+2025-08-01 16:26:19,110 - ERROR - ❌ RETRY 8 - FAILED AGAIN
+2025-08-01 16:26:19,110 - INFO - 
+=== RETRY 9/20 (Original Run #9) ===
+2025-08-01 16:26:19,110 - INFO - Starting single automation run
+2025-08-01 16:26:19,110 - INFO - Navigating to homepage
+2025-08-01 16:26:19,120 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x55fcd12762ca <unknown>
+#1 0x55fcd0d1d3a3 <unknown>
+#2 0x55fcd0d6069f <unknown>
+#3 0x55fcd0d94ac6 <unknown>
+#4 0x55fcd0d8f5c6 <unknown>
+#5 0x55fcd0d8e705 <unknown>
+#6 0x55fcd0ce53d8 <unknown>
+#7 0x55fcd123b2ab <unknown>
+#8 0x55fcd123f0b9 <unknown>
+#9 0x55fcd1222139 <unknown>
+#10 0x55fcd123fc68 <unknown>
+#11 0x55fcd120660f <unknown>
+#12 0x55fcd0ce31f2 <unknown>
+#13 0x71497782a1ca <unknown>
+#14 0x71497782a28b __libc_start_main
+#15 0x55fcd0caab2a _start
+
+2025-08-01 16:26:19,120 - ERROR - ❌ RETRY 9 - FAILED AGAIN
+2025-08-01 16:26:19,121 - INFO - 
+=== RETRY 10/20 (Original Run #10) ===
+2025-08-01 16:26:19,121 - INFO - Starting single automation run
+2025-08-01 16:26:19,121 - INFO - Navigating to homepage
+2025-08-01 16:26:19,131 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x55fcd12762ca <unknown>
+#1 0x55fcd0d1d3a3 <unknown>
+#2 0x55fcd0d6069f <unknown>
+#3 0x55fcd0d94ac6 <unknown>
+#4 0x55fcd0d8f5c6 <unknown>
+#5 0x55fcd0d8e705 <unknown>
+#6 0x55fcd0ce53d8 <unknown>
+#7 0x55fcd123b2ab <unknown>
+#8 0x55fcd123f0b9 <unknown>
+#9 0x55fcd1222139 <unknown>
+#10 0x55fcd123fc68 <unknown>
+#11 0x55fcd120660f <unknown>
+#12 0x55fcd0ce31f2 <unknown>
+#13 0x71497782a1ca <unknown>
+#14 0x71497782a28b __libc_start_main
+#15 0x55fcd0caab2a _start
+
+2025-08-01 16:26:19,132 - ERROR - ❌ RETRY 10 - FAILED AGAIN
+2025-08-01 16:26:19,132 - INFO - 
+=== RETRY 11/20 (Original Run #11) ===
+2025-08-01 16:26:19,132 - INFO - Starting single automation run
+2025-08-01 16:26:19,132 - INFO - Navigating to homepage
+2025-08-01 16:26:19,142 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x55fcd12762ca <unknown>
+#1 0x55fcd0d1d3a3 <unknown>
+#2 0x55fcd0d6069f <unknown>
+#3 0x55fcd0d94ac6 <unknown>
+#4 0x55fcd0d8f5c6 <unknown>
+#5 0x55fcd0d8e705 <unknown>
+#6 0x55fcd0ce53d8 <unknown>
+#7 0x55fcd123b2ab <unknown>
+#8 0x55fcd123f0b9 <unknown>
+#9 0x55fcd1222139 <unknown>
+#10 0x55fcd123fc68 <unknown>
+#11 0x55fcd120660f <unknown>
+#12 0x55fcd0ce31f2 <unknown>
+#13 0x71497782a1ca <unknown>
+#14 0x71497782a28b __libc_start_main
+#15 0x55fcd0caab2a _start
+
+2025-08-01 16:26:19,143 - ERROR - ❌ RETRY 11 - FAILED AGAIN
+2025-08-01 16:26:19,143 - INFO - 
+=== RETRY 12/20 (Original Run #12) ===
+2025-08-01 16:26:19,143 - INFO - Starting single automation run
+2025-08-01 16:26:19,143 - INFO - Navigating to homepage
+2025-08-01 16:26:19,153 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x55fcd12762ca <unknown>
+#1 0x55fcd0d1d3a3 <unknown>
+#2 0x55fcd0d6069f <unknown>
+#3 0x55fcd0d94ac6 <unknown>
+#4 0x55fcd0d8f5c6 <unknown>
+#5 0x55fcd0d8e705 <unknown>
+#6 0x55fcd0ce53d8 <unknown>
+#7 0x55fcd123b2ab <unknown>
+#8 0x55fcd123f0b9 <unknown>
+#9 0x55fcd1222139 <unknown>
+#10 0x55fcd123fc68 <unknown>
+#11 0x55fcd120660f <unknown>
+#12 0x55fcd0ce31f2 <unknown>
+#13 0x71497782a1ca <unknown>
+#14 0x71497782a28b __libc_start_main
+#15 0x55fcd0caab2a _start
+
+2025-08-01 16:26:19,153 - ERROR - ❌ RETRY 12 - FAILED AGAIN
+2025-08-01 16:26:19,153 - INFO - 
+=== RETRY 13/20 (Original Run #13) ===
+2025-08-01 16:26:19,153 - INFO - Starting single automation run
+2025-08-01 16:26:19,153 - INFO - Navigating to homepage
+2025-08-01 16:26:19,168 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x55fcd12762ca <unknown>
+#1 0x55fcd0d1d3a3 <unknown>
+#2 0x55fcd0d6069f <unknown>
+#3 0x55fcd0d94ac6 <unknown>
+#4 0x55fcd0d8f5c6 <unknown>
+#5 0x55fcd0d8e705 <unknown>
+#6 0x55fcd0ce53d8 <unknown>
+#7 0x55fcd123b2ab <unknown>
+#8 0x55fcd123f0b9 <unknown>
+#9 0x55fcd1222139 <unknown>
+#10 0x55fcd123fc68 <unknown>
+#11 0x55fcd120660f <unknown>
+#12 0x55fcd0ce31f2 <unknown>
+#13 0x71497782a1ca <unknown>
+#14 0x71497782a28b __libc_start_main
+#15 0x55fcd0caab2a _start
+
+2025-08-01 16:26:19,168 - ERROR - ❌ RETRY 13 - FAILED AGAIN
+2025-08-01 16:26:19,168 - INFO - 
+=== RETRY 14/20 (Original Run #14) ===
+2025-08-01 16:26:19,168 - INFO - Starting single automation run
+2025-08-01 16:26:19,168 - INFO - Navigating to homepage
+2025-08-01 16:26:19,179 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x55fcd12762ca <unknown>
+#1 0x55fcd0d1d3a3 <unknown>
+#2 0x55fcd0d6069f <unknown>
+#3 0x55fcd0d94ac6 <unknown>
+#4 0x55fcd0d8f5c6 <unknown>
+#5 0x55fcd0d8e705 <unknown>
+#6 0x55fcd0ce53d8 <unknown>
+#7 0x55fcd123b2ab <unknown>
+#8 0x55fcd123f0b9 <unknown>
+#9 0x55fcd1222139 <unknown>
+#10 0x55fcd123fc68 <unknown>
+#11 0x55fcd120660f <unknown>
+#12 0x55fcd0ce31f2 <unknown>
+#13 0x71497782a1ca <unknown>
+#14 0x71497782a28b __libc_start_main
+#15 0x55fcd0caab2a _start
+
+2025-08-01 16:26:19,179 - ERROR - ❌ RETRY 14 - FAILED AGAIN
+2025-08-01 16:26:19,179 - INFO - 
+=== RETRY 15/20 (Original Run #15) ===
+2025-08-01 16:26:19,180 - INFO - Starting single automation run
+2025-08-01 16:26:19,180 - INFO - Navigating to homepage
+2025-08-01 16:26:19,189 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x55fcd12762ca <unknown>
+#1 0x55fcd0d1d3a3 <unknown>
+#2 0x55fcd0d6069f <unknown>
+#3 0x55fcd0d94ac6 <unknown>
+#4 0x55fcd0d8f5c6 <unknown>
+#5 0x55fcd0d8e705 <unknown>
+#6 0x55fcd0ce53d8 <unknown>
+#7 0x55fcd123b2ab <unknown>
+#8 0x55fcd123f0b9 <unknown>
+#9 0x55fcd1222139 <unknown>
+#10 0x55fcd123fc68 <unknown>
+#11 0x55fcd120660f <unknown>
+#12 0x55fcd0ce31f2 <unknown>
+#13 0x71497782a1ca <unknown>
+#14 0x71497782a28b __libc_start_main
+#15 0x55fcd0caab2a _start
+
+2025-08-01 16:26:19,190 - ERROR - ❌ RETRY 15 - FAILED AGAIN
+2025-08-01 16:26:19,190 - INFO - 
+=== RETRY 16/20 (Original Run #16) ===
+2025-08-01 16:26:19,190 - INFO - Starting single automation run
+2025-08-01 16:26:19,190 - INFO - Navigating to homepage
+2025-08-01 16:26:19,200 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x55fcd12762ca <unknown>
+#1 0x55fcd0d1d3a3 <unknown>
+#2 0x55fcd0d6069f <unknown>
+#3 0x55fcd0d94ac6 <unknown>
+#4 0x55fcd0d8f5c6 <unknown>
+#5 0x55fcd0d8e705 <unknown>
+#6 0x55fcd0ce53d8 <unknown>
+#7 0x55fcd123b2ab <unknown>
+#8 0x55fcd123f0b9 <unknown>
+#9 0x55fcd1222139 <unknown>
+#10 0x55fcd123fc68 <unknown>
+#11 0x55fcd120660f <unknown>
+#12 0x55fcd0ce31f2 <unknown>
+#13 0x71497782a1ca <unknown>
+#14 0x71497782a28b __libc_start_main
+#15 0x55fcd0caab2a _start
+
+2025-08-01 16:26:19,201 - ERROR - ❌ RETRY 16 - FAILED AGAIN
+2025-08-01 16:26:19,201 - INFO - 
+=== RETRY 17/20 (Original Run #17) ===
+2025-08-01 16:26:19,202 - INFO - Starting single automation run
+2025-08-01 16:26:19,202 - INFO - Navigating to homepage
+2025-08-01 16:26:19,213 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x55fcd12762ca <unknown>
+#1 0x55fcd0d1d3a3 <unknown>
+#2 0x55fcd0d6069f <unknown>
+#3 0x55fcd0d94ac6 <unknown>
+#4 0x55fcd0d8f5c6 <unknown>
+#5 0x55fcd0d8e705 <unknown>
+#6 0x55fcd0ce53d8 <unknown>
+#7 0x55fcd123b2ab <unknown>
+#8 0x55fcd123f0b9 <unknown>
+#9 0x55fcd1222139 <unknown>
+#10 0x55fcd123fc68 <unknown>
+#11 0x55fcd120660f <unknown>
+#12 0x55fcd0ce31f2 <unknown>
+#13 0x71497782a1ca <unknown>
+#14 0x71497782a28b __libc_start_main
+#15 0x55fcd0caab2a _start
+
+2025-08-01 16:26:19,215 - ERROR - ❌ RETRY 17 - FAILED AGAIN
+2025-08-01 16:26:19,215 - INFO - 
+=== RETRY 18/20 (Original Run #18) ===
+2025-08-01 16:26:19,216 - INFO - Starting single automation run
+2025-08-01 16:26:19,216 - INFO - Navigating to homepage
+2025-08-01 16:26:19,227 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x55fcd12762ca <unknown>
+#1 0x55fcd0d1d3a3 <unknown>
+#2 0x55fcd0d6069f <unknown>
+#3 0x55fcd0d94ac6 <unknown>
+#4 0x55fcd0d8f5c6 <unknown>
+#5 0x55fcd0d8e705 <unknown>
+#6 0x55fcd0ce53d8 <unknown>
+#7 0x55fcd123b2ab <unknown>
+#8 0x55fcd123f0b9 <unknown>
+#9 0x55fcd1222139 <unknown>
+#10 0x55fcd123fc68 <unknown>
+#11 0x55fcd120660f <unknown>
+#12 0x55fcd0ce31f2 <unknown>
+#13 0x71497782a1ca <unknown>
+#14 0x71497782a28b __libc_start_main
+#15 0x55fcd0caab2a _start
+
+2025-08-01 16:26:19,228 - ERROR - ❌ RETRY 18 - FAILED AGAIN
+2025-08-01 16:26:19,229 - INFO - 
+=== RETRY 19/20 (Original Run #19) ===
+2025-08-01 16:26:19,229 - INFO - Starting single automation run
+2025-08-01 16:26:19,230 - INFO - Navigating to homepage
+2025-08-01 16:26:19,243 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x55fcd12762ca <unknown>
+#1 0x55fcd0d1d3a3 <unknown>
+#2 0x55fcd0d6069f <unknown>
+#3 0x55fcd0d94ac6 <unknown>
+#4 0x55fcd0d8f5c6 <unknown>
+#5 0x55fcd0d8e705 <unknown>
+#6 0x55fcd0ce53d8 <unknown>
+#7 0x55fcd123b2ab <unknown>
+#8 0x55fcd123f0b9 <unknown>
+#9 0x55fcd1222139 <unknown>
+#10 0x55fcd123fc68 <unknown>
+#11 0x55fcd120660f <unknown>
+#12 0x55fcd0ce31f2 <unknown>
+#13 0x71497782a1ca <unknown>
+#14 0x71497782a28b __libc_start_main
+#15 0x55fcd0caab2a _start
+
+2025-08-01 16:26:19,244 - ERROR - ❌ RETRY 19 - FAILED AGAIN
+2025-08-01 16:26:19,244 - INFO - 
+=== RETRY 20/20 (Original Run #20) ===
+2025-08-01 16:26:19,244 - INFO - Starting single automation run
+2025-08-01 16:26:19,245 - INFO - Navigating to homepage
+2025-08-01 16:26:19,260 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x55fcd12762ca <unknown>
+#1 0x55fcd0d1d3a3 <unknown>
+#2 0x55fcd0d6069f <unknown>
+#3 0x55fcd0d94ac6 <unknown>
+#4 0x55fcd0d8f5c6 <unknown>
+#5 0x55fcd0d8e705 <unknown>
+#6 0x55fcd0ce53d8 <unknown>
+#7 0x55fcd123b2ab <unknown>
+#8 0x55fcd123f0b9 <unknown>
+#9 0x55fcd1222139 <unknown>
+#10 0x55fcd123fc68 <unknown>
+#11 0x55fcd120660f <unknown>
+#12 0x55fcd0ce31f2 <unknown>
+#13 0x71497782a1ca <unknown>
+#14 0x71497782a28b __libc_start_main
+#15 0x55fcd0caab2a _start
+
+2025-08-01 16:26:19,260 - ERROR - ❌ RETRY 20 - FAILED AGAIN
+2025-08-01 16:26:19,260 - INFO - 
+=== FINAL SUMMARY ===
+2025-08-01 16:26:19,260 - INFO - Total Successful: 0
+2025-08-01 16:26:19,260 - INFO - Total Failed: 20
+2025-08-01 16:26:19,260 - INFO - Success Rate: 0.0%
+2025-08-01 16:26:19,367 - INFO - Browser closed
+2025-08-01 16:26:39,961 - INFO - Chrome driver initialized successfully
+2025-08-01 16:26:40,074 - INFO - Loaded 6 customer records
+2025-08-01 16:26:40,074 - INFO - Starting full automation - 20 runs
+2025-08-01 16:26:40,074 - INFO - 
+=== RUN 1/20 ===
+2025-08-01 16:26:40,074 - INFO - Starting single automation run
+2025-08-01 16:26:40,074 - INFO - Navigating to homepage
+2025-08-01 16:26:43,651 - INFO - Homepage loaded successfully
+2025-08-01 16:26:43,651 - INFO - Clicking random product
+2025-08-01 16:26:47,048 - INFO - Random product clicked successfully
+2025-08-01 16:26:50,049 - INFO - Selecting random size
+2025-08-01 16:26:50,173 - INFO - Random size selected
+2025-08-01 16:26:50,173 - INFO - Setting random quantity
+2025-08-01 16:26:50,307 - INFO - Quantity set to 8
+2025-08-01 16:26:50,308 - INFO - Clicking add to cart
+2025-08-01 16:26:53,159 - INFO - Add to cart clicked
+2025-08-01 16:26:53,159 - INFO - Clicking view cart
+2025-08-01 16:26:56,078 - INFO - View cart clicked
+2025-08-01 16:26:56,078 - INFO - Clicking Order Now button
+2025-08-01 16:26:59,158 - INFO - Order Now clicked
+2025-08-01 16:26:59,159 - INFO - Filling checkout form
+2025-08-01 16:26:59,159 - INFO - Using customer data: {'name': 'John Smith', 'email': '11nam9xq@gmail.com', 'phone': '+880 1712-345678', 'city': 'Chittagong', 'address': 'Nasirabad, Chittagong'}
+2025-08-01 16:27:00,180 - INFO - Waiting 10 seconds before placing order...
+2025-08-01 16:27:10,180 - INFO - Checkout form filled successfully
+2025-08-01 16:27:10,180 - INFO - Clicking Place Order button
+2025-08-01 16:27:10,240 - INFO - Place Order clicked
+2025-08-01 16:27:10,240 - INFO - Verifying purchase success and customer information
+2025-08-01 16:27:10,280 - WARNING - Thank you page not found
+2025-08-01 16:27:10,281 - INFO - Single run results: {'homepage_navigation': True, 'random_product_click': True, 'random_size_selection': True, 'random_quantity_set': True, 'add_to_cart_click': True, 'view_cart_click': True, 'order_now_click': True, 'checkout_form_fill': True, 'place_order_click': True, 'purchase_verification': False}
+2025-08-01 16:27:10,281 - INFO - All steps passed: False
+2025-08-01 16:27:10,281 - ERROR - ❌ RUN 1 - FAILED
+2025-08-01 16:27:10,282 - INFO - Progress: 0/1 successful
+2025-08-01 16:27:10,282 - INFO - 
+=== RUN 2/20 ===
+2025-08-01 16:27:10,282 - INFO - Starting single automation run
+2025-08-01 16:27:10,283 - INFO - Navigating to homepage
+2025-08-01 16:27:14,217 - INFO - Homepage loaded successfully
+2025-08-01 16:27:14,218 - INFO - Clicking random product
+2025-08-01 16:27:17,244 - INFO - Random product clicked successfully
+2025-08-01 16:27:20,245 - INFO - Selecting random size
+2025-08-01 16:27:20,409 - INFO - Random size selected
+2025-08-01 16:27:20,412 - INFO - Setting random quantity
+2025-08-01 16:27:20,530 - INFO - Quantity set to 2
+2025-08-01 16:27:20,530 - INFO - Clicking add to cart
+2025-08-01 16:27:22,847 - INFO - Add to cart clicked
+2025-08-01 16:27:22,847 - INFO - Clicking view cart
+2025-08-01 16:27:25,982 - INFO - View cart clicked
+2025-08-01 16:27:25,983 - INFO - Clicking Order Now button
+2025-08-01 16:27:28,683 - INFO - Order Now clicked
+2025-08-01 16:27:28,683 - INFO - Filling checkout form
+2025-08-01 16:27:28,683 - INFO - Using customer data: {'name': nan, 'email': 'sr10axag@gmail.com', 'phone': '+880 1823-456789', 'city': 'Chittagong', 'address': 'Nasirabad, Chittagong'}
+2025-08-01 16:27:29,632 - INFO - Waiting 10 seconds before placing order...
+2025-08-01 16:27:39,633 - INFO - Checkout form filled successfully
+2025-08-01 16:27:39,633 - INFO - Clicking Place Order button
+2025-08-01 16:27:39,674 - INFO - Place Order clicked
+2025-08-01 16:27:39,674 - INFO - Verifying purchase success and customer information
+2025-08-01 16:27:39,694 - WARNING - Thank you page not found
+2025-08-01 16:27:39,694 - INFO - Single run results: {'homepage_navigation': True, 'random_product_click': True, 'random_size_selection': True, 'random_quantity_set': True, 'add_to_cart_click': True, 'view_cart_click': True, 'order_now_click': True, 'checkout_form_fill': True, 'place_order_click': True, 'purchase_verification': False}
+2025-08-01 16:27:39,694 - INFO - All steps passed: False
+2025-08-01 16:27:39,694 - ERROR - ❌ RUN 2 - FAILED
+2025-08-01 16:27:39,694 - INFO - Progress: 0/2 successful
+2025-08-01 16:27:39,694 - INFO - 
+=== RUN 3/20 ===
+2025-08-01 16:27:39,694 - INFO - Starting single automation run
+2025-08-01 16:27:39,694 - INFO - Navigating to homepage
+2025-08-01 16:27:42,889 - INFO - Homepage loaded successfully
+2025-08-01 16:27:42,889 - INFO - Clicking random product
+2025-08-01 16:27:46,223 - INFO - Random product clicked successfully
+2025-08-01 16:27:49,223 - INFO - Selecting random size
+2025-08-01 16:27:49,313 - INFO - Random size selected
+2025-08-01 16:27:49,313 - INFO - Setting random quantity
+2025-08-01 16:27:49,431 - INFO - Quantity set to 8
+2025-08-01 16:27:49,432 - INFO - Clicking add to cart
+2025-08-01 16:27:49,542 - INFO - Add to cart clicked
+2025-08-01 16:27:49,542 - INFO - Clicking view cart
+2025-08-01 16:27:49,560 - ERROR - Error clicking view cart: Alert Text: Please select some product options before adding this product to your cart.
+Message: unexpected alert open: {Alert text : Please select some product options before adding this product to your cart.}
+  (Session info: chrome=138.0.7204.168)
+Stacktrace:
+#0 0x559a1d9362ca <unknown>
+#1 0x559a1d3dd550 <unknown>
+#2 0x559a1d47b403 <unknown>
+#3 0x559a1d454993 <unknown>
+#4 0x559a1d420d6b <unknown>
+#5 0x559a1d422141 <unknown>
+#6 0x559a1d8fb2ab <unknown>
+#7 0x559a1d8ff0b9 <unknown>
+#8 0x559a1d8e2139 <unknown>
+#9 0x559a1d8ffc68 <unknown>
+#10 0x559a1d8c660f <unknown>
+#11 0x559a1d9241f8 <unknown>
+#12 0x559a1d9243d6 <unknown>
+#13 0x559a1d9355e6 <unknown>
+#14 0x79530569caa4 <unknown>
+#15 0x795305729c3c <unknown>
+
+2025-08-01 16:27:49,560 - INFO - Clicking Order Now button
+2025-08-01 16:27:59,847 - ERROR - Error clicking Order Now: Message: 
+Stacktrace:
+#0 0x559a1d9362ca <unknown>
+#1 0x559a1d3dd550 <unknown>
+#2 0x559a1d42f0f0 <unknown>
+#3 0x559a1d42f2e1 <unknown>
+#4 0x559a1d47d5e4 <unknown>
+#5 0x559a1d454bed <unknown>
+#6 0x559a1d47a9e6 <unknown>
+#7 0x559a1d454993 <unknown>
+#8 0x559a1d420d6b <unknown>
+#9 0x559a1d422141 <unknown>
+#10 0x559a1d8fb2ab <unknown>
+#11 0x559a1d8ff0b9 <unknown>
+#12 0x559a1d8e2139 <unknown>
+#13 0x559a1d8ffc68 <unknown>
+#14 0x559a1d8c660f <unknown>
+#15 0x559a1d9241f8 <unknown>
+#16 0x559a1d9243d6 <unknown>
+#17 0x559a1d9355e6 <unknown>
+#18 0x79530569caa4 <unknown>
+#19 0x795305729c3c <unknown>
+
+2025-08-01 16:27:59,848 - INFO - Filling checkout form
+2025-08-01 16:27:59,848 - INFO - Using customer data: {'name': 'Sarah Johnson', 'email': 'lgt2peo0@yahoo.com', 'phone': nan, 'city': 'Chittagong', 'address': 'Nasirabad, Chittagong'}
+2025-08-01 16:28:10,111 - ERROR - Error filling checkout form: Message: 
+Stacktrace:
+#0 0x559a1d9362ca <unknown>
+#1 0x559a1d3dd550 <unknown>
+#2 0x559a1d42f0f0 <unknown>
+#3 0x559a1d42f2e1 <unknown>
+#4 0x559a1d47d5e4 <unknown>
+#5 0x559a1d454bed <unknown>
+#6 0x559a1d47a9e6 <unknown>
+#7 0x559a1d454993 <unknown>
+#8 0x559a1d420d6b <unknown>
+#9 0x559a1d422141 <unknown>
+#10 0x559a1d8fb2ab <unknown>
+#11 0x559a1d8ff0b9 <unknown>
+#12 0x559a1d8e2139 <unknown>
+#13 0x559a1d8ffc68 <unknown>
+#14 0x559a1d8c660f <unknown>
+#15 0x559a1d9241f8 <unknown>
+#16 0x559a1d9243d6 <unknown>
+#17 0x559a1d9355e6 <unknown>
+#18 0x79530569caa4 <unknown>
+#19 0x795305729c3c <unknown>
+
+2025-08-01 16:28:10,113 - INFO - Clicking Place Order button
+2025-08-01 16:28:20,459 - ERROR - Error clicking Place Order: Message: 
+Stacktrace:
+#0 0x559a1d9362ca <unknown>
+#1 0x559a1d3dd550 <unknown>
+#2 0x559a1d42f0f0 <unknown>
+#3 0x559a1d42f2e1 <unknown>
+#4 0x559a1d47d5e4 <unknown>
+#5 0x559a1d454bed <unknown>
+#6 0x559a1d47a9e6 <unknown>
+#7 0x559a1d454993 <unknown>
+#8 0x559a1d420d6b <unknown>
+#9 0x559a1d422141 <unknown>
+#10 0x559a1d8fb2ab <unknown>
+#11 0x559a1d8ff0b9 <unknown>
+#12 0x559a1d8e2139 <unknown>
+#13 0x559a1d8ffc68 <unknown>
+#14 0x559a1d8c660f <unknown>
+#15 0x559a1d9241f8 <unknown>
+#16 0x559a1d9243d6 <unknown>
+#17 0x559a1d9355e6 <unknown>
+#18 0x79530569caa4 <unknown>
+#19 0x795305729c3c <unknown>
+
+2025-08-01 16:28:20,459 - INFO - Verifying purchase success and customer information
+2025-08-01 16:28:25,625 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ConnectionResetError(104, 'Connection reset by peer')': /session/b71d6f8548aec3aea7514de058701def
+2025-08-01 16:28:25,626 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x73c36cfa2c30>: Failed to establish a new connection: [Errno 111] Connection refused')': /session/b71d6f8548aec3aea7514de058701def
+2025-08-01 16:28:25,627 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x73c36cfa36b0>: Failed to establish a new connection: [Errno 111] Connection refused')': /session/b71d6f8548aec3aea7514de058701def
+2025-08-01 16:28:25,678 - INFO - Browser closed
+2025-08-01 16:28:27,952 - INFO - Chrome driver initialized successfully
+2025-08-01 16:28:28,083 - INFO - Loaded 6 customer records
+2025-08-01 16:28:28,083 - INFO - Starting full automation - 20 runs
+2025-08-01 16:28:28,083 - INFO - 
+=== RUN 1/20 ===
+2025-08-01 16:28:28,083 - INFO - Starting single automation run
+2025-08-01 16:28:28,083 - INFO - Navigating to homepage
+2025-08-01 16:28:32,411 - INFO - Homepage loaded successfully
+2025-08-01 16:28:32,411 - INFO - Clicking random product
+2025-08-01 16:28:35,238 - INFO - Random product clicked successfully
+2025-08-01 16:28:38,238 - INFO - Selecting random size
+2025-08-01 16:28:38,361 - INFO - Random size selected
+2025-08-01 16:28:38,361 - INFO - Setting random quantity
+2025-08-01 16:28:38,513 - INFO - Quantity set to 8
+2025-08-01 16:28:38,513 - INFO - Clicking add to cart
+2025-08-01 16:28:40,701 - INFO - Add to cart clicked
+2025-08-01 16:28:40,701 - INFO - Clicking view cart
+2025-08-01 16:28:43,768 - INFO - View cart clicked
+2025-08-01 16:28:43,768 - INFO - Clicking Order Now button
+2025-08-01 16:28:46,590 - INFO - Order Now clicked
+2025-08-01 16:28:46,591 - INFO - Filling checkout form
+2025-08-01 16:28:46,591 - INFO - Using customer data: {'name': 'John Smith', 'email': 'c0ymgr1h@outlook.com', 'phone': '+880 1712-345678', 'city': 'Dhaka', 'address': 'Banani, Dhaka'}
+2025-08-01 16:28:47,321 - INFO - Waiting 10 seconds before placing order...
+2025-08-01 16:28:57,322 - INFO - Checkout form filled successfully
+2025-08-01 16:28:57,322 - INFO - Clicking Place Order button
+2025-08-01 16:28:57,378 - INFO - Place Order clicked
+2025-08-01 16:28:57,379 - INFO - Waiting up to 10 seconds for order processing...
+2025-08-01 16:29:07,379 - INFO - Verifying purchase success and customer information
+2025-08-01 16:29:07,408 - INFO - ✅ Thank you page confirmed!
+2025-08-01 16:29:07,409 - INFO - Verifying customer details on thank you page
+2025-08-01 16:29:07,470 - INFO - Expected: Name='John Smith', Email='c0ymgr1h@outlook.com', Phone='+880 1712-345678', City='Dhaka'
+2025-08-01 16:29:07,470 - INFO - Displayed: Name='John Smith', Email='c0ymgr1h@outlook.com', Phone='+880 1712-345678', City='Dhaka'
+2025-08-01 16:29:07,470 - INFO - ✅ CUSTOMER DETAILS VERIFIED - All information matches!
+2025-08-01 16:29:07,470 - INFO - Single run results: {'homepage_navigation': True, 'random_product_click': True, 'random_size_selection': True, 'random_quantity_set': True, 'add_to_cart_click': True, 'view_cart_click': True, 'order_now_click': True, 'checkout_form_fill': True, 'place_order_click': True, 'purchase_verification': True}
+2025-08-01 16:29:07,470 - INFO - All steps passed: True
+2025-08-01 16:29:07,471 - INFO - ✅ RUN 1 - SUCCESS
+2025-08-01 16:29:07,471 - INFO - Progress: 1/1 successful
+2025-08-01 16:29:07,471 - INFO - 
+=== RUN 2/20 ===
+2025-08-01 16:29:07,471 - INFO - Starting single automation run
+2025-08-01 16:29:07,471 - INFO - Navigating to homepage
+2025-08-01 16:29:09,925 - INFO - Homepage loaded successfully
+2025-08-01 16:29:09,925 - INFO - Clicking random product
+2025-08-01 16:29:13,387 - INFO - Random product clicked successfully
+2025-08-01 16:29:16,388 - INFO - Selecting random size
+2025-08-01 16:29:16,512 - INFO - Random size selected
+2025-08-01 16:29:16,512 - INFO - Setting random quantity
+2025-08-01 16:29:16,638 - INFO - Quantity set to 6
+2025-08-01 16:29:16,638 - INFO - Clicking add to cart
+2025-08-01 16:29:19,417 - INFO - Add to cart clicked
+2025-08-01 16:29:19,417 - INFO - Clicking view cart
+2025-08-01 16:29:22,259 - INFO - View cart clicked
+2025-08-01 16:29:22,259 - INFO - Clicking Order Now button
+2025-08-01 16:29:25,251 - INFO - Order Now clicked
+2025-08-01 16:29:25,251 - INFO - Filling checkout form
+2025-08-01 16:29:25,251 - INFO - Using customer data: {'name': nan, 'email': 'fj4ycegi@yahoo.com', 'phone': '+880 1823-456789', 'city': 'Dhaka', 'address': 'Uttara, Dhaka'}
+2025-08-01 16:29:25,929 - INFO - Waiting 10 seconds before placing order...
+2025-08-01 16:29:35,930 - INFO - Checkout form filled successfully
+2025-08-01 16:29:35,930 - INFO - Clicking Place Order button
+2025-08-01 16:29:35,990 - INFO - Place Order clicked
+2025-08-01 16:29:35,990 - INFO - Waiting up to 10 seconds for order processing...
+2025-08-01 16:29:45,990 - INFO - Verifying purchase success and customer information
+2025-08-01 16:29:46,011 - INFO - ✅ Thank you page confirmed!
+2025-08-01 16:29:46,011 - INFO - Verifying customer details on thank you page
+2025-08-01 16:29:46,057 - INFO - Expected: Name='nan', Email='fj4ycegi@yahoo.com', Phone='+880 1823-456789', City='Dhaka'
+2025-08-01 16:29:46,057 - INFO - Displayed: Name='nan', Email='fj4ycegi@yahoo.com', Phone='+880 1823-456789', City='Dhaka'
+2025-08-01 16:29:46,057 - ERROR - Error verifying customer details: 'float' object has no attribute 'lower'
+2025-08-01 16:29:46,057 - INFO - Single run results: {'homepage_navigation': True, 'random_product_click': True, 'random_size_selection': True, 'random_quantity_set': True, 'add_to_cart_click': True, 'view_cart_click': True, 'order_now_click': True, 'checkout_form_fill': True, 'place_order_click': True, 'purchase_verification': False}
+2025-08-01 16:29:46,057 - INFO - All steps passed: False
+2025-08-01 16:29:46,057 - ERROR - ❌ RUN 2 - FAILED
+2025-08-01 16:29:46,057 - INFO - Progress: 1/2 successful
+2025-08-01 16:29:46,057 - INFO - 
+=== RUN 3/20 ===
+2025-08-01 16:29:46,057 - INFO - Starting single automation run
+2025-08-01 16:29:46,058 - INFO - Navigating to homepage
+2025-08-01 16:29:48,457 - INFO - Homepage loaded successfully
+2025-08-01 16:29:48,457 - INFO - Clicking random product
+2025-08-01 16:29:51,715 - INFO - Random product clicked successfully
+2025-08-01 16:29:54,715 - INFO - Selecting random size
+2025-08-01 16:29:54,794 - INFO - Random size selected
+2025-08-01 16:29:54,794 - INFO - Setting random quantity
+2025-08-01 16:29:54,887 - INFO - Quantity set to 6
+2025-08-01 16:29:54,887 - INFO - Clicking add to cart
+2025-08-01 16:29:54,982 - INFO - Add to cart clicked
+2025-08-01 16:29:54,982 - INFO - Clicking view cart
+2025-08-01 16:29:55,000 - ERROR - Error clicking view cart: Alert Text: Please select some product options before adding this product to your cart.
+Message: unexpected alert open: {Alert text : Please select some product options before adding this product to your cart.}
+  (Session info: chrome=138.0.7204.168)
+Stacktrace:
+#0 0x5a085c1582ca <unknown>
+#1 0x5a085bbff550 <unknown>
+#2 0x5a085bc9d403 <unknown>
+#3 0x5a085bc76993 <unknown>
+#4 0x5a085bc42d6b <unknown>
+#5 0x5a085bc44141 <unknown>
+#6 0x5a085c11d2ab <unknown>
+#7 0x5a085c1210b9 <unknown>
+#8 0x5a085c104139 <unknown>
+#9 0x5a085c121c68 <unknown>
+#10 0x5a085c0e860f <unknown>
+#11 0x5a085c1461f8 <unknown>
+#12 0x5a085c1463d6 <unknown>
+#13 0x5a085c1575e6 <unknown>
+#14 0x71f58ee9caa4 <unknown>
+#15 0x71f58ef29c3c <unknown>
+
+2025-08-01 16:29:55,001 - INFO - Clicking Order Now button
+2025-08-01 16:29:56,557 - ERROR - Error clicking Order Now: Alert Text: Please select some product options before adding this product to your cart.
+Message: unexpected alert open: {Alert text : Please select some product options before adding this product to your cart.}
+  (Session info: chrome=138.0.7204.168)
+Stacktrace:
+#0 0x5a085c1582ca <unknown>
+#1 0x5a085bbff550 <unknown>
+#2 0x5a085bc9d403 <unknown>
+#3 0x5a085bc76993 <unknown>
+#4 0x5a085bc42d6b <unknown>
+#5 0x5a085bc44141 <unknown>
+#6 0x5a085c11d2ab <unknown>
+#7 0x5a085c1210b9 <unknown>
+#8 0x5a085c104139 <unknown>
+#9 0x5a085c121c68 <unknown>
+#10 0x5a085c0e860f <unknown>
+#11 0x5a085c1461f8 <unknown>
+#12 0x5a085c1463d6 <unknown>
+#13 0x5a085c1575e6 <unknown>
+#14 0x71f58ee9caa4 <unknown>
+#15 0x71f58ef29c3c <unknown>
+
+2025-08-01 16:29:56,557 - INFO - Filling checkout form
+2025-08-01 16:29:56,557 - INFO - Using customer data: {'name': 'Sarah Johnson', 'email': '5lpjxa0t@yahoo.com', 'phone': nan, 'city': 'Dhaka', 'address': 'Gulshan, Dhaka'}
+2025-08-01 16:30:06,781 - ERROR - Error filling checkout form: Message: 
+Stacktrace:
+#0 0x5a085c1582ca <unknown>
+#1 0x5a085bbff550 <unknown>
+#2 0x5a085bc510f0 <unknown>
+#3 0x5a085bc512e1 <unknown>
+#4 0x5a085bc9f5e4 <unknown>
+#5 0x5a085bc76bed <unknown>
+#6 0x5a085bc9c9e6 <unknown>
+#7 0x5a085bc76993 <unknown>
+#8 0x5a085bc42d6b <unknown>
+#9 0x5a085bc44141 <unknown>
+#10 0x5a085c11d2ab <unknown>
+#11 0x5a085c1210b9 <unknown>
+#12 0x5a085c104139 <unknown>
+#13 0x5a085c121c68 <unknown>
+#14 0x5a085c0e860f <unknown>
+#15 0x5a085c1461f8 <unknown>
+#16 0x5a085c1463d6 <unknown>
+#17 0x5a085c1575e6 <unknown>
+#18 0x71f58ee9caa4 <unknown>
+#19 0x71f58ef29c3c <unknown>
+
+2025-08-01 16:30:06,781 - INFO - Clicking Place Order button
+2025-08-01 16:30:17,015 - ERROR - Error clicking Place Order: Message: 
+Stacktrace:
+#0 0x5a085c1582ca <unknown>
+#1 0x5a085bbff550 <unknown>
+#2 0x5a085bc510f0 <unknown>
+#3 0x5a085bc512e1 <unknown>
+#4 0x5a085bc9f5e4 <unknown>
+#5 0x5a085bc76bed <unknown>
+#6 0x5a085bc9c9e6 <unknown>
+#7 0x5a085bc76993 <unknown>
+#8 0x5a085bc42d6b <unknown>
+#9 0x5a085bc44141 <unknown>
+#10 0x5a085c11d2ab <unknown>
+#11 0x5a085c1210b9 <unknown>
+#12 0x5a085c104139 <unknown>
+#13 0x5a085c121c68 <unknown>
+#14 0x5a085c0e860f <unknown>
+#15 0x5a085c1461f8 <unknown>
+#16 0x5a085c1463d6 <unknown>
+#17 0x5a085c1575e6 <unknown>
+#18 0x71f58ee9caa4 <unknown>
+#19 0x71f58ef29c3c <unknown>
+
+2025-08-01 16:30:17,015 - INFO - Verifying purchase success and customer information
+2025-08-01 16:30:27,228 - ERROR - Error verifying purchase: Message: 
+Stacktrace:
+#0 0x5a085c1582ca <unknown>
+#1 0x5a085bbff550 <unknown>
+#2 0x5a085bc510f0 <unknown>
+#3 0x5a085bc512e1 <unknown>
+#4 0x5a085bc9f5e4 <unknown>
+#5 0x5a085bc76bed <unknown>
+#6 0x5a085bc9c9e6 <unknown>
+#7 0x5a085bc76993 <unknown>
+#8 0x5a085bc42d6b <unknown>
+#9 0x5a085bc44141 <unknown>
+#10 0x5a085c11d2ab <unknown>
+#11 0x5a085c1210b9 <unknown>
+#12 0x5a085c104139 <unknown>
+#13 0x5a085c121c68 <unknown>
+#14 0x5a085c0e860f <unknown>
+#15 0x5a085c1461f8 <unknown>
+#16 0x5a085c1463d6 <unknown>
+#17 0x5a085c1575e6 <unknown>
+#18 0x71f58ee9caa4 <unknown>
+#19 0x71f58ef29c3c <unknown>
+
+2025-08-01 16:30:27,229 - INFO - Single run results: {'homepage_navigation': True, 'random_product_click': True, 'random_size_selection': True, 'random_quantity_set': True, 'add_to_cart_click': True, 'view_cart_click': False, 'order_now_click': False, 'checkout_form_fill': False, 'place_order_click': False, 'purchase_verification': False}
+2025-08-01 16:30:27,229 - INFO - All steps passed: False
+2025-08-01 16:30:27,229 - ERROR - ❌ RUN 3 - FAILED
+2025-08-01 16:30:27,229 - INFO - Progress: 1/3 successful
+2025-08-01 16:30:27,229 - INFO - 
+=== RUN 4/20 ===
+2025-08-01 16:30:27,229 - INFO - Starting single automation run
+2025-08-01 16:30:27,229 - INFO - Navigating to homepage
+2025-08-01 16:30:29,596 - INFO - Homepage loaded successfully
+2025-08-01 16:30:29,596 - INFO - Clicking random product
+2025-08-01 16:30:32,642 - INFO - Random product clicked successfully
+2025-08-01 16:30:35,643 - INFO - Selecting random size
+2025-08-01 16:30:35,741 - INFO - Random size selected
+2025-08-01 16:30:35,741 - INFO - Setting random quantity
+2025-08-01 16:30:35,844 - INFO - Quantity set to 7
+2025-08-01 16:30:35,845 - INFO - Clicking add to cart
+2025-08-01 16:30:38,518 - INFO - Add to cart clicked
+2025-08-01 16:30:38,518 - INFO - Clicking view cart
+2025-08-01 16:30:41,751 - INFO - View cart clicked
+2025-08-01 16:30:41,752 - INFO - Clicking Order Now button
+2025-08-01 16:30:43,949 - INFO - Order Now clicked
+2025-08-01 16:30:43,950 - INFO - Filling checkout form
+2025-08-01 16:30:43,950 - INFO - Using customer data: {'name': 'Mike Wilson', 'email': '6prbatg7@hotmail.com', 'phone': '+880 1934-567890', 'city': 'Chittagong', 'address': 'Nasirabad, Chittagong'}
+2025-08-01 16:30:44,822 - INFO - Waiting 10 seconds before placing order...
+2025-08-01 16:30:54,823 - INFO - Checkout form filled successfully
+2025-08-01 16:30:54,823 - INFO - Clicking Place Order button
+2025-08-01 16:30:54,860 - INFO - Place Order clicked
+2025-08-01 16:30:54,860 - INFO - Waiting up to 10 seconds for order processing...
+2025-08-01 16:31:04,860 - INFO - Verifying purchase success and customer information
+2025-08-01 16:31:05,469 - INFO - ✅ Thank you page confirmed!
+2025-08-01 16:31:05,470 - INFO - Verifying customer details on thank you page
+2025-08-01 16:31:05,518 - INFO - Expected: Name='Mike Wilson', Email='6prbatg7@hotmail.com', Phone='+880 1934-567890', City='Chittagong'
+2025-08-01 16:31:05,518 - INFO - Displayed: Name='Mike Wilson', Email='6prbatg7@hotmail.com', Phone='+880 1934-567890', City='Chittagong'
+2025-08-01 16:31:05,519 - INFO - ✅ CUSTOMER DETAILS VERIFIED - All information matches!
+2025-08-01 16:31:05,519 - INFO - Single run results: {'homepage_navigation': True, 'random_product_click': True, 'random_size_selection': True, 'random_quantity_set': True, 'add_to_cart_click': True, 'view_cart_click': True, 'order_now_click': True, 'checkout_form_fill': True, 'place_order_click': True, 'purchase_verification': True}
+2025-08-01 16:31:05,519 - INFO - All steps passed: True
+2025-08-01 16:31:05,519 - INFO - ✅ RUN 4 - SUCCESS
+2025-08-01 16:31:05,519 - INFO - Progress: 2/4 successful
+2025-08-01 16:31:05,519 - INFO - 
+=== RUN 5/20 ===
+2025-08-01 16:31:05,519 - INFO - Starting single automation run
+2025-08-01 16:31:05,519 - INFO - Navigating to homepage
+2025-08-01 16:31:08,887 - INFO - Homepage loaded successfully
+2025-08-01 16:31:08,887 - INFO - Clicking random product
+2025-08-01 16:31:12,533 - INFO - Random product clicked successfully
+2025-08-01 16:31:15,534 - INFO - Selecting random size
+2025-08-01 16:31:15,812 - INFO - Random size selected
+2025-08-01 16:31:15,812 - INFO - Setting random quantity
+2025-08-01 16:31:16,097 - INFO - Quantity set to 2
+2025-08-01 16:31:16,097 - INFO - Clicking add to cart
+2025-08-01 16:31:18,911 - INFO - Add to cart clicked
+2025-08-01 16:31:18,911 - INFO - Clicking view cart
+2025-08-01 16:31:22,523 - INFO - View cart clicked
+2025-08-01 16:31:22,523 - INFO - Clicking Order Now button
+2025-08-01 16:31:25,690 - INFO - Order Now clicked
+2025-08-01 16:31:25,691 - INFO - Filling checkout form
+2025-08-01 16:31:25,692 - INFO - Using customer data: {'name': nan, 'email': '9mvnwbdv@outlook.com', 'phone': nan, 'city': 'Chittagong', 'address': 'Halishahar, Chittagong'}
+2025-08-01 16:31:28,446 - INFO - Waiting 10 seconds before placing order...
+2025-08-01 16:31:38,447 - INFO - Checkout form filled successfully
+2025-08-01 16:31:38,447 - INFO - Clicking Place Order button
+2025-08-01 16:31:38,507 - INFO - Place Order clicked
+2025-08-01 16:31:38,507 - INFO - Waiting up to 10 seconds for order processing...
+2025-08-01 16:31:48,507 - INFO - Verifying purchase success and customer information
+2025-08-01 16:31:48,521 - WARNING - Thank you page not found
+2025-08-01 16:31:48,521 - INFO - Single run results: {'homepage_navigation': True, 'random_product_click': True, 'random_size_selection': True, 'random_quantity_set': True, 'add_to_cart_click': True, 'view_cart_click': True, 'order_now_click': True, 'checkout_form_fill': True, 'place_order_click': True, 'purchase_verification': False}
+2025-08-01 16:31:48,521 - INFO - All steps passed: False
+2025-08-01 16:31:48,521 - ERROR - ❌ RUN 5 - FAILED
+2025-08-01 16:31:48,521 - INFO - Progress: 2/5 successful
+2025-08-01 16:31:48,521 - INFO - 
+=== RUN 6/20 ===
+2025-08-01 16:31:48,521 - INFO - Starting single automation run
+2025-08-01 16:31:48,521 - INFO - Navigating to homepage
+2025-08-01 16:31:52,334 - INFO - Homepage loaded successfully
+2025-08-01 16:31:52,334 - INFO - Clicking random product
+2025-08-01 16:31:55,836 - INFO - Random product clicked successfully
+2025-08-01 16:31:58,836 - INFO - Selecting random size
+2025-08-01 16:31:58,984 - INFO - Random size selected
+2025-08-01 16:31:58,984 - INFO - Setting random quantity
+2025-08-01 16:31:59,204 - INFO - Quantity set to 3
+2025-08-01 16:31:59,204 - INFO - Clicking add to cart
+2025-08-01 16:32:01,572 - INFO - Add to cart clicked
+2025-08-01 16:32:01,572 - INFO - Clicking view cart
+2025-08-01 16:32:02,987 - INFO - View cart clicked
+2025-08-01 16:32:02,987 - INFO - Clicking Order Now button
+2025-08-01 16:32:03,065 - ERROR - Error clicking Order Now: 'NoneType' object has no attribute 'is_displayed'
+2025-08-01 16:32:03,065 - INFO - Filling checkout form
+2025-08-01 16:32:03,066 - INFO - Using customer data: {'name': 'Lisa Chen', 'email': '7jwgkfx7@outlook.com', 'phone': '+880 1645-678901', 'city': 'Dhaka', 'address': 'Mirpur, Dhaka'}
+2025-08-01 16:32:03,091 - ERROR - Error filling checkout form: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.168)
+Stacktrace:
+#0 0x5a085c1582ca <unknown>
+#1 0x5a085bbff550 <unknown>
+#2 0x5a085bbd4230 <unknown>
+#3 0x5a085bc7ee98 <unknown>
+#4 0x5a085bc9c38c <unknown>
+#5 0x5a085bc76993 <unknown>
+#6 0x5a085bc42d6b <unknown>
+#7 0x5a085bc44141 <unknown>
+#8 0x5a085c11d2ab <unknown>
+#9 0x5a085c1210b9 <unknown>
+#10 0x5a085c104139 <unknown>
+#11 0x5a085c121c68 <unknown>
+#12 0x5a085c0e860f <unknown>
+#13 0x5a085c1461f8 <unknown>
+#14 0x5a085c1463d6 <unknown>
+#15 0x5a085c1575e6 <unknown>
+#16 0x71f58ee9caa4 <unknown>
+#17 0x71f58ef29c3c <unknown>
+
+2025-08-01 16:32:03,092 - INFO - Clicking Place Order button
+2025-08-01 16:32:03,110 - ERROR - Error clicking Place Order: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.168)
+Stacktrace:
+#0 0x5a085c1582ca <unknown>
+#1 0x5a085bbff550 <unknown>
+#2 0x5a085bbd4230 <unknown>
+#3 0x5a085bc7ee98 <unknown>
+#4 0x5a085bc9c38c <unknown>
+#5 0x5a085bc76993 <unknown>
+#6 0x5a085bc42d6b <unknown>
+#7 0x5a085bc44141 <unknown>
+#8 0x5a085c11d2ab <unknown>
+#9 0x5a085c1210b9 <unknown>
+#10 0x5a085c104139 <unknown>
+#11 0x5a085c121c68 <unknown>
+#12 0x5a085c0e860f <unknown>
+#13 0x5a085c1461f8 <unknown>
+#14 0x5a085c1463d6 <unknown>
+#15 0x5a085c1575e6 <unknown>
+#16 0x71f58ee9caa4 <unknown>
+#17 0x71f58ef29c3c <unknown>
+
+2025-08-01 16:32:03,110 - INFO - Verifying purchase success and customer information
+2025-08-01 16:32:03,128 - ERROR - Error verifying purchase: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.168)
+Stacktrace:
+#0 0x5a085c1582ca <unknown>
+#1 0x5a085bbff550 <unknown>
+#2 0x5a085bbd4230 <unknown>
+#3 0x5a085bc7ee98 <unknown>
+#4 0x5a085bc9c38c <unknown>
+#5 0x5a085bc76993 <unknown>
+#6 0x5a085bc42d6b <unknown>
+#7 0x5a085bc44141 <unknown>
+#8 0x5a085c11d2ab <unknown>
+#9 0x5a085c1210b9 <unknown>
+#10 0x5a085c104139 <unknown>
+#11 0x5a085c121c68 <unknown>
+#12 0x5a085c0e860f <unknown>
+#13 0x5a085c1461f8 <unknown>
+#14 0x5a085c1463d6 <unknown>
+#15 0x5a085c1575e6 <unknown>
+#16 0x71f58ee9caa4 <unknown>
+#17 0x71f58ef29c3c <unknown>
+
+2025-08-01 16:32:03,128 - INFO - Single run results: {'homepage_navigation': True, 'random_product_click': True, 'random_size_selection': True, 'random_quantity_set': True, 'add_to_cart_click': True, 'view_cart_click': True, 'order_now_click': False, 'checkout_form_fill': False, 'place_order_click': False, 'purchase_verification': False}
+2025-08-01 16:32:03,128 - INFO - All steps passed: False
+2025-08-01 16:32:03,128 - ERROR - ❌ RUN 6 - FAILED
+2025-08-01 16:32:03,128 - INFO - Progress: 2/6 successful
+2025-08-01 16:32:03,129 - INFO - 
+=== RUN 7/20 ===
+2025-08-01 16:32:03,129 - INFO - Starting single automation run
+2025-08-01 16:32:03,129 - INFO - Navigating to homepage
+2025-08-01 16:32:03,148 - ERROR - Error during single automation: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.168)
+Stacktrace:
+#0 0x5a085c1582ca <unknown>
+#1 0x5a085bbff550 <unknown>
+#2 0x5a085bbd4230 <unknown>
+#3 0x5a085bc7ee98 <unknown>
+#4 0x5a085bc9c38c <unknown>
+#5 0x5a085bc76993 <unknown>
+#6 0x5a085bc42d6b <unknown>
+#7 0x5a085bc44141 <unknown>
+#8 0x5a085c11d2ab <unknown>
+#9 0x5a085c1210b9 <unknown>
+#10 0x5a085c104139 <unknown>
+#11 0x5a085c121c68 <unknown>
+#12 0x5a085c0e860f <unknown>
+#13 0x5a085c1461f8 <unknown>
+#14 0x5a085c1463d6 <unknown>
+#15 0x5a085c1575e6 <unknown>
+#16 0x71f58ee9caa4 <unknown>
+#17 0x71f58ef29c3c <unknown>
+
+2025-08-01 16:32:03,148 - ERROR - ❌ RUN 7 - FAILED
+2025-08-01 16:32:03,148 - INFO - Progress: 2/7 successful
+2025-08-01 16:32:03,148 - INFO - 
+=== RUN 8/20 ===
+2025-08-01 16:32:03,148 - INFO - Starting single automation run
+2025-08-01 16:32:03,148 - INFO - Navigating to homepage
+2025-08-01 16:32:03,164 - ERROR - Error during single automation: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.168)
+Stacktrace:
+#0 0x5a085c1582ca <unknown>
+#1 0x5a085bbff550 <unknown>
+#2 0x5a085bbd4230 <unknown>
+#3 0x5a085bc7ee98 <unknown>
+#4 0x5a085bc9c38c <unknown>
+#5 0x5a085bc76993 <unknown>
+#6 0x5a085bc42d6b <unknown>
+#7 0x5a085bc44141 <unknown>
+#8 0x5a085c11d2ab <unknown>
+#9 0x5a085c1210b9 <unknown>
+#10 0x5a085c104139 <unknown>
+#11 0x5a085c121c68 <unknown>
+#12 0x5a085c0e860f <unknown>
+#13 0x5a085c1461f8 <unknown>
+#14 0x5a085c1463d6 <unknown>
+#15 0x5a085c1575e6 <unknown>
+#16 0x71f58ee9caa4 <unknown>
+#17 0x71f58ef29c3c <unknown>
+
+2025-08-01 16:32:03,164 - ERROR - ❌ RUN 8 - FAILED
+2025-08-01 16:32:03,164 - INFO - Progress: 2/8 successful
+2025-08-01 16:32:03,165 - INFO - 
+=== RUN 9/20 ===
+2025-08-01 16:32:03,166 - INFO - Starting single automation run
+2025-08-01 16:32:03,166 - INFO - Navigating to homepage
+2025-08-01 16:32:03,176 - ERROR - Error during single automation: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.168)
+Stacktrace:
+#0 0x5a085c1582ca <unknown>
+#1 0x5a085bbff550 <unknown>
+#2 0x5a085bbd4230 <unknown>
+#3 0x5a085bc7ee98 <unknown>
+#4 0x5a085bc9c38c <unknown>
+#5 0x5a085bc76993 <unknown>
+#6 0x5a085bc42d6b <unknown>
+#7 0x5a085bc44141 <unknown>
+#8 0x5a085c11d2ab <unknown>
+#9 0x5a085c1210b9 <unknown>
+#10 0x5a085c104139 <unknown>
+#11 0x5a085c121c68 <unknown>
+#12 0x5a085c0e860f <unknown>
+#13 0x5a085c1461f8 <unknown>
+#14 0x5a085c1463d6 <unknown>
+#15 0x5a085c1575e6 <unknown>
+#16 0x71f58ee9caa4 <unknown>
+#17 0x71f58ef29c3c <unknown>
+
+2025-08-01 16:32:03,177 - ERROR - ❌ RUN 9 - FAILED
+2025-08-01 16:32:03,181 - INFO - Progress: 2/9 successful
+2025-08-01 16:32:03,181 - INFO - 
+=== RUN 10/20 ===
+2025-08-01 16:32:03,182 - INFO - Starting single automation run
+2025-08-01 16:32:03,182 - INFO - Navigating to homepage
+2025-08-01 16:32:03,193 - ERROR - Error during single automation: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.168)
+Stacktrace:
+#0 0x5a085c1582ca <unknown>
+#1 0x5a085bbff550 <unknown>
+#2 0x5a085bbd4230 <unknown>
+#3 0x5a085bc7ee98 <unknown>
+#4 0x5a085bc9c38c <unknown>
+#5 0x5a085bc76993 <unknown>
+#6 0x5a085bc42d6b <unknown>
+#7 0x5a085bc44141 <unknown>
+#8 0x5a085c11d2ab <unknown>
+#9 0x5a085c1210b9 <unknown>
+#10 0x5a085c104139 <unknown>
+#11 0x5a085c121c68 <unknown>
+#12 0x5a085c0e860f <unknown>
+#13 0x5a085c1461f8 <unknown>
+#14 0x5a085c1463d6 <unknown>
+#15 0x5a085c1575e6 <unknown>
+#16 0x71f58ee9caa4 <unknown>
+#17 0x71f58ef29c3c <unknown>
+
+2025-08-01 16:32:03,194 - ERROR - ❌ RUN 10 - FAILED
+2025-08-01 16:32:03,194 - INFO - Progress: 2/10 successful
+2025-08-01 16:32:03,194 - INFO - 
+=== RUN 11/20 ===
+2025-08-01 16:32:03,194 - INFO - Starting single automation run
+2025-08-01 16:32:03,194 - INFO - Navigating to homepage
+2025-08-01 16:32:03,206 - ERROR - Error during single automation: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.168)
+Stacktrace:
+#0 0x5a085c1582ca <unknown>
+#1 0x5a085bbff550 <unknown>
+#2 0x5a085bbd4230 <unknown>
+#3 0x5a085bc7ee98 <unknown>
+#4 0x5a085bc9c38c <unknown>
+#5 0x5a085bc76993 <unknown>
+#6 0x5a085bc42d6b <unknown>
+#7 0x5a085bc44141 <unknown>
+#8 0x5a085c11d2ab <unknown>
+#9 0x5a085c1210b9 <unknown>
+#10 0x5a085c104139 <unknown>
+#11 0x5a085c121c68 <unknown>
+#12 0x5a085c0e860f <unknown>
+#13 0x5a085c1461f8 <unknown>
+#14 0x5a085c1463d6 <unknown>
+#15 0x5a085c1575e6 <unknown>
+#16 0x71f58ee9caa4 <unknown>
+#17 0x71f58ef29c3c <unknown>
+
+2025-08-01 16:32:03,207 - ERROR - ❌ RUN 11 - FAILED
+2025-08-01 16:32:03,207 - INFO - Progress: 2/11 successful
+2025-08-01 16:32:03,207 - INFO - 
+=== RUN 12/20 ===
+2025-08-01 16:32:03,207 - INFO - Starting single automation run
+2025-08-01 16:32:03,207 - INFO - Navigating to homepage
+2025-08-01 16:32:03,219 - ERROR - Error during single automation: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.168)
+Stacktrace:
+#0 0x5a085c1582ca <unknown>
+#1 0x5a085bbff550 <unknown>
+#2 0x5a085bbd4230 <unknown>
+#3 0x5a085bc7ee98 <unknown>
+#4 0x5a085bc9c38c <unknown>
+#5 0x5a085bc76993 <unknown>
+#6 0x5a085bc42d6b <unknown>
+#7 0x5a085bc44141 <unknown>
+#8 0x5a085c11d2ab <unknown>
+#9 0x5a085c1210b9 <unknown>
+#10 0x5a085c104139 <unknown>
+#11 0x5a085c121c68 <unknown>
+#12 0x5a085c0e860f <unknown>
+#13 0x5a085c1461f8 <unknown>
+#14 0x5a085c1463d6 <unknown>
+#15 0x5a085c1575e6 <unknown>
+#16 0x71f58ee9caa4 <unknown>
+#17 0x71f58ef29c3c <unknown>
+
+2025-08-01 16:32:03,219 - ERROR - ❌ RUN 12 - FAILED
+2025-08-01 16:32:03,219 - INFO - Progress: 2/12 successful
+2025-08-01 16:32:03,219 - INFO - 
+=== RUN 13/20 ===
+2025-08-01 16:32:03,219 - INFO - Starting single automation run
+2025-08-01 16:32:03,219 - INFO - Navigating to homepage
+2025-08-01 16:32:03,231 - ERROR - Error during single automation: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.168)
+Stacktrace:
+#0 0x5a085c1582ca <unknown>
+#1 0x5a085bbff550 <unknown>
+#2 0x5a085bbd4230 <unknown>
+#3 0x5a085bc7ee98 <unknown>
+#4 0x5a085bc9c38c <unknown>
+#5 0x5a085bc76993 <unknown>
+#6 0x5a085bc42d6b <unknown>
+#7 0x5a085bc44141 <unknown>
+#8 0x5a085c11d2ab <unknown>
+#9 0x5a085c1210b9 <unknown>
+#10 0x5a085c104139 <unknown>
+#11 0x5a085c121c68 <unknown>
+#12 0x5a085c0e860f <unknown>
+#13 0x5a085c1461f8 <unknown>
+#14 0x5a085c1463d6 <unknown>
+#15 0x5a085c1575e6 <unknown>
+#16 0x71f58ee9caa4 <unknown>
+#17 0x71f58ef29c3c <unknown>
+
+2025-08-01 16:32:03,231 - ERROR - ❌ RUN 13 - FAILED
+2025-08-01 16:32:03,232 - INFO - Progress: 2/13 successful
+2025-08-01 16:32:03,232 - INFO - 
+=== RUN 14/20 ===
+2025-08-01 16:32:03,232 - INFO - Starting single automation run
+2025-08-01 16:32:03,232 - INFO - Navigating to homepage
+2025-08-01 16:32:03,242 - ERROR - Error during single automation: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.168)
+Stacktrace:
+#0 0x5a085c1582ca <unknown>
+#1 0x5a085bbff550 <unknown>
+#2 0x5a085bbd4230 <unknown>
+#3 0x5a085bc7ee98 <unknown>
+#4 0x5a085bc9c38c <unknown>
+#5 0x5a085bc76993 <unknown>
+#6 0x5a085bc42d6b <unknown>
+#7 0x5a085bc44141 <unknown>
+#8 0x5a085c11d2ab <unknown>
+#9 0x5a085c1210b9 <unknown>
+#10 0x5a085c104139 <unknown>
+#11 0x5a085c121c68 <unknown>
+#12 0x5a085c0e860f <unknown>
+#13 0x5a085c1461f8 <unknown>
+#14 0x5a085c1463d6 <unknown>
+#15 0x5a085c1575e6 <unknown>
+#16 0x71f58ee9caa4 <unknown>
+#17 0x71f58ef29c3c <unknown>
+
+2025-08-01 16:32:03,242 - ERROR - ❌ RUN 14 - FAILED
+2025-08-01 16:32:03,242 - INFO - Progress: 2/14 successful
+2025-08-01 16:32:03,242 - INFO - 
+=== RUN 15/20 ===
+2025-08-01 16:32:03,242 - INFO - Starting single automation run
+2025-08-01 16:32:03,242 - INFO - Navigating to homepage
+2025-08-01 16:32:03,253 - ERROR - Error during single automation: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.168)
+Stacktrace:
+#0 0x5a085c1582ca <unknown>
+#1 0x5a085bbff550 <unknown>
+#2 0x5a085bbd4230 <unknown>
+#3 0x5a085bc7ee98 <unknown>
+#4 0x5a085bc9c38c <unknown>
+#5 0x5a085bc76993 <unknown>
+#6 0x5a085bc42d6b <unknown>
+#7 0x5a085bc44141 <unknown>
+#8 0x5a085c11d2ab <unknown>
+#9 0x5a085c1210b9 <unknown>
+#10 0x5a085c104139 <unknown>
+#11 0x5a085c121c68 <unknown>
+#12 0x5a085c0e860f <unknown>
+#13 0x5a085c1461f8 <unknown>
+#14 0x5a085c1463d6 <unknown>
+#15 0x5a085c1575e6 <unknown>
+#16 0x71f58ee9caa4 <unknown>
+#17 0x71f58ef29c3c <unknown>
+
+2025-08-01 16:32:03,253 - ERROR - ❌ RUN 15 - FAILED
+2025-08-01 16:32:03,253 - INFO - Progress: 2/15 successful
+2025-08-01 16:32:03,254 - INFO - 
+=== RUN 16/20 ===
+2025-08-01 16:32:03,254 - INFO - Starting single automation run
+2025-08-01 16:32:03,254 - INFO - Navigating to homepage
+2025-08-01 16:32:03,263 - ERROR - Error during single automation: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.168)
+Stacktrace:
+#0 0x5a085c1582ca <unknown>
+#1 0x5a085bbff550 <unknown>
+#2 0x5a085bbd4230 <unknown>
+#3 0x5a085bc7ee98 <unknown>
+#4 0x5a085bc9c38c <unknown>
+#5 0x5a085bc76993 <unknown>
+#6 0x5a085bc42d6b <unknown>
+#7 0x5a085bc44141 <unknown>
+#8 0x5a085c11d2ab <unknown>
+#9 0x5a085c1210b9 <unknown>
+#10 0x5a085c104139 <unknown>
+#11 0x5a085c121c68 <unknown>
+#12 0x5a085c0e860f <unknown>
+#13 0x5a085c1461f8 <unknown>
+#14 0x5a085c1463d6 <unknown>
+#15 0x5a085c1575e6 <unknown>
+#16 0x71f58ee9caa4 <unknown>
+#17 0x71f58ef29c3c <unknown>
+
+2025-08-01 16:32:03,263 - ERROR - ❌ RUN 16 - FAILED
+2025-08-01 16:32:03,263 - INFO - Progress: 2/16 successful
+2025-08-01 16:32:03,263 - INFO - 
+=== RUN 17/20 ===
+2025-08-01 16:32:03,263 - INFO - Starting single automation run
+2025-08-01 16:32:03,263 - INFO - Navigating to homepage
+2025-08-01 16:32:03,281 - ERROR - Error during single automation: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.168)
+Stacktrace:
+#0 0x5a085c1582ca <unknown>
+#1 0x5a085bbff550 <unknown>
+#2 0x5a085bbd4230 <unknown>
+#3 0x5a085bc7ee98 <unknown>
+#4 0x5a085bc9c38c <unknown>
+#5 0x5a085bc76993 <unknown>
+#6 0x5a085bc42d6b <unknown>
+#7 0x5a085bc44141 <unknown>
+#8 0x5a085c11d2ab <unknown>
+#9 0x5a085c1210b9 <unknown>
+#10 0x5a085c104139 <unknown>
+#11 0x5a085c121c68 <unknown>
+#12 0x5a085c0e860f <unknown>
+#13 0x5a085c1461f8 <unknown>
+#14 0x5a085c1463d6 <unknown>
+#15 0x5a085c1575e6 <unknown>
+#16 0x71f58ee9caa4 <unknown>
+#17 0x71f58ef29c3c <unknown>
+
+2025-08-01 16:32:03,283 - ERROR - ❌ RUN 17 - FAILED
+2025-08-01 16:32:03,283 - INFO - Progress: 2/17 successful
+2025-08-01 16:32:03,284 - INFO - 
+=== RUN 18/20 ===
+2025-08-01 16:32:03,284 - INFO - Starting single automation run
+2025-08-01 16:32:03,284 - INFO - Navigating to homepage
+2025-08-01 16:32:03,294 - ERROR - Error during single automation: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.168)
+Stacktrace:
+#0 0x5a085c1582ca <unknown>
+#1 0x5a085bbff550 <unknown>
+#2 0x5a085bbd4230 <unknown>
+#3 0x5a085bc7ee98 <unknown>
+#4 0x5a085bc9c38c <unknown>
+#5 0x5a085bc76993 <unknown>
+#6 0x5a085bc42d6b <unknown>
+#7 0x5a085bc44141 <unknown>
+#8 0x5a085c11d2ab <unknown>
+#9 0x5a085c1210b9 <unknown>
+#10 0x5a085c104139 <unknown>
+#11 0x5a085c121c68 <unknown>
+#12 0x5a085c0e860f <unknown>
+#13 0x5a085c1461f8 <unknown>
+#14 0x5a085c1463d6 <unknown>
+#15 0x5a085c1575e6 <unknown>
+#16 0x71f58ee9caa4 <unknown>
+#17 0x71f58ef29c3c <unknown>
+
+2025-08-01 16:32:03,295 - ERROR - ❌ RUN 18 - FAILED
+2025-08-01 16:32:03,295 - INFO - Progress: 2/18 successful
+2025-08-01 16:32:03,295 - INFO - 
+=== RUN 19/20 ===
+2025-08-01 16:32:03,295 - INFO - Starting single automation run
+2025-08-01 16:32:03,295 - INFO - Navigating to homepage
+2025-08-01 16:32:03,304 - ERROR - Error during single automation: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.168)
+Stacktrace:
+#0 0x5a085c1582ca <unknown>
+#1 0x5a085bbff550 <unknown>
+#2 0x5a085bbd4230 <unknown>
+#3 0x5a085bc7ee98 <unknown>
+#4 0x5a085bc9c38c <unknown>
+#5 0x5a085bc76993 <unknown>
+#6 0x5a085bc42d6b <unknown>
+#7 0x5a085bc44141 <unknown>
+#8 0x5a085c11d2ab <unknown>
+#9 0x5a085c1210b9 <unknown>
+#10 0x5a085c104139 <unknown>
+#11 0x5a085c121c68 <unknown>
+#12 0x5a085c0e860f <unknown>
+#13 0x5a085c1461f8 <unknown>
+#14 0x5a085c1463d6 <unknown>
+#15 0x5a085c1575e6 <unknown>
+#16 0x71f58ee9caa4 <unknown>
+#17 0x71f58ef29c3c <unknown>
+
+2025-08-01 16:32:03,304 - ERROR - ❌ RUN 19 - FAILED
+2025-08-01 16:32:03,304 - INFO - Progress: 2/19 successful
+2025-08-01 16:32:03,304 - INFO - 
+=== RUN 20/20 ===
+2025-08-01 16:32:03,304 - INFO - Starting single automation run
+2025-08-01 16:32:03,304 - INFO - Navigating to homepage
+2025-08-01 16:32:03,317 - ERROR - Error during single automation: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.168)
+Stacktrace:
+#0 0x5a085c1582ca <unknown>
+#1 0x5a085bbff550 <unknown>
+#2 0x5a085bbd4230 <unknown>
+#3 0x5a085bc7ee98 <unknown>
+#4 0x5a085bc9c38c <unknown>
+#5 0x5a085bc76993 <unknown>
+#6 0x5a085bc42d6b <unknown>
+#7 0x5a085bc44141 <unknown>
+#8 0x5a085c11d2ab <unknown>
+#9 0x5a085c1210b9 <unknown>
+#10 0x5a085c104139 <unknown>
+#11 0x5a085c121c68 <unknown>
+#12 0x5a085c0e860f <unknown>
+#13 0x5a085c1461f8 <unknown>
+#14 0x5a085c1463d6 <unknown>
+#15 0x5a085c1575e6 <unknown>
+#16 0x71f58ee9caa4 <unknown>
+#17 0x71f58ef29c3c <unknown>
+
+2025-08-01 16:32:03,317 - ERROR - ❌ RUN 20 - FAILED
+2025-08-01 16:32:03,317 - INFO - Progress: 2/20 successful
+2025-08-01 16:32:03,317 - INFO - 
+=== RETRYING 18 FAILED RUNS ===
+2025-08-01 16:32:03,317 - INFO - 
+=== RETRY 1/18 (Original Run #2) ===
+2025-08-01 16:32:03,317 - INFO - Starting single automation run
+2025-08-01 16:32:03,317 - INFO - Navigating to homepage
+2025-08-01 16:32:03,332 - ERROR - Error during single automation: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.168)
+Stacktrace:
+#0 0x5a085c1582ca <unknown>
+#1 0x5a085bbff550 <unknown>
+#2 0x5a085bbd4230 <unknown>
+#3 0x5a085bc7ee98 <unknown>
+#4 0x5a085bc9c38c <unknown>
+#5 0x5a085bc76993 <unknown>
+#6 0x5a085bc42d6b <unknown>
+#7 0x5a085bc44141 <unknown>
+#8 0x5a085c11d2ab <unknown>
+#9 0x5a085c1210b9 <unknown>
+#10 0x5a085c104139 <unknown>
+#11 0x5a085c121c68 <unknown>
+#12 0x5a085c0e860f <unknown>
+#13 0x5a085c1461f8 <unknown>
+#14 0x5a085c1463d6 <unknown>
+#15 0x5a085c1575e6 <unknown>
+#16 0x71f58ee9caa4 <unknown>
+#17 0x71f58ef29c3c <unknown>
+
+2025-08-01 16:32:03,332 - ERROR - ❌ RETRY 1 - FAILED AGAIN
+2025-08-01 16:32:03,332 - INFO - 
+=== RETRY 2/18 (Original Run #3) ===
+2025-08-01 16:32:03,332 - INFO - Starting single automation run
+2025-08-01 16:32:03,332 - INFO - Navigating to homepage
+2025-08-01 16:32:03,346 - ERROR - Error during single automation: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.168)
+Stacktrace:
+#0 0x5a085c1582ca <unknown>
+#1 0x5a085bbff550 <unknown>
+#2 0x5a085bbd4230 <unknown>
+#3 0x5a085bc7ee98 <unknown>
+#4 0x5a085bc9c38c <unknown>
+#5 0x5a085bc76993 <unknown>
+#6 0x5a085bc42d6b <unknown>
+#7 0x5a085bc44141 <unknown>
+#8 0x5a085c11d2ab <unknown>
+#9 0x5a085c1210b9 <unknown>
+#10 0x5a085c104139 <unknown>
+#11 0x5a085c121c68 <unknown>
+#12 0x5a085c0e860f <unknown>
+#13 0x5a085c1461f8 <unknown>
+#14 0x5a085c1463d6 <unknown>
+#15 0x5a085c1575e6 <unknown>
+#16 0x71f58ee9caa4 <unknown>
+#17 0x71f58ef29c3c <unknown>
+
+2025-08-01 16:32:03,346 - ERROR - ❌ RETRY 2 - FAILED AGAIN
+2025-08-01 16:32:03,346 - INFO - 
+=== RETRY 3/18 (Original Run #5) ===
+2025-08-01 16:32:03,346 - INFO - Starting single automation run
+2025-08-01 16:32:03,346 - INFO - Navigating to homepage
+2025-08-01 16:32:03,356 - ERROR - Error during single automation: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.168)
+Stacktrace:
+#0 0x5a085c1582ca <unknown>
+#1 0x5a085bbff550 <unknown>
+#2 0x5a085bbd4230 <unknown>
+#3 0x5a085bc7ee98 <unknown>
+#4 0x5a085bc9c38c <unknown>
+#5 0x5a085bc76993 <unknown>
+#6 0x5a085bc42d6b <unknown>
+#7 0x5a085bc44141 <unknown>
+#8 0x5a085c11d2ab <unknown>
+#9 0x5a085c1210b9 <unknown>
+#10 0x5a085c104139 <unknown>
+#11 0x5a085c121c68 <unknown>
+#12 0x5a085c0e860f <unknown>
+#13 0x5a085c1461f8 <unknown>
+#14 0x5a085c1463d6 <unknown>
+#15 0x5a085c1575e6 <unknown>
+#16 0x71f58ee9caa4 <unknown>
+#17 0x71f58ef29c3c <unknown>
+
+2025-08-01 16:32:03,356 - ERROR - ❌ RETRY 3 - FAILED AGAIN
+2025-08-01 16:32:03,357 - INFO - 
+=== RETRY 4/18 (Original Run #6) ===
+2025-08-01 16:32:03,357 - INFO - Starting single automation run
+2025-08-01 16:32:03,357 - INFO - Navigating to homepage
+2025-08-01 16:32:03,367 - ERROR - Error during single automation: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.168)
+Stacktrace:
+#0 0x5a085c1582ca <unknown>
+#1 0x5a085bbff550 <unknown>
+#2 0x5a085bbd4230 <unknown>
+#3 0x5a085bc7ee98 <unknown>
+#4 0x5a085bc9c38c <unknown>
+#5 0x5a085bc76993 <unknown>
+#6 0x5a085bc42d6b <unknown>
+#7 0x5a085bc44141 <unknown>
+#8 0x5a085c11d2ab <unknown>
+#9 0x5a085c1210b9 <unknown>
+#10 0x5a085c104139 <unknown>
+#11 0x5a085c121c68 <unknown>
+#12 0x5a085c0e860f <unknown>
+#13 0x5a085c1461f8 <unknown>
+#14 0x5a085c1463d6 <unknown>
+#15 0x5a085c1575e6 <unknown>
+#16 0x71f58ee9caa4 <unknown>
+#17 0x71f58ef29c3c <unknown>
+
+2025-08-01 16:32:03,367 - ERROR - ❌ RETRY 4 - FAILED AGAIN
+2025-08-01 16:32:03,368 - INFO - 
+=== RETRY 5/18 (Original Run #7) ===
+2025-08-01 16:32:03,368 - INFO - Starting single automation run
+2025-08-01 16:32:03,368 - INFO - Navigating to homepage
+2025-08-01 16:32:03,377 - ERROR - Error during single automation: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.168)
+Stacktrace:
+#0 0x5a085c1582ca <unknown>
+#1 0x5a085bbff550 <unknown>
+#2 0x5a085bbd4230 <unknown>
+#3 0x5a085bc7ee98 <unknown>
+#4 0x5a085bc9c38c <unknown>
+#5 0x5a085bc76993 <unknown>
+#6 0x5a085bc42d6b <unknown>
+#7 0x5a085bc44141 <unknown>
+#8 0x5a085c11d2ab <unknown>
+#9 0x5a085c1210b9 <unknown>
+#10 0x5a085c104139 <unknown>
+#11 0x5a085c121c68 <unknown>
+#12 0x5a085c0e860f <unknown>
+#13 0x5a085c1461f8 <unknown>
+#14 0x5a085c1463d6 <unknown>
+#15 0x5a085c1575e6 <unknown>
+#16 0x71f58ee9caa4 <unknown>
+#17 0x71f58ef29c3c <unknown>
+
+2025-08-01 16:32:03,379 - ERROR - ❌ RETRY 5 - FAILED AGAIN
+2025-08-01 16:32:03,380 - INFO - 
+=== RETRY 6/18 (Original Run #8) ===
+2025-08-01 16:32:03,380 - INFO - Starting single automation run
+2025-08-01 16:32:03,380 - INFO - Navigating to homepage
+2025-08-01 16:32:03,397 - ERROR - Error during single automation: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.168)
+Stacktrace:
+#0 0x5a085c1582ca <unknown>
+#1 0x5a085bbff550 <unknown>
+#2 0x5a085bbd4230 <unknown>
+#3 0x5a085bc7ee98 <unknown>
+#4 0x5a085bc9c38c <unknown>
+#5 0x5a085bc76993 <unknown>
+#6 0x5a085bc42d6b <unknown>
+#7 0x5a085bc44141 <unknown>
+#8 0x5a085c11d2ab <unknown>
+#9 0x5a085c1210b9 <unknown>
+#10 0x5a085c104139 <unknown>
+#11 0x5a085c121c68 <unknown>
+#12 0x5a085c0e860f <unknown>
+#13 0x5a085c1461f8 <unknown>
+#14 0x5a085c1463d6 <unknown>
+#15 0x5a085c1575e6 <unknown>
+#16 0x71f58ee9caa4 <unknown>
+#17 0x71f58ef29c3c <unknown>
+
+2025-08-01 16:32:03,402 - ERROR - ❌ RETRY 6 - FAILED AGAIN
+2025-08-01 16:32:03,402 - INFO - 
+=== RETRY 7/18 (Original Run #9) ===
+2025-08-01 16:32:03,402 - INFO - Starting single automation run
+2025-08-01 16:32:03,402 - INFO - Navigating to homepage
+2025-08-01 16:32:03,433 - ERROR - Error during single automation: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.168)
+Stacktrace:
+#0 0x5a085c1582ca <unknown>
+#1 0x5a085bbff550 <unknown>
+#2 0x5a085bbd4230 <unknown>
+#3 0x5a085bc7ee98 <unknown>
+#4 0x5a085bc9c38c <unknown>
+#5 0x5a085bc76993 <unknown>
+#6 0x5a085bc42d6b <unknown>
+#7 0x5a085bc44141 <unknown>
+#8 0x5a085c11d2ab <unknown>
+#9 0x5a085c1210b9 <unknown>
+#10 0x5a085c104139 <unknown>
+#11 0x5a085c121c68 <unknown>
+#12 0x5a085c0e860f <unknown>
+#13 0x5a085c1461f8 <unknown>
+#14 0x5a085c1463d6 <unknown>
+#15 0x5a085c1575e6 <unknown>
+#16 0x71f58ee9caa4 <unknown>
+#17 0x71f58ef29c3c <unknown>
+
+2025-08-01 16:32:03,434 - ERROR - ❌ RETRY 7 - FAILED AGAIN
+2025-08-01 16:32:03,434 - INFO - 
+=== RETRY 8/18 (Original Run #10) ===
+2025-08-01 16:32:03,434 - INFO - Starting single automation run
+2025-08-01 16:32:03,434 - INFO - Navigating to homepage
+2025-08-01 16:32:03,474 - ERROR - Error during single automation: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.168)
+Stacktrace:
+#0 0x5a085c1582ca <unknown>
+#1 0x5a085bbff550 <unknown>
+#2 0x5a085bbd4230 <unknown>
+#3 0x5a085bc7ee98 <unknown>
+#4 0x5a085bc9c38c <unknown>
+#5 0x5a085bc76993 <unknown>
+#6 0x5a085bc42d6b <unknown>
+#7 0x5a085bc44141 <unknown>
+#8 0x5a085c11d2ab <unknown>
+#9 0x5a085c1210b9 <unknown>
+#10 0x5a085c104139 <unknown>
+#11 0x5a085c121c68 <unknown>
+#12 0x5a085c0e860f <unknown>
+#13 0x5a085c1461f8 <unknown>
+#14 0x5a085c1463d6 <unknown>
+#15 0x5a085c1575e6 <unknown>
+#16 0x71f58ee9caa4 <unknown>
+#17 0x71f58ef29c3c <unknown>
+
+2025-08-01 16:32:03,474 - ERROR - ❌ RETRY 8 - FAILED AGAIN
+2025-08-01 16:32:03,474 - INFO - 
+=== RETRY 9/18 (Original Run #11) ===
+2025-08-01 16:32:03,474 - INFO - Starting single automation run
+2025-08-01 16:32:03,474 - INFO - Navigating to homepage
+2025-08-01 16:32:03,503 - ERROR - Error during single automation: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.168)
+Stacktrace:
+#0 0x5a085c1582ca <unknown>
+#1 0x5a085bbff550 <unknown>
+#2 0x5a085bbd4230 <unknown>
+#3 0x5a085bc7ee98 <unknown>
+#4 0x5a085bc9c38c <unknown>
+#5 0x5a085bc76993 <unknown>
+#6 0x5a085bc42d6b <unknown>
+#7 0x5a085bc44141 <unknown>
+#8 0x5a085c11d2ab <unknown>
+#9 0x5a085c1210b9 <unknown>
+#10 0x5a085c104139 <unknown>
+#11 0x5a085c121c68 <unknown>
+#12 0x5a085c0e860f <unknown>
+#13 0x5a085c1461f8 <unknown>
+#14 0x5a085c1463d6 <unknown>
+#15 0x5a085c1575e6 <unknown>
+#16 0x71f58ee9caa4 <unknown>
+#17 0x71f58ef29c3c <unknown>
+
+2025-08-01 16:32:03,504 - ERROR - ❌ RETRY 9 - FAILED AGAIN
+2025-08-01 16:32:03,504 - INFO - 
+=== RETRY 10/18 (Original Run #12) ===
+2025-08-01 16:32:03,504 - INFO - Starting single automation run
+2025-08-01 16:32:03,504 - INFO - Navigating to homepage
+2025-08-01 16:32:03,512 - ERROR - Error during single automation: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.168)
+Stacktrace:
+#0 0x5a085c1582ca <unknown>
+#1 0x5a085bbff550 <unknown>
+#2 0x5a085bbd4230 <unknown>
+#3 0x5a085bc7ee98 <unknown>
+#4 0x5a085bc9c38c <unknown>
+#5 0x5a085bc76993 <unknown>
+#6 0x5a085bc42d6b <unknown>
+#7 0x5a085bc44141 <unknown>
+#8 0x5a085c11d2ab <unknown>
+#9 0x5a085c1210b9 <unknown>
+#10 0x5a085c104139 <unknown>
+#11 0x5a085c121c68 <unknown>
+#12 0x5a085c0e860f <unknown>
+#13 0x5a085c1461f8 <unknown>
+#14 0x5a085c1463d6 <unknown>
+#15 0x5a085c1575e6 <unknown>
+#16 0x71f58ee9caa4 <unknown>
+#17 0x71f58ef29c3c <unknown>
+
+2025-08-01 16:32:03,512 - ERROR - ❌ RETRY 10 - FAILED AGAIN
+2025-08-01 16:32:03,512 - INFO - 
+=== RETRY 11/18 (Original Run #13) ===
+2025-08-01 16:32:03,512 - INFO - Starting single automation run
+2025-08-01 16:32:03,513 - INFO - Navigating to homepage
+2025-08-01 16:32:03,521 - ERROR - Error during single automation: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.168)
+Stacktrace:
+#0 0x5a085c1582ca <unknown>
+#1 0x5a085bbff550 <unknown>
+#2 0x5a085bbd4230 <unknown>
+#3 0x5a085bc7ee98 <unknown>
+#4 0x5a085bc9c38c <unknown>
+#5 0x5a085bc76993 <unknown>
+#6 0x5a085bc42d6b <unknown>
+#7 0x5a085bc44141 <unknown>
+#8 0x5a085c11d2ab <unknown>
+#9 0x5a085c1210b9 <unknown>
+#10 0x5a085c104139 <unknown>
+#11 0x5a085c121c68 <unknown>
+#12 0x5a085c0e860f <unknown>
+#13 0x5a085c1461f8 <unknown>
+#14 0x5a085c1463d6 <unknown>
+#15 0x5a085c1575e6 <unknown>
+#16 0x71f58ee9caa4 <unknown>
+#17 0x71f58ef29c3c <unknown>
+
+2025-08-01 16:32:03,521 - ERROR - ❌ RETRY 11 - FAILED AGAIN
+2025-08-01 16:32:03,521 - INFO - 
+=== RETRY 12/18 (Original Run #14) ===
+2025-08-01 16:32:03,521 - INFO - Starting single automation run
+2025-08-01 16:32:03,522 - INFO - Navigating to homepage
+2025-08-01 16:32:03,532 - ERROR - Error during single automation: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.168)
+Stacktrace:
+#0 0x5a085c1582ca <unknown>
+#1 0x5a085bbff550 <unknown>
+#2 0x5a085bbd4230 <unknown>
+#3 0x5a085bc7ee98 <unknown>
+#4 0x5a085bc9c38c <unknown>
+#5 0x5a085bc76993 <unknown>
+#6 0x5a085bc42d6b <unknown>
+#7 0x5a085bc44141 <unknown>
+#8 0x5a085c11d2ab <unknown>
+#9 0x5a085c1210b9 <unknown>
+#10 0x5a085c104139 <unknown>
+#11 0x5a085c121c68 <unknown>
+#12 0x5a085c0e860f <unknown>
+#13 0x5a085c1461f8 <unknown>
+#14 0x5a085c1463d6 <unknown>
+#15 0x5a085c1575e6 <unknown>
+#16 0x71f58ee9caa4 <unknown>
+#17 0x71f58ef29c3c <unknown>
+
+2025-08-01 16:32:03,532 - ERROR - ❌ RETRY 12 - FAILED AGAIN
+2025-08-01 16:32:03,533 - INFO - 
+=== RETRY 13/18 (Original Run #15) ===
+2025-08-01 16:32:03,533 - INFO - Starting single automation run
+2025-08-01 16:32:03,533 - INFO - Navigating to homepage
+2025-08-01 16:32:03,546 - ERROR - Error during single automation: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.168)
+Stacktrace:
+#0 0x5a085c1582ca <unknown>
+#1 0x5a085bbff550 <unknown>
+#2 0x5a085bbd4230 <unknown>
+#3 0x5a085bc7ee98 <unknown>
+#4 0x5a085bc9c38c <unknown>
+#5 0x5a085bc76993 <unknown>
+#6 0x5a085bc42d6b <unknown>
+#7 0x5a085bc44141 <unknown>
+#8 0x5a085c11d2ab <unknown>
+#9 0x5a085c1210b9 <unknown>
+#10 0x5a085c104139 <unknown>
+#11 0x5a085c121c68 <unknown>
+#12 0x5a085c0e860f <unknown>
+#13 0x5a085c1461f8 <unknown>
+#14 0x5a085c1463d6 <unknown>
+#15 0x5a085c1575e6 <unknown>
+#16 0x71f58ee9caa4 <unknown>
+#17 0x71f58ef29c3c <unknown>
+
+2025-08-01 16:32:03,547 - ERROR - ❌ RETRY 13 - FAILED AGAIN
+2025-08-01 16:32:03,547 - INFO - 
+=== RETRY 14/18 (Original Run #16) ===
+2025-08-01 16:32:03,547 - INFO - Starting single automation run
+2025-08-01 16:32:03,547 - INFO - Navigating to homepage
+2025-08-01 16:32:03,557 - ERROR - Error during single automation: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.168)
+Stacktrace:
+#0 0x5a085c1582ca <unknown>
+#1 0x5a085bbff550 <unknown>
+#2 0x5a085bbd4230 <unknown>
+#3 0x5a085bc7ee98 <unknown>
+#4 0x5a085bc9c38c <unknown>
+#5 0x5a085bc76993 <unknown>
+#6 0x5a085bc42d6b <unknown>
+#7 0x5a085bc44141 <unknown>
+#8 0x5a085c11d2ab <unknown>
+#9 0x5a085c1210b9 <unknown>
+#10 0x5a085c104139 <unknown>
+#11 0x5a085c121c68 <unknown>
+#12 0x5a085c0e860f <unknown>
+#13 0x5a085c1461f8 <unknown>
+#14 0x5a085c1463d6 <unknown>
+#15 0x5a085c1575e6 <unknown>
+#16 0x71f58ee9caa4 <unknown>
+#17 0x71f58ef29c3c <unknown>
+
+2025-08-01 16:32:03,557 - ERROR - ❌ RETRY 14 - FAILED AGAIN
+2025-08-01 16:32:03,557 - INFO - 
+=== RETRY 15/18 (Original Run #17) ===
+2025-08-01 16:32:03,557 - INFO - Starting single automation run
+2025-08-01 16:32:03,557 - INFO - Navigating to homepage
+2025-08-01 16:32:03,571 - ERROR - Error during single automation: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.168)
+Stacktrace:
+#0 0x5a085c1582ca <unknown>
+#1 0x5a085bbff550 <unknown>
+#2 0x5a085bbd4230 <unknown>
+#3 0x5a085bc7ee98 <unknown>
+#4 0x5a085bc9c38c <unknown>
+#5 0x5a085bc76993 <unknown>
+#6 0x5a085bc42d6b <unknown>
+#7 0x5a085bc44141 <unknown>
+#8 0x5a085c11d2ab <unknown>
+#9 0x5a085c1210b9 <unknown>
+#10 0x5a085c104139 <unknown>
+#11 0x5a085c121c68 <unknown>
+#12 0x5a085c0e860f <unknown>
+#13 0x5a085c1461f8 <unknown>
+#14 0x5a085c1463d6 <unknown>
+#15 0x5a085c1575e6 <unknown>
+#16 0x71f58ee9caa4 <unknown>
+#17 0x71f58ef29c3c <unknown>
+
+2025-08-01 16:32:03,572 - ERROR - ❌ RETRY 15 - FAILED AGAIN
+2025-08-01 16:32:03,572 - INFO - 
+=== RETRY 16/18 (Original Run #18) ===
+2025-08-01 16:32:03,572 - INFO - Starting single automation run
+2025-08-01 16:32:03,572 - INFO - Navigating to homepage
+2025-08-01 16:32:03,588 - ERROR - Error during single automation: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.168)
+Stacktrace:
+#0 0x5a085c1582ca <unknown>
+#1 0x5a085bbff550 <unknown>
+#2 0x5a085bbd4230 <unknown>
+#3 0x5a085bc7ee98 <unknown>
+#4 0x5a085bc9c38c <unknown>
+#5 0x5a085bc76993 <unknown>
+#6 0x5a085bc42d6b <unknown>
+#7 0x5a085bc44141 <unknown>
+#8 0x5a085c11d2ab <unknown>
+#9 0x5a085c1210b9 <unknown>
+#10 0x5a085c104139 <unknown>
+#11 0x5a085c121c68 <unknown>
+#12 0x5a085c0e860f <unknown>
+#13 0x5a085c1461f8 <unknown>
+#14 0x5a085c1463d6 <unknown>
+#15 0x5a085c1575e6 <unknown>
+#16 0x71f58ee9caa4 <unknown>
+#17 0x71f58ef29c3c <unknown>
+
+2025-08-01 16:32:03,588 - ERROR - ❌ RETRY 16 - FAILED AGAIN
+2025-08-01 16:32:03,589 - INFO - 
+=== RETRY 17/18 (Original Run #19) ===
+2025-08-01 16:32:03,589 - INFO - Starting single automation run
+2025-08-01 16:32:03,591 - INFO - Navigating to homepage
+2025-08-01 16:32:03,602 - ERROR - Error during single automation: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.168)
+Stacktrace:
+#0 0x5a085c1582ca <unknown>
+#1 0x5a085bbff550 <unknown>
+#2 0x5a085bbd4230 <unknown>
+#3 0x5a085bc7ee98 <unknown>
+#4 0x5a085bc9c38c <unknown>
+#5 0x5a085bc76993 <unknown>
+#6 0x5a085bc42d6b <unknown>
+#7 0x5a085bc44141 <unknown>
+#8 0x5a085c11d2ab <unknown>
+#9 0x5a085c1210b9 <unknown>
+#10 0x5a085c104139 <unknown>
+#11 0x5a085c121c68 <unknown>
+#12 0x5a085c0e860f <unknown>
+#13 0x5a085c1461f8 <unknown>
+#14 0x5a085c1463d6 <unknown>
+#15 0x5a085c1575e6 <unknown>
+#16 0x71f58ee9caa4 <unknown>
+#17 0x71f58ef29c3c <unknown>
+
+2025-08-01 16:32:03,602 - ERROR - ❌ RETRY 17 - FAILED AGAIN
+2025-08-01 16:32:03,602 - INFO - 
+=== RETRY 18/18 (Original Run #20) ===
+2025-08-01 16:32:03,602 - INFO - Starting single automation run
+2025-08-01 16:32:03,602 - INFO - Navigating to homepage
+2025-08-01 16:32:03,614 - ERROR - Error during single automation: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.168)
+Stacktrace:
+#0 0x5a085c1582ca <unknown>
+#1 0x5a085bbff550 <unknown>
+#2 0x5a085bbd4230 <unknown>
+#3 0x5a085bc7ee98 <unknown>
+#4 0x5a085bc9c38c <unknown>
+#5 0x5a085bc76993 <unknown>
+#6 0x5a085bc42d6b <unknown>
+#7 0x5a085bc44141 <unknown>
+#8 0x5a085c11d2ab <unknown>
+#9 0x5a085c1210b9 <unknown>
+#10 0x5a085c104139 <unknown>
+#11 0x5a085c121c68 <unknown>
+#12 0x5a085c0e860f <unknown>
+#13 0x5a085c1461f8 <unknown>
+#14 0x5a085c1463d6 <unknown>
+#15 0x5a085c1575e6 <unknown>
+#16 0x71f58ee9caa4 <unknown>
+#17 0x71f58ef29c3c <unknown>
+
+2025-08-01 16:32:03,614 - ERROR - ❌ RETRY 18 - FAILED AGAIN
+2025-08-01 16:32:03,615 - INFO - 
+=== FINAL SUMMARY ===
+2025-08-01 16:32:03,615 - INFO - Total Successful: 2
+2025-08-01 16:32:03,615 - INFO - Total Failed: 18
+2025-08-01 16:32:03,615 - INFO - Success Rate: 10.0%
+2025-08-01 16:32:03,690 - INFO - Browser closed
+2025-08-01 16:52:18,693 - INFO - Chrome driver initialized successfully
+2025-08-01 16:52:18,857 - INFO - Loaded 6 customer records
+2025-08-01 16:52:18,857 - INFO - Starting full automation - 20 runs
+2025-08-01 16:52:18,857 - INFO - 
+=== RUN 1/20 ===
+2025-08-01 16:52:18,857 - INFO - Starting single automation run
+2025-08-01 16:52:18,857 - INFO - Navigating to homepage
+2025-08-01 16:52:22,569 - INFO - Homepage loaded successfully
+2025-08-01 16:52:22,569 - INFO - Clicking random product
+2025-08-01 16:52:26,819 - INFO - Random product clicked successfully
+2025-08-01 16:52:29,819 - INFO - Selecting random size
+2025-08-01 16:52:29,824 - ERROR - Error selecting random size: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=138.0.7204.168)
+Stacktrace:
+#0 0x5a1abb1c22ca <unknown>
+#1 0x5a1abac69550 <unknown>
+#2 0x5a1abac5015e <unknown>
+#3 0x5a1abac78099 <unknown>
+#4 0x5a1abace909f <unknown>
+#5 0x5a1abad0638c <unknown>
+#6 0x5a1abace0993 <unknown>
+#7 0x5a1abacacd6b <unknown>
+#8 0x5a1abacae141 <unknown>
+#9 0x5a1abb1872ab <unknown>
+#10 0x5a1abb18b0b9 <unknown>
+#11 0x5a1abb16e139 <unknown>
+#12 0x5a1abb18bc68 <unknown>
+#13 0x5a1abb15260f <unknown>
+#14 0x5a1abb1b01f8 <unknown>
+#15 0x5a1abb1b03d6 <unknown>
+#16 0x5a1abb1c15e6 <unknown>
+#17 0x75e2c569caa4 <unknown>
+#18 0x75e2c5729c3c <unknown>
+
+2025-08-01 16:52:29,824 - INFO - Setting random quantity
+2025-08-01 16:52:29,835 - ERROR - Error setting random quantity: Message: invalid session id
+Stacktrace:
+#0 0x5a1abb1c22ca <unknown>
+#1 0x5a1abac693a3 <unknown>
+#2 0x5a1abacac69f <unknown>
+#3 0x5a1abace0ac6 <unknown>
+#4 0x5a1abacdb5c6 <unknown>
+#5 0x5a1abacda705 <unknown>
+#6 0x5a1abac313d8 <unknown>
+#7 0x5a1abb1872ab <unknown>
+#8 0x5a1abb18b0b9 <unknown>
+#9 0x5a1abb16e139 <unknown>
+#10 0x5a1abb18bc68 <unknown>
+#11 0x5a1abb15260f <unknown>
+#12 0x5a1abac2f1f2 <unknown>
+#13 0x75e2c562a1ca <unknown>
+#14 0x75e2c562a28b __libc_start_main
+#15 0x5a1ababf6b2a _start
+
+2025-08-01 16:52:29,836 - INFO - Clicking add to cart
+2025-08-01 16:52:29,841 - ERROR - Error clicking add to cart: Message: invalid session id
+Stacktrace:
+#0 0x5a1abb1c22ca <unknown>
+#1 0x5a1abac693a3 <unknown>
+#2 0x5a1abacac69f <unknown>
+#3 0x5a1abace0ac6 <unknown>
+#4 0x5a1abacdb5c6 <unknown>
+#5 0x5a1abacda705 <unknown>
+#6 0x5a1abac313d8 <unknown>
+#7 0x5a1abb1872ab <unknown>
+#8 0x5a1abb18b0b9 <unknown>
+#9 0x5a1abb16e139 <unknown>
+#10 0x5a1abb18bc68 <unknown>
+#11 0x5a1abb15260f <unknown>
+#12 0x5a1abac2f1f2 <unknown>
+#13 0x75e2c562a1ca <unknown>
+#14 0x75e2c562a28b __libc_start_main
+#15 0x5a1ababf6b2a _start
+
+2025-08-01 16:52:29,841 - INFO - Clicking view cart
+2025-08-01 16:52:29,847 - ERROR - Error clicking view cart: Message: invalid session id
+Stacktrace:
+#0 0x5a1abb1c22ca <unknown>
+#1 0x5a1abac693a3 <unknown>
+#2 0x5a1abacac69f <unknown>
+#3 0x5a1abace0ac6 <unknown>
+#4 0x5a1abacdb5c6 <unknown>
+#5 0x5a1abacda705 <unknown>
+#6 0x5a1abac313d8 <unknown>
+#7 0x5a1abb1872ab <unknown>
+#8 0x5a1abb18b0b9 <unknown>
+#9 0x5a1abb16e139 <unknown>
+#10 0x5a1abb18bc68 <unknown>
+#11 0x5a1abb15260f <unknown>
+#12 0x5a1abac2f1f2 <unknown>
+#13 0x75e2c562a1ca <unknown>
+#14 0x75e2c562a28b __libc_start_main
+#15 0x5a1ababf6b2a _start
+
+2025-08-01 16:52:29,847 - INFO - Clicking Order Now button
+2025-08-01 16:52:29,852 - ERROR - Error clicking Order Now: Message: invalid session id
+Stacktrace:
+#0 0x5a1abb1c22ca <unknown>
+#1 0x5a1abac693a3 <unknown>
+#2 0x5a1abacac69f <unknown>
+#3 0x5a1abace0ac6 <unknown>
+#4 0x5a1abacdb5c6 <unknown>
+#5 0x5a1abacda705 <unknown>
+#6 0x5a1abac313d8 <unknown>
+#7 0x5a1abb1872ab <unknown>
+#8 0x5a1abb18b0b9 <unknown>
+#9 0x5a1abb16e139 <unknown>
+#10 0x5a1abb18bc68 <unknown>
+#11 0x5a1abb15260f <unknown>
+#12 0x5a1abac2f1f2 <unknown>
+#13 0x75e2c562a1ca <unknown>
+#14 0x75e2c562a28b __libc_start_main
+#15 0x5a1ababf6b2a _start
+
+2025-08-01 16:52:29,852 - INFO - Filling checkout form
+2025-08-01 16:52:29,852 - INFO - Using customer data: {'name': 'John Smith', 'email': '12p9n2o5@hotmail.com', 'phone': '+880 1712-345678', 'city': 'Chittagong', 'address': 'Panchlaish, Chittagong'}
+2025-08-01 16:52:29,858 - ERROR - Error filling checkout form: Message: invalid session id
+Stacktrace:
+#0 0x5a1abb1c22ca <unknown>
+#1 0x5a1abac693a3 <unknown>
+#2 0x5a1abacac69f <unknown>
+#3 0x5a1abace0ac6 <unknown>
+#4 0x5a1abacdb5c6 <unknown>
+#5 0x5a1abacda705 <unknown>
+#6 0x5a1abac313d8 <unknown>
+#7 0x5a1abb1872ab <unknown>
+#8 0x5a1abb18b0b9 <unknown>
+#9 0x5a1abb16e139 <unknown>
+#10 0x5a1abb18bc68 <unknown>
+#11 0x5a1abb15260f <unknown>
+#12 0x5a1abac2f1f2 <unknown>
+#13 0x75e2c562a1ca <unknown>
+#14 0x75e2c562a28b __libc_start_main
+#15 0x5a1ababf6b2a _start
+
+2025-08-01 16:52:29,858 - INFO - Clicking Place Order button
+2025-08-01 16:52:29,865 - ERROR - Error clicking Place Order: Message: invalid session id
+Stacktrace:
+#0 0x5a1abb1c22ca <unknown>
+#1 0x5a1abac693a3 <unknown>
+#2 0x5a1abacac69f <unknown>
+#3 0x5a1abace0ac6 <unknown>
+#4 0x5a1abacdb5c6 <unknown>
+#5 0x5a1abacda705 <unknown>
+#6 0x5a1abac313d8 <unknown>
+#7 0x5a1abb1872ab <unknown>
+#8 0x5a1abb18b0b9 <unknown>
+#9 0x5a1abb16e139 <unknown>
+#10 0x5a1abb18bc68 <unknown>
+#11 0x5a1abb15260f <unknown>
+#12 0x5a1abac2f1f2 <unknown>
+#13 0x75e2c562a1ca <unknown>
+#14 0x75e2c562a28b __libc_start_main
+#15 0x5a1ababf6b2a _start
+
+2025-08-01 16:52:29,865 - INFO - Verifying purchase success and customer information
+2025-08-01 16:52:29,877 - ERROR - Error verifying purchase: Message: invalid session id
+Stacktrace:
+#0 0x5a1abb1c22ca <unknown>
+#1 0x5a1abac693a3 <unknown>
+#2 0x5a1abacac69f <unknown>
+#3 0x5a1abace0ac6 <unknown>
+#4 0x5a1abacdb5c6 <unknown>
+#5 0x5a1abacda705 <unknown>
+#6 0x5a1abac313d8 <unknown>
+#7 0x5a1abb1872ab <unknown>
+#8 0x5a1abb18b0b9 <unknown>
+#9 0x5a1abb16e139 <unknown>
+#10 0x5a1abb18bc68 <unknown>
+#11 0x5a1abb15260f <unknown>
+#12 0x5a1abac2f1f2 <unknown>
+#13 0x75e2c562a1ca <unknown>
+#14 0x75e2c562a28b __libc_start_main
+#15 0x5a1ababf6b2a _start
+
+2025-08-01 16:52:29,878 - INFO - Single run results: {'homepage_navigation': True, 'random_product_click': True, 'random_size_selection': False, 'random_quantity_set': False, 'add_to_cart_click': False, 'view_cart_click': False, 'order_now_click': False, 'checkout_form_fill': False, 'place_order_click': False, 'purchase_verification': False}
+2025-08-01 16:52:29,878 - INFO - All steps passed: False
+2025-08-01 16:52:29,878 - ERROR - ❌ RUN 1 - FAILED
+2025-08-01 16:52:29,878 - INFO - Progress: 0/1 successful
+2025-08-01 16:52:29,878 - INFO - 
+=== RUN 2/20 ===
+2025-08-01 16:52:29,878 - INFO - Starting single automation run
+2025-08-01 16:52:29,878 - INFO - Navigating to homepage
+2025-08-01 16:52:29,885 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x5a1abb1c22ca <unknown>
+#1 0x5a1abac693a3 <unknown>
+#2 0x5a1abacac69f <unknown>
+#3 0x5a1abace0ac6 <unknown>
+#4 0x5a1abacdb5c6 <unknown>
+#5 0x5a1abacda705 <unknown>
+#6 0x5a1abac313d8 <unknown>
+#7 0x5a1abb1872ab <unknown>
+#8 0x5a1abb18b0b9 <unknown>
+#9 0x5a1abb16e139 <unknown>
+#10 0x5a1abb18bc68 <unknown>
+#11 0x5a1abb15260f <unknown>
+#12 0x5a1abac2f1f2 <unknown>
+#13 0x75e2c562a1ca <unknown>
+#14 0x75e2c562a28b __libc_start_main
+#15 0x5a1ababf6b2a _start
+
+2025-08-01 16:52:29,885 - ERROR - ❌ RUN 2 - FAILED
+2025-08-01 16:52:29,885 - INFO - Progress: 0/2 successful
+2025-08-01 16:52:29,885 - INFO - 
+=== RUN 3/20 ===
+2025-08-01 16:52:29,886 - INFO - Starting single automation run
+2025-08-01 16:52:29,886 - INFO - Navigating to homepage
+2025-08-01 16:52:29,893 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x5a1abb1c22ca <unknown>
+#1 0x5a1abac693a3 <unknown>
+#2 0x5a1abacac69f <unknown>
+#3 0x5a1abace0ac6 <unknown>
+#4 0x5a1abacdb5c6 <unknown>
+#5 0x5a1abacda705 <unknown>
+#6 0x5a1abac313d8 <unknown>
+#7 0x5a1abb1872ab <unknown>
+#8 0x5a1abb18b0b9 <unknown>
+#9 0x5a1abb16e139 <unknown>
+#10 0x5a1abb18bc68 <unknown>
+#11 0x5a1abb15260f <unknown>
+#12 0x5a1abac2f1f2 <unknown>
+#13 0x75e2c562a1ca <unknown>
+#14 0x75e2c562a28b __libc_start_main
+#15 0x5a1ababf6b2a _start
+
+2025-08-01 16:52:29,894 - ERROR - ❌ RUN 3 - FAILED
+2025-08-01 16:52:29,894 - INFO - Progress: 0/3 successful
+2025-08-01 16:52:29,894 - INFO - 
+=== RUN 4/20 ===
+2025-08-01 16:52:29,894 - INFO - Starting single automation run
+2025-08-01 16:52:29,894 - INFO - Navigating to homepage
+2025-08-01 16:52:29,902 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x5a1abb1c22ca <unknown>
+#1 0x5a1abac693a3 <unknown>
+#2 0x5a1abacac69f <unknown>
+#3 0x5a1abace0ac6 <unknown>
+#4 0x5a1abacdb5c6 <unknown>
+#5 0x5a1abacda705 <unknown>
+#6 0x5a1abac313d8 <unknown>
+#7 0x5a1abb1872ab <unknown>
+#8 0x5a1abb18b0b9 <unknown>
+#9 0x5a1abb16e139 <unknown>
+#10 0x5a1abb18bc68 <unknown>
+#11 0x5a1abb15260f <unknown>
+#12 0x5a1abac2f1f2 <unknown>
+#13 0x75e2c562a1ca <unknown>
+#14 0x75e2c562a28b __libc_start_main
+#15 0x5a1ababf6b2a _start
+
+2025-08-01 16:52:29,903 - ERROR - ❌ RUN 4 - FAILED
+2025-08-01 16:52:29,903 - INFO - Progress: 0/4 successful
+2025-08-01 16:52:29,903 - INFO - 
+=== RUN 5/20 ===
+2025-08-01 16:52:29,903 - INFO - Starting single automation run
+2025-08-01 16:52:29,903 - INFO - Navigating to homepage
+2025-08-01 16:52:29,911 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x5a1abb1c22ca <unknown>
+#1 0x5a1abac693a3 <unknown>
+#2 0x5a1abacac69f <unknown>
+#3 0x5a1abace0ac6 <unknown>
+#4 0x5a1abacdb5c6 <unknown>
+#5 0x5a1abacda705 <unknown>
+#6 0x5a1abac313d8 <unknown>
+#7 0x5a1abb1872ab <unknown>
+#8 0x5a1abb18b0b9 <unknown>
+#9 0x5a1abb16e139 <unknown>
+#10 0x5a1abb18bc68 <unknown>
+#11 0x5a1abb15260f <unknown>
+#12 0x5a1abac2f1f2 <unknown>
+#13 0x75e2c562a1ca <unknown>
+#14 0x75e2c562a28b __libc_start_main
+#15 0x5a1ababf6b2a _start
+
+2025-08-01 16:52:29,911 - ERROR - ❌ RUN 5 - FAILED
+2025-08-01 16:52:29,912 - INFO - Progress: 0/5 successful
+2025-08-01 16:52:29,912 - INFO - 
+=== RUN 6/20 ===
+2025-08-01 16:52:29,912 - INFO - Starting single automation run
+2025-08-01 16:52:29,912 - INFO - Navigating to homepage
+2025-08-01 16:52:29,921 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x5a1abb1c22ca <unknown>
+#1 0x5a1abac693a3 <unknown>
+#2 0x5a1abacac69f <unknown>
+#3 0x5a1abace0ac6 <unknown>
+#4 0x5a1abacdb5c6 <unknown>
+#5 0x5a1abacda705 <unknown>
+#6 0x5a1abac313d8 <unknown>
+#7 0x5a1abb1872ab <unknown>
+#8 0x5a1abb18b0b9 <unknown>
+#9 0x5a1abb16e139 <unknown>
+#10 0x5a1abb18bc68 <unknown>
+#11 0x5a1abb15260f <unknown>
+#12 0x5a1abac2f1f2 <unknown>
+#13 0x75e2c562a1ca <unknown>
+#14 0x75e2c562a28b __libc_start_main
+#15 0x5a1ababf6b2a _start
+
+2025-08-01 16:52:29,922 - ERROR - ❌ RUN 6 - FAILED
+2025-08-01 16:52:29,923 - INFO - Progress: 0/6 successful
+2025-08-01 16:52:29,923 - INFO - 
+=== RUN 7/20 ===
+2025-08-01 16:52:29,923 - INFO - Starting single automation run
+2025-08-01 16:52:29,923 - INFO - Navigating to homepage
+2025-08-01 16:52:29,936 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x5a1abb1c22ca <unknown>
+#1 0x5a1abac693a3 <unknown>
+#2 0x5a1abacac69f <unknown>
+#3 0x5a1abace0ac6 <unknown>
+#4 0x5a1abacdb5c6 <unknown>
+#5 0x5a1abacda705 <unknown>
+#6 0x5a1abac313d8 <unknown>
+#7 0x5a1abb1872ab <unknown>
+#8 0x5a1abb18b0b9 <unknown>
+#9 0x5a1abb16e139 <unknown>
+#10 0x5a1abb18bc68 <unknown>
+#11 0x5a1abb15260f <unknown>
+#12 0x5a1abac2f1f2 <unknown>
+#13 0x75e2c562a1ca <unknown>
+#14 0x75e2c562a28b __libc_start_main
+#15 0x5a1ababf6b2a _start
+
+2025-08-01 16:52:29,936 - ERROR - ❌ RUN 7 - FAILED
+2025-08-01 16:52:29,937 - INFO - Progress: 0/7 successful
+2025-08-01 16:52:29,937 - INFO - 
+=== RUN 8/20 ===
+2025-08-01 16:52:29,937 - INFO - Starting single automation run
+2025-08-01 16:52:29,937 - INFO - Navigating to homepage
+2025-08-01 16:52:29,946 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x5a1abb1c22ca <unknown>
+#1 0x5a1abac693a3 <unknown>
+#2 0x5a1abacac69f <unknown>
+#3 0x5a1abace0ac6 <unknown>
+#4 0x5a1abacdb5c6 <unknown>
+#5 0x5a1abacda705 <unknown>
+#6 0x5a1abac313d8 <unknown>
+#7 0x5a1abb1872ab <unknown>
+#8 0x5a1abb18b0b9 <unknown>
+#9 0x5a1abb16e139 <unknown>
+#10 0x5a1abb18bc68 <unknown>
+#11 0x5a1abb15260f <unknown>
+#12 0x5a1abac2f1f2 <unknown>
+#13 0x75e2c562a1ca <unknown>
+#14 0x75e2c562a28b __libc_start_main
+#15 0x5a1ababf6b2a _start
+
+2025-08-01 16:52:29,947 - ERROR - ❌ RUN 8 - FAILED
+2025-08-01 16:52:29,947 - INFO - Progress: 0/8 successful
+2025-08-01 16:52:29,947 - INFO - 
+=== RUN 9/20 ===
+2025-08-01 16:52:29,947 - INFO - Starting single automation run
+2025-08-01 16:52:29,947 - INFO - Navigating to homepage
+2025-08-01 16:52:29,954 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x5a1abb1c22ca <unknown>
+#1 0x5a1abac693a3 <unknown>
+#2 0x5a1abacac69f <unknown>
+#3 0x5a1abace0ac6 <unknown>
+#4 0x5a1abacdb5c6 <unknown>
+#5 0x5a1abacda705 <unknown>
+#6 0x5a1abac313d8 <unknown>
+#7 0x5a1abb1872ab <unknown>
+#8 0x5a1abb18b0b9 <unknown>
+#9 0x5a1abb16e139 <unknown>
+#10 0x5a1abb18bc68 <unknown>
+#11 0x5a1abb15260f <unknown>
+#12 0x5a1abac2f1f2 <unknown>
+#13 0x75e2c562a1ca <unknown>
+#14 0x75e2c562a28b __libc_start_main
+#15 0x5a1ababf6b2a _start
+
+2025-08-01 16:52:29,955 - ERROR - ❌ RUN 9 - FAILED
+2025-08-01 16:52:29,955 - INFO - Progress: 0/9 successful
+2025-08-01 16:52:29,955 - INFO - 
+=== RUN 10/20 ===
+2025-08-01 16:52:29,955 - INFO - Starting single automation run
+2025-08-01 16:52:29,955 - INFO - Navigating to homepage
+2025-08-01 16:52:29,961 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x5a1abb1c22ca <unknown>
+#1 0x5a1abac693a3 <unknown>
+#2 0x5a1abacac69f <unknown>
+#3 0x5a1abace0ac6 <unknown>
+#4 0x5a1abacdb5c6 <unknown>
+#5 0x5a1abacda705 <unknown>
+#6 0x5a1abac313d8 <unknown>
+#7 0x5a1abb1872ab <unknown>
+#8 0x5a1abb18b0b9 <unknown>
+#9 0x5a1abb16e139 <unknown>
+#10 0x5a1abb18bc68 <unknown>
+#11 0x5a1abb15260f <unknown>
+#12 0x5a1abac2f1f2 <unknown>
+#13 0x75e2c562a1ca <unknown>
+#14 0x75e2c562a28b __libc_start_main
+#15 0x5a1ababf6b2a _start
+
+2025-08-01 16:52:29,962 - ERROR - ❌ RUN 10 - FAILED
+2025-08-01 16:52:29,962 - INFO - Progress: 0/10 successful
+2025-08-01 16:52:29,962 - INFO - 
+=== RUN 11/20 ===
+2025-08-01 16:52:29,962 - INFO - Starting single automation run
+2025-08-01 16:52:29,963 - INFO - Navigating to homepage
+2025-08-01 16:52:29,974 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x5a1abb1c22ca <unknown>
+#1 0x5a1abac693a3 <unknown>
+#2 0x5a1abacac69f <unknown>
+#3 0x5a1abace0ac6 <unknown>
+#4 0x5a1abacdb5c6 <unknown>
+#5 0x5a1abacda705 <unknown>
+#6 0x5a1abac313d8 <unknown>
+#7 0x5a1abb1872ab <unknown>
+#8 0x5a1abb18b0b9 <unknown>
+#9 0x5a1abb16e139 <unknown>
+#10 0x5a1abb18bc68 <unknown>
+#11 0x5a1abb15260f <unknown>
+#12 0x5a1abac2f1f2 <unknown>
+#13 0x75e2c562a1ca <unknown>
+#14 0x75e2c562a28b __libc_start_main
+#15 0x5a1ababf6b2a _start
+
+2025-08-01 16:52:29,974 - ERROR - ❌ RUN 11 - FAILED
+2025-08-01 16:52:29,974 - INFO - Progress: 0/11 successful
+2025-08-01 16:52:29,974 - INFO - 
+=== RUN 12/20 ===
+2025-08-01 16:52:29,974 - INFO - Starting single automation run
+2025-08-01 16:52:29,974 - INFO - Navigating to homepage
+2025-08-01 16:52:29,984 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x5a1abb1c22ca <unknown>
+#1 0x5a1abac693a3 <unknown>
+#2 0x5a1abacac69f <unknown>
+#3 0x5a1abace0ac6 <unknown>
+#4 0x5a1abacdb5c6 <unknown>
+#5 0x5a1abacda705 <unknown>
+#6 0x5a1abac313d8 <unknown>
+#7 0x5a1abb1872ab <unknown>
+#8 0x5a1abb18b0b9 <unknown>
+#9 0x5a1abb16e139 <unknown>
+#10 0x5a1abb18bc68 <unknown>
+#11 0x5a1abb15260f <unknown>
+#12 0x5a1abac2f1f2 <unknown>
+#13 0x75e2c562a1ca <unknown>
+#14 0x75e2c562a28b __libc_start_main
+#15 0x5a1ababf6b2a _start
+
+2025-08-01 16:52:29,985 - ERROR - ❌ RUN 12 - FAILED
+2025-08-01 16:52:29,985 - INFO - Progress: 0/12 successful
+2025-08-01 16:52:29,985 - INFO - 
+=== RUN 13/20 ===
+2025-08-01 16:52:29,985 - INFO - Starting single automation run
+2025-08-01 16:52:29,985 - INFO - Navigating to homepage
+2025-08-01 16:52:29,998 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x5a1abb1c22ca <unknown>
+#1 0x5a1abac693a3 <unknown>
+#2 0x5a1abacac69f <unknown>
+#3 0x5a1abace0ac6 <unknown>
+#4 0x5a1abacdb5c6 <unknown>
+#5 0x5a1abacda705 <unknown>
+#6 0x5a1abac313d8 <unknown>
+#7 0x5a1abb1872ab <unknown>
+#8 0x5a1abb18b0b9 <unknown>
+#9 0x5a1abb16e139 <unknown>
+#10 0x5a1abb18bc68 <unknown>
+#11 0x5a1abb15260f <unknown>
+#12 0x5a1abac2f1f2 <unknown>
+#13 0x75e2c562a1ca <unknown>
+#14 0x75e2c562a28b __libc_start_main
+#15 0x5a1ababf6b2a _start
+
+2025-08-01 16:52:29,999 - ERROR - ❌ RUN 13 - FAILED
+2025-08-01 16:52:30,000 - INFO - Progress: 0/13 successful
+2025-08-01 16:52:30,001 - INFO - 
+=== RUN 14/20 ===
+2025-08-01 16:52:30,001 - INFO - Starting single automation run
+2025-08-01 16:52:30,001 - INFO - Navigating to homepage
+2025-08-01 16:52:30,010 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x5a1abb1c22ca <unknown>
+#1 0x5a1abac693a3 <unknown>
+#2 0x5a1abacac69f <unknown>
+#3 0x5a1abace0ac6 <unknown>
+#4 0x5a1abacdb5c6 <unknown>
+#5 0x5a1abacda705 <unknown>
+#6 0x5a1abac313d8 <unknown>
+#7 0x5a1abb1872ab <unknown>
+#8 0x5a1abb18b0b9 <unknown>
+#9 0x5a1abb16e139 <unknown>
+#10 0x5a1abb18bc68 <unknown>
+#11 0x5a1abb15260f <unknown>
+#12 0x5a1abac2f1f2 <unknown>
+#13 0x75e2c562a1ca <unknown>
+#14 0x75e2c562a28b __libc_start_main
+#15 0x5a1ababf6b2a _start
+
+2025-08-01 16:52:30,011 - ERROR - ❌ RUN 14 - FAILED
+2025-08-01 16:52:30,011 - INFO - Progress: 0/14 successful
+2025-08-01 16:52:30,011 - INFO - 
+=== RUN 15/20 ===
+2025-08-01 16:52:30,011 - INFO - Starting single automation run
+2025-08-01 16:52:30,011 - INFO - Navigating to homepage
+2025-08-01 16:52:30,018 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x5a1abb1c22ca <unknown>
+#1 0x5a1abac693a3 <unknown>
+#2 0x5a1abacac69f <unknown>
+#3 0x5a1abace0ac6 <unknown>
+#4 0x5a1abacdb5c6 <unknown>
+#5 0x5a1abacda705 <unknown>
+#6 0x5a1abac313d8 <unknown>
+#7 0x5a1abb1872ab <unknown>
+#8 0x5a1abb18b0b9 <unknown>
+#9 0x5a1abb16e139 <unknown>
+#10 0x5a1abb18bc68 <unknown>
+#11 0x5a1abb15260f <unknown>
+#12 0x5a1abac2f1f2 <unknown>
+#13 0x75e2c562a1ca <unknown>
+#14 0x75e2c562a28b __libc_start_main
+#15 0x5a1ababf6b2a _start
+
+2025-08-01 16:52:30,018 - ERROR - ❌ RUN 15 - FAILED
+2025-08-01 16:52:30,018 - INFO - Progress: 0/15 successful
+2025-08-01 16:52:30,018 - INFO - 
+=== RUN 16/20 ===
+2025-08-01 16:52:30,018 - INFO - Starting single automation run
+2025-08-01 16:52:30,018 - INFO - Navigating to homepage
+2025-08-01 16:52:30,029 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x5a1abb1c22ca <unknown>
+#1 0x5a1abac693a3 <unknown>
+#2 0x5a1abacac69f <unknown>
+#3 0x5a1abace0ac6 <unknown>
+#4 0x5a1abacdb5c6 <unknown>
+#5 0x5a1abacda705 <unknown>
+#6 0x5a1abac313d8 <unknown>
+#7 0x5a1abb1872ab <unknown>
+#8 0x5a1abb18b0b9 <unknown>
+#9 0x5a1abb16e139 <unknown>
+#10 0x5a1abb18bc68 <unknown>
+#11 0x5a1abb15260f <unknown>
+#12 0x5a1abac2f1f2 <unknown>
+#13 0x75e2c562a1ca <unknown>
+#14 0x75e2c562a28b __libc_start_main
+#15 0x5a1ababf6b2a _start
+
+2025-08-01 16:52:30,030 - ERROR - ❌ RUN 16 - FAILED
+2025-08-01 16:52:30,030 - INFO - Progress: 0/16 successful
+2025-08-01 16:52:30,031 - INFO - 
+=== RUN 17/20 ===
+2025-08-01 16:52:30,031 - INFO - Starting single automation run
+2025-08-01 16:52:30,031 - INFO - Navigating to homepage
+2025-08-01 16:52:30,040 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x5a1abb1c22ca <unknown>
+#1 0x5a1abac693a3 <unknown>
+#2 0x5a1abacac69f <unknown>
+#3 0x5a1abace0ac6 <unknown>
+#4 0x5a1abacdb5c6 <unknown>
+#5 0x5a1abacda705 <unknown>
+#6 0x5a1abac313d8 <unknown>
+#7 0x5a1abb1872ab <unknown>
+#8 0x5a1abb18b0b9 <unknown>
+#9 0x5a1abb16e139 <unknown>
+#10 0x5a1abb18bc68 <unknown>
+#11 0x5a1abb15260f <unknown>
+#12 0x5a1abac2f1f2 <unknown>
+#13 0x75e2c562a1ca <unknown>
+#14 0x75e2c562a28b __libc_start_main
+#15 0x5a1ababf6b2a _start
+
+2025-08-01 16:52:30,040 - ERROR - ❌ RUN 17 - FAILED
+2025-08-01 16:52:30,040 - INFO - Progress: 0/17 successful
+2025-08-01 16:52:30,041 - INFO - 
+=== RUN 18/20 ===
+2025-08-01 16:52:30,041 - INFO - Starting single automation run
+2025-08-01 16:52:30,041 - INFO - Navigating to homepage
+2025-08-01 16:52:30,048 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x5a1abb1c22ca <unknown>
+#1 0x5a1abac693a3 <unknown>
+#2 0x5a1abacac69f <unknown>
+#3 0x5a1abace0ac6 <unknown>
+#4 0x5a1abacdb5c6 <unknown>
+#5 0x5a1abacda705 <unknown>
+#6 0x5a1abac313d8 <unknown>
+#7 0x5a1abb1872ab <unknown>
+#8 0x5a1abb18b0b9 <unknown>
+#9 0x5a1abb16e139 <unknown>
+#10 0x5a1abb18bc68 <unknown>
+#11 0x5a1abb15260f <unknown>
+#12 0x5a1abac2f1f2 <unknown>
+#13 0x75e2c562a1ca <unknown>
+#14 0x75e2c562a28b __libc_start_main
+#15 0x5a1ababf6b2a _start
+
+2025-08-01 16:52:30,049 - ERROR - ❌ RUN 18 - FAILED
+2025-08-01 16:52:30,049 - INFO - Progress: 0/18 successful
+2025-08-01 16:52:30,049 - INFO - 
+=== RUN 19/20 ===
+2025-08-01 16:52:30,049 - INFO - Starting single automation run
+2025-08-01 16:52:30,049 - INFO - Navigating to homepage
+2025-08-01 16:52:30,056 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x5a1abb1c22ca <unknown>
+#1 0x5a1abac693a3 <unknown>
+#2 0x5a1abacac69f <unknown>
+#3 0x5a1abace0ac6 <unknown>
+#4 0x5a1abacdb5c6 <unknown>
+#5 0x5a1abacda705 <unknown>
+#6 0x5a1abac313d8 <unknown>
+#7 0x5a1abb1872ab <unknown>
+#8 0x5a1abb18b0b9 <unknown>
+#9 0x5a1abb16e139 <unknown>
+#10 0x5a1abb18bc68 <unknown>
+#11 0x5a1abb15260f <unknown>
+#12 0x5a1abac2f1f2 <unknown>
+#13 0x75e2c562a1ca <unknown>
+#14 0x75e2c562a28b __libc_start_main
+#15 0x5a1ababf6b2a _start
+
+2025-08-01 16:52:30,056 - ERROR - ❌ RUN 19 - FAILED
+2025-08-01 16:52:30,056 - INFO - Progress: 0/19 successful
+2025-08-01 16:52:30,056 - INFO - 
+=== RUN 20/20 ===
+2025-08-01 16:52:30,056 - INFO - Starting single automation run
+2025-08-01 16:52:30,056 - INFO - Navigating to homepage
+2025-08-01 16:52:30,065 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x5a1abb1c22ca <unknown>
+#1 0x5a1abac693a3 <unknown>
+#2 0x5a1abacac69f <unknown>
+#3 0x5a1abace0ac6 <unknown>
+#4 0x5a1abacdb5c6 <unknown>
+#5 0x5a1abacda705 <unknown>
+#6 0x5a1abac313d8 <unknown>
+#7 0x5a1abb1872ab <unknown>
+#8 0x5a1abb18b0b9 <unknown>
+#9 0x5a1abb16e139 <unknown>
+#10 0x5a1abb18bc68 <unknown>
+#11 0x5a1abb15260f <unknown>
+#12 0x5a1abac2f1f2 <unknown>
+#13 0x75e2c562a1ca <unknown>
+#14 0x75e2c562a28b __libc_start_main
+#15 0x5a1ababf6b2a _start
+
+2025-08-01 16:52:30,065 - ERROR - ❌ RUN 20 - FAILED
+2025-08-01 16:52:30,066 - INFO - Progress: 0/20 successful
+2025-08-01 16:52:30,066 - INFO - 
+=== RETRYING 20 FAILED RUNS ===
+2025-08-01 16:52:30,066 - INFO - 
+=== RETRY 1/20 (Original Run #1) ===
+2025-08-01 16:52:30,066 - INFO - Starting single automation run
+2025-08-01 16:52:30,066 - INFO - Navigating to homepage
+2025-08-01 16:52:30,075 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x5a1abb1c22ca <unknown>
+#1 0x5a1abac693a3 <unknown>
+#2 0x5a1abacac69f <unknown>
+#3 0x5a1abace0ac6 <unknown>
+#4 0x5a1abacdb5c6 <unknown>
+#5 0x5a1abacda705 <unknown>
+#6 0x5a1abac313d8 <unknown>
+#7 0x5a1abb1872ab <unknown>
+#8 0x5a1abb18b0b9 <unknown>
+#9 0x5a1abb16e139 <unknown>
+#10 0x5a1abb18bc68 <unknown>
+#11 0x5a1abb15260f <unknown>
+#12 0x5a1abac2f1f2 <unknown>
+#13 0x75e2c562a1ca <unknown>
+#14 0x75e2c562a28b __libc_start_main
+#15 0x5a1ababf6b2a _start
+
+2025-08-01 16:52:30,075 - ERROR - ❌ RETRY 1 - FAILED AGAIN
+2025-08-01 16:52:30,075 - INFO - 
+=== RETRY 2/20 (Original Run #2) ===
+2025-08-01 16:52:30,075 - INFO - Starting single automation run
+2025-08-01 16:52:30,075 - INFO - Navigating to homepage
+2025-08-01 16:52:30,082 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x5a1abb1c22ca <unknown>
+#1 0x5a1abac693a3 <unknown>
+#2 0x5a1abacac69f <unknown>
+#3 0x5a1abace0ac6 <unknown>
+#4 0x5a1abacdb5c6 <unknown>
+#5 0x5a1abacda705 <unknown>
+#6 0x5a1abac313d8 <unknown>
+#7 0x5a1abb1872ab <unknown>
+#8 0x5a1abb18b0b9 <unknown>
+#9 0x5a1abb16e139 <unknown>
+#10 0x5a1abb18bc68 <unknown>
+#11 0x5a1abb15260f <unknown>
+#12 0x5a1abac2f1f2 <unknown>
+#13 0x75e2c562a1ca <unknown>
+#14 0x75e2c562a28b __libc_start_main
+#15 0x5a1ababf6b2a _start
+
+2025-08-01 16:52:30,082 - ERROR - ❌ RETRY 2 - FAILED AGAIN
+2025-08-01 16:52:30,082 - INFO - 
+=== RETRY 3/20 (Original Run #3) ===
+2025-08-01 16:52:30,083 - INFO - Starting single automation run
+2025-08-01 16:52:30,083 - INFO - Navigating to homepage
+2025-08-01 16:52:30,092 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x5a1abb1c22ca <unknown>
+#1 0x5a1abac693a3 <unknown>
+#2 0x5a1abacac69f <unknown>
+#3 0x5a1abace0ac6 <unknown>
+#4 0x5a1abacdb5c6 <unknown>
+#5 0x5a1abacda705 <unknown>
+#6 0x5a1abac313d8 <unknown>
+#7 0x5a1abb1872ab <unknown>
+#8 0x5a1abb18b0b9 <unknown>
+#9 0x5a1abb16e139 <unknown>
+#10 0x5a1abb18bc68 <unknown>
+#11 0x5a1abb15260f <unknown>
+#12 0x5a1abac2f1f2 <unknown>
+#13 0x75e2c562a1ca <unknown>
+#14 0x75e2c562a28b __libc_start_main
+#15 0x5a1ababf6b2a _start
+
+2025-08-01 16:52:30,095 - ERROR - ❌ RETRY 3 - FAILED AGAIN
+2025-08-01 16:52:30,096 - INFO - 
+=== RETRY 4/20 (Original Run #4) ===
+2025-08-01 16:52:30,096 - INFO - Starting single automation run
+2025-08-01 16:52:30,096 - INFO - Navigating to homepage
+2025-08-01 16:52:30,104 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x5a1abb1c22ca <unknown>
+#1 0x5a1abac693a3 <unknown>
+#2 0x5a1abacac69f <unknown>
+#3 0x5a1abace0ac6 <unknown>
+#4 0x5a1abacdb5c6 <unknown>
+#5 0x5a1abacda705 <unknown>
+#6 0x5a1abac313d8 <unknown>
+#7 0x5a1abb1872ab <unknown>
+#8 0x5a1abb18b0b9 <unknown>
+#9 0x5a1abb16e139 <unknown>
+#10 0x5a1abb18bc68 <unknown>
+#11 0x5a1abb15260f <unknown>
+#12 0x5a1abac2f1f2 <unknown>
+#13 0x75e2c562a1ca <unknown>
+#14 0x75e2c562a28b __libc_start_main
+#15 0x5a1ababf6b2a _start
+
+2025-08-01 16:52:30,104 - ERROR - ❌ RETRY 4 - FAILED AGAIN
+2025-08-01 16:52:30,105 - INFO - 
+=== RETRY 5/20 (Original Run #5) ===
+2025-08-01 16:52:30,105 - INFO - Starting single automation run
+2025-08-01 16:52:30,105 - INFO - Navigating to homepage
+2025-08-01 16:52:30,112 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x5a1abb1c22ca <unknown>
+#1 0x5a1abac693a3 <unknown>
+#2 0x5a1abacac69f <unknown>
+#3 0x5a1abace0ac6 <unknown>
+#4 0x5a1abacdb5c6 <unknown>
+#5 0x5a1abacda705 <unknown>
+#6 0x5a1abac313d8 <unknown>
+#7 0x5a1abb1872ab <unknown>
+#8 0x5a1abb18b0b9 <unknown>
+#9 0x5a1abb16e139 <unknown>
+#10 0x5a1abb18bc68 <unknown>
+#11 0x5a1abb15260f <unknown>
+#12 0x5a1abac2f1f2 <unknown>
+#13 0x75e2c562a1ca <unknown>
+#14 0x75e2c562a28b __libc_start_main
+#15 0x5a1ababf6b2a _start
+
+2025-08-01 16:52:30,112 - ERROR - ❌ RETRY 5 - FAILED AGAIN
+2025-08-01 16:52:30,112 - INFO - 
+=== RETRY 6/20 (Original Run #6) ===
+2025-08-01 16:52:30,112 - INFO - Starting single automation run
+2025-08-01 16:52:30,112 - INFO - Navigating to homepage
+2025-08-01 16:52:30,121 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x5a1abb1c22ca <unknown>
+#1 0x5a1abac693a3 <unknown>
+#2 0x5a1abacac69f <unknown>
+#3 0x5a1abace0ac6 <unknown>
+#4 0x5a1abacdb5c6 <unknown>
+#5 0x5a1abacda705 <unknown>
+#6 0x5a1abac313d8 <unknown>
+#7 0x5a1abb1872ab <unknown>
+#8 0x5a1abb18b0b9 <unknown>
+#9 0x5a1abb16e139 <unknown>
+#10 0x5a1abb18bc68 <unknown>
+#11 0x5a1abb15260f <unknown>
+#12 0x5a1abac2f1f2 <unknown>
+#13 0x75e2c562a1ca <unknown>
+#14 0x75e2c562a28b __libc_start_main
+#15 0x5a1ababf6b2a _start
+
+2025-08-01 16:52:30,123 - ERROR - ❌ RETRY 6 - FAILED AGAIN
+2025-08-01 16:52:30,123 - INFO - 
+=== RETRY 7/20 (Original Run #7) ===
+2025-08-01 16:52:30,123 - INFO - Starting single automation run
+2025-08-01 16:52:30,124 - INFO - Navigating to homepage
+2025-08-01 16:52:30,135 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x5a1abb1c22ca <unknown>
+#1 0x5a1abac693a3 <unknown>
+#2 0x5a1abacac69f <unknown>
+#3 0x5a1abace0ac6 <unknown>
+#4 0x5a1abacdb5c6 <unknown>
+#5 0x5a1abacda705 <unknown>
+#6 0x5a1abac313d8 <unknown>
+#7 0x5a1abb1872ab <unknown>
+#8 0x5a1abb18b0b9 <unknown>
+#9 0x5a1abb16e139 <unknown>
+#10 0x5a1abb18bc68 <unknown>
+#11 0x5a1abb15260f <unknown>
+#12 0x5a1abac2f1f2 <unknown>
+#13 0x75e2c562a1ca <unknown>
+#14 0x75e2c562a28b __libc_start_main
+#15 0x5a1ababf6b2a _start
+
+2025-08-01 16:52:30,137 - ERROR - ❌ RETRY 7 - FAILED AGAIN
+2025-08-01 16:52:30,137 - INFO - 
+=== RETRY 8/20 (Original Run #8) ===
+2025-08-01 16:52:30,137 - INFO - Starting single automation run
+2025-08-01 16:52:30,137 - INFO - Navigating to homepage
+2025-08-01 16:52:30,145 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x5a1abb1c22ca <unknown>
+#1 0x5a1abac693a3 <unknown>
+#2 0x5a1abacac69f <unknown>
+#3 0x5a1abace0ac6 <unknown>
+#4 0x5a1abacdb5c6 <unknown>
+#5 0x5a1abacda705 <unknown>
+#6 0x5a1abac313d8 <unknown>
+#7 0x5a1abb1872ab <unknown>
+#8 0x5a1abb18b0b9 <unknown>
+#9 0x5a1abb16e139 <unknown>
+#10 0x5a1abb18bc68 <unknown>
+#11 0x5a1abb15260f <unknown>
+#12 0x5a1abac2f1f2 <unknown>
+#13 0x75e2c562a1ca <unknown>
+#14 0x75e2c562a28b __libc_start_main
+#15 0x5a1ababf6b2a _start
+
+2025-08-01 16:52:30,145 - ERROR - ❌ RETRY 8 - FAILED AGAIN
+2025-08-01 16:52:30,145 - INFO - 
+=== RETRY 9/20 (Original Run #9) ===
+2025-08-01 16:52:30,145 - INFO - Starting single automation run
+2025-08-01 16:52:30,145 - INFO - Navigating to homepage
+2025-08-01 16:52:30,153 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x5a1abb1c22ca <unknown>
+#1 0x5a1abac693a3 <unknown>
+#2 0x5a1abacac69f <unknown>
+#3 0x5a1abace0ac6 <unknown>
+#4 0x5a1abacdb5c6 <unknown>
+#5 0x5a1abacda705 <unknown>
+#6 0x5a1abac313d8 <unknown>
+#7 0x5a1abb1872ab <unknown>
+#8 0x5a1abb18b0b9 <unknown>
+#9 0x5a1abb16e139 <unknown>
+#10 0x5a1abb18bc68 <unknown>
+#11 0x5a1abb15260f <unknown>
+#12 0x5a1abac2f1f2 <unknown>
+#13 0x75e2c562a1ca <unknown>
+#14 0x75e2c562a28b __libc_start_main
+#15 0x5a1ababf6b2a _start
+
+2025-08-01 16:52:30,154 - ERROR - ❌ RETRY 9 - FAILED AGAIN
+2025-08-01 16:52:30,154 - INFO - 
+=== RETRY 10/20 (Original Run #10) ===
+2025-08-01 16:52:30,154 - INFO - Starting single automation run
+2025-08-01 16:52:30,154 - INFO - Navigating to homepage
+2025-08-01 16:52:30,162 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x5a1abb1c22ca <unknown>
+#1 0x5a1abac693a3 <unknown>
+#2 0x5a1abacac69f <unknown>
+#3 0x5a1abace0ac6 <unknown>
+#4 0x5a1abacdb5c6 <unknown>
+#5 0x5a1abacda705 <unknown>
+#6 0x5a1abac313d8 <unknown>
+#7 0x5a1abb1872ab <unknown>
+#8 0x5a1abb18b0b9 <unknown>
+#9 0x5a1abb16e139 <unknown>
+#10 0x5a1abb18bc68 <unknown>
+#11 0x5a1abb15260f <unknown>
+#12 0x5a1abac2f1f2 <unknown>
+#13 0x75e2c562a1ca <unknown>
+#14 0x75e2c562a28b __libc_start_main
+#15 0x5a1ababf6b2a _start
+
+2025-08-01 16:52:30,162 - ERROR - ❌ RETRY 10 - FAILED AGAIN
+2025-08-01 16:52:30,162 - INFO - 
+=== RETRY 11/20 (Original Run #11) ===
+2025-08-01 16:52:30,163 - INFO - Starting single automation run
+2025-08-01 16:52:30,163 - INFO - Navigating to homepage
+2025-08-01 16:52:30,174 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x5a1abb1c22ca <unknown>
+#1 0x5a1abac693a3 <unknown>
+#2 0x5a1abacac69f <unknown>
+#3 0x5a1abace0ac6 <unknown>
+#4 0x5a1abacdb5c6 <unknown>
+#5 0x5a1abacda705 <unknown>
+#6 0x5a1abac313d8 <unknown>
+#7 0x5a1abb1872ab <unknown>
+#8 0x5a1abb18b0b9 <unknown>
+#9 0x5a1abb16e139 <unknown>
+#10 0x5a1abb18bc68 <unknown>
+#11 0x5a1abb15260f <unknown>
+#12 0x5a1abac2f1f2 <unknown>
+#13 0x75e2c562a1ca <unknown>
+#14 0x75e2c562a28b __libc_start_main
+#15 0x5a1ababf6b2a _start
+
+2025-08-01 16:52:30,174 - ERROR - ❌ RETRY 11 - FAILED AGAIN
+2025-08-01 16:52:30,175 - INFO - 
+=== RETRY 12/20 (Original Run #12) ===
+2025-08-01 16:52:30,175 - INFO - Starting single automation run
+2025-08-01 16:52:30,175 - INFO - Navigating to homepage
+2025-08-01 16:52:30,186 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x5a1abb1c22ca <unknown>
+#1 0x5a1abac693a3 <unknown>
+#2 0x5a1abacac69f <unknown>
+#3 0x5a1abace0ac6 <unknown>
+#4 0x5a1abacdb5c6 <unknown>
+#5 0x5a1abacda705 <unknown>
+#6 0x5a1abac313d8 <unknown>
+#7 0x5a1abb1872ab <unknown>
+#8 0x5a1abb18b0b9 <unknown>
+#9 0x5a1abb16e139 <unknown>
+#10 0x5a1abb18bc68 <unknown>
+#11 0x5a1abb15260f <unknown>
+#12 0x5a1abac2f1f2 <unknown>
+#13 0x75e2c562a1ca <unknown>
+#14 0x75e2c562a28b __libc_start_main
+#15 0x5a1ababf6b2a _start
+
+2025-08-01 16:52:30,186 - ERROR - ❌ RETRY 12 - FAILED AGAIN
+2025-08-01 16:52:30,186 - INFO - 
+=== RETRY 13/20 (Original Run #13) ===
+2025-08-01 16:52:30,187 - INFO - Starting single automation run
+2025-08-01 16:52:30,187 - INFO - Navigating to homepage
+2025-08-01 16:52:30,199 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x5a1abb1c22ca <unknown>
+#1 0x5a1abac693a3 <unknown>
+#2 0x5a1abacac69f <unknown>
+#3 0x5a1abace0ac6 <unknown>
+#4 0x5a1abacdb5c6 <unknown>
+#5 0x5a1abacda705 <unknown>
+#6 0x5a1abac313d8 <unknown>
+#7 0x5a1abb1872ab <unknown>
+#8 0x5a1abb18b0b9 <unknown>
+#9 0x5a1abb16e139 <unknown>
+#10 0x5a1abb18bc68 <unknown>
+#11 0x5a1abb15260f <unknown>
+#12 0x5a1abac2f1f2 <unknown>
+#13 0x75e2c562a1ca <unknown>
+#14 0x75e2c562a28b __libc_start_main
+#15 0x5a1ababf6b2a _start
+
+2025-08-01 16:52:30,199 - ERROR - ❌ RETRY 13 - FAILED AGAIN
+2025-08-01 16:52:30,199 - INFO - 
+=== RETRY 14/20 (Original Run #14) ===
+2025-08-01 16:52:30,199 - INFO - Starting single automation run
+2025-08-01 16:52:30,199 - INFO - Navigating to homepage
+2025-08-01 16:52:30,208 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x5a1abb1c22ca <unknown>
+#1 0x5a1abac693a3 <unknown>
+#2 0x5a1abacac69f <unknown>
+#3 0x5a1abace0ac6 <unknown>
+#4 0x5a1abacdb5c6 <unknown>
+#5 0x5a1abacda705 <unknown>
+#6 0x5a1abac313d8 <unknown>
+#7 0x5a1abb1872ab <unknown>
+#8 0x5a1abb18b0b9 <unknown>
+#9 0x5a1abb16e139 <unknown>
+#10 0x5a1abb18bc68 <unknown>
+#11 0x5a1abb15260f <unknown>
+#12 0x5a1abac2f1f2 <unknown>
+#13 0x75e2c562a1ca <unknown>
+#14 0x75e2c562a28b __libc_start_main
+#15 0x5a1ababf6b2a _start
+
+2025-08-01 16:52:30,208 - ERROR - ❌ RETRY 14 - FAILED AGAIN
+2025-08-01 16:52:30,208 - INFO - 
+=== RETRY 15/20 (Original Run #15) ===
+2025-08-01 16:52:30,208 - INFO - Starting single automation run
+2025-08-01 16:52:30,208 - INFO - Navigating to homepage
+2025-08-01 16:52:30,217 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x5a1abb1c22ca <unknown>
+#1 0x5a1abac693a3 <unknown>
+#2 0x5a1abacac69f <unknown>
+#3 0x5a1abace0ac6 <unknown>
+#4 0x5a1abacdb5c6 <unknown>
+#5 0x5a1abacda705 <unknown>
+#6 0x5a1abac313d8 <unknown>
+#7 0x5a1abb1872ab <unknown>
+#8 0x5a1abb18b0b9 <unknown>
+#9 0x5a1abb16e139 <unknown>
+#10 0x5a1abb18bc68 <unknown>
+#11 0x5a1abb15260f <unknown>
+#12 0x5a1abac2f1f2 <unknown>
+#13 0x75e2c562a1ca <unknown>
+#14 0x75e2c562a28b __libc_start_main
+#15 0x5a1ababf6b2a _start
+
+2025-08-01 16:52:30,217 - ERROR - ❌ RETRY 15 - FAILED AGAIN
+2025-08-01 16:52:30,217 - INFO - 
+=== RETRY 16/20 (Original Run #16) ===
+2025-08-01 16:52:30,217 - INFO - Starting single automation run
+2025-08-01 16:52:30,218 - INFO - Navigating to homepage
+2025-08-01 16:52:30,227 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x5a1abb1c22ca <unknown>
+#1 0x5a1abac693a3 <unknown>
+#2 0x5a1abacac69f <unknown>
+#3 0x5a1abace0ac6 <unknown>
+#4 0x5a1abacdb5c6 <unknown>
+#5 0x5a1abacda705 <unknown>
+#6 0x5a1abac313d8 <unknown>
+#7 0x5a1abb1872ab <unknown>
+#8 0x5a1abb18b0b9 <unknown>
+#9 0x5a1abb16e139 <unknown>
+#10 0x5a1abb18bc68 <unknown>
+#11 0x5a1abb15260f <unknown>
+#12 0x5a1abac2f1f2 <unknown>
+#13 0x75e2c562a1ca <unknown>
+#14 0x75e2c562a28b __libc_start_main
+#15 0x5a1ababf6b2a _start
+
+2025-08-01 16:52:30,227 - ERROR - ❌ RETRY 16 - FAILED AGAIN
+2025-08-01 16:52:30,228 - INFO - 
+=== RETRY 17/20 (Original Run #17) ===
+2025-08-01 16:52:30,228 - INFO - Starting single automation run
+2025-08-01 16:52:30,228 - INFO - Navigating to homepage
+2025-08-01 16:52:30,237 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x5a1abb1c22ca <unknown>
+#1 0x5a1abac693a3 <unknown>
+#2 0x5a1abacac69f <unknown>
+#3 0x5a1abace0ac6 <unknown>
+#4 0x5a1abacdb5c6 <unknown>
+#5 0x5a1abacda705 <unknown>
+#6 0x5a1abac313d8 <unknown>
+#7 0x5a1abb1872ab <unknown>
+#8 0x5a1abb18b0b9 <unknown>
+#9 0x5a1abb16e139 <unknown>
+#10 0x5a1abb18bc68 <unknown>
+#11 0x5a1abb15260f <unknown>
+#12 0x5a1abac2f1f2 <unknown>
+#13 0x75e2c562a1ca <unknown>
+#14 0x75e2c562a28b __libc_start_main
+#15 0x5a1ababf6b2a _start
+
+2025-08-01 16:52:30,238 - ERROR - ❌ RETRY 17 - FAILED AGAIN
+2025-08-01 16:52:30,238 - INFO - 
+=== RETRY 18/20 (Original Run #18) ===
+2025-08-01 16:52:30,238 - INFO - Starting single automation run
+2025-08-01 16:52:30,238 - INFO - Navigating to homepage
+2025-08-01 16:52:30,251 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x5a1abb1c22ca <unknown>
+#1 0x5a1abac693a3 <unknown>
+#2 0x5a1abacac69f <unknown>
+#3 0x5a1abace0ac6 <unknown>
+#4 0x5a1abacdb5c6 <unknown>
+#5 0x5a1abacda705 <unknown>
+#6 0x5a1abac313d8 <unknown>
+#7 0x5a1abb1872ab <unknown>
+#8 0x5a1abb18b0b9 <unknown>
+#9 0x5a1abb16e139 <unknown>
+#10 0x5a1abb18bc68 <unknown>
+#11 0x5a1abb15260f <unknown>
+#12 0x5a1abac2f1f2 <unknown>
+#13 0x75e2c562a1ca <unknown>
+#14 0x75e2c562a28b __libc_start_main
+#15 0x5a1ababf6b2a _start
+
+2025-08-01 16:52:30,251 - ERROR - ❌ RETRY 18 - FAILED AGAIN
+2025-08-01 16:52:30,251 - INFO - 
+=== RETRY 19/20 (Original Run #19) ===
+2025-08-01 16:52:30,251 - INFO - Starting single automation run
+2025-08-01 16:52:30,251 - INFO - Navigating to homepage
+2025-08-01 16:52:30,261 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x5a1abb1c22ca <unknown>
+#1 0x5a1abac693a3 <unknown>
+#2 0x5a1abacac69f <unknown>
+#3 0x5a1abace0ac6 <unknown>
+#4 0x5a1abacdb5c6 <unknown>
+#5 0x5a1abacda705 <unknown>
+#6 0x5a1abac313d8 <unknown>
+#7 0x5a1abb1872ab <unknown>
+#8 0x5a1abb18b0b9 <unknown>
+#9 0x5a1abb16e139 <unknown>
+#10 0x5a1abb18bc68 <unknown>
+#11 0x5a1abb15260f <unknown>
+#12 0x5a1abac2f1f2 <unknown>
+#13 0x75e2c562a1ca <unknown>
+#14 0x75e2c562a28b __libc_start_main
+#15 0x5a1ababf6b2a _start
+
+2025-08-01 16:52:30,262 - ERROR - ❌ RETRY 19 - FAILED AGAIN
+2025-08-01 16:52:30,262 - INFO - 
+=== RETRY 20/20 (Original Run #20) ===
+2025-08-01 16:52:30,262 - INFO - Starting single automation run
+2025-08-01 16:52:30,262 - INFO - Navigating to homepage
+2025-08-01 16:52:30,281 - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x5a1abb1c22ca <unknown>
+#1 0x5a1abac693a3 <unknown>
+#2 0x5a1abacac69f <unknown>
+#3 0x5a1abace0ac6 <unknown>
+#4 0x5a1abacdb5c6 <unknown>
+#5 0x5a1abacda705 <unknown>
+#6 0x5a1abac313d8 <unknown>
+#7 0x5a1abb1872ab <unknown>
+#8 0x5a1abb18b0b9 <unknown>
+#9 0x5a1abb16e139 <unknown>
+#10 0x5a1abb18bc68 <unknown>
+#11 0x5a1abb15260f <unknown>
+#12 0x5a1abac2f1f2 <unknown>
+#13 0x75e2c562a1ca <unknown>
+#14 0x75e2c562a28b __libc_start_main
+#15 0x5a1ababf6b2a _start
+
+2025-08-01 16:52:30,281 - ERROR - ❌ RETRY 20 - FAILED AGAIN
+2025-08-01 16:52:30,281 - INFO - 
+=== FINAL SUMMARY ===
+2025-08-01 16:52:30,281 - INFO - Total Successful: 0
+2025-08-01 16:52:30,281 - INFO - Total Failed: 20
+2025-08-01 16:52:30,281 - INFO - Success Rate: 0.0%
+2025-08-01 16:52:30,409 - INFO - Browser closed

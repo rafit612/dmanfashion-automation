@@ -1,0 +1,1299 @@
+2025-08-01 17:10:20,584 - [MainThread] - INFO - Chrome driver initialized successfully
+2025-08-01 17:10:20,748 - [MainThread] - INFO - Loaded 6 customer records
+2025-08-01 17:10:20,748 - [MainThread] - INFO - Starting full automation - 20 runs
+2025-08-01 17:10:20,748 - [MainThread] - INFO - 
+=== RUN 1/20 ===
+2025-08-01 17:10:20,748 - [MainThread] - INFO - 🧪 STARTING TEST: Complete Purchase Flow
+2025-08-01 17:10:20,748 - [MainThread] - INFO - 🔸 STEP: Navigate to homepage
+2025-08-01 17:10:20,748 - [MainThread] - INFO - Navigating to homepage
+2025-08-01 17:10:26,368 - [MainThread] - INFO - Homepage loaded successfully
+2025-08-01 17:10:27,125 - [MainThread] - INFO - 🔸 STEP: Click random product
+2025-08-01 17:10:27,125 - [MainThread] - INFO - Clicking random product
+2025-08-01 17:10:30,352 - [MainThread] - INFO - Random product clicked successfully
+2025-08-01 17:10:33,605 - [MainThread] - INFO - 🔸 STEP: Select random size
+2025-08-01 17:10:33,605 - [MainThread] - INFO - Selecting random size
+2025-08-01 17:10:33,797 - [MainThread] - INFO - Random size selected
+2025-08-01 17:10:34,006 - [MainThread] - INFO - 🔸 STEP: Set random quantity
+2025-08-01 17:10:34,006 - [MainThread] - INFO - Setting random quantity
+2025-08-01 17:10:34,192 - [MainThread] - INFO - Quantity set to 5
+2025-08-01 17:10:34,509 - [MainThread] - INFO - 🔸 STEP: Click add to cart
+2025-08-01 17:10:34,510 - [MainThread] - INFO - Clicking add to cart
+2025-08-01 17:10:36,566 - [MainThread] - INFO - Add to cart clicked
+2025-08-01 17:10:36,904 - [MainThread] - INFO - 🔸 STEP: Click view cart
+2025-08-01 17:10:36,904 - [MainThread] - INFO - Clicking view cart
+2025-08-01 17:10:39,079 - [MainThread] - INFO - View cart clicked
+2025-08-01 17:10:39,288 - [MainThread] - INFO - 🔸 STEP: Click order now
+2025-08-01 17:10:39,288 - [MainThread] - INFO - Clicking Order Now button
+2025-08-01 17:10:42,238 - [MainThread] - INFO - Order Now clicked
+2025-08-01 17:10:42,566 - [MainThread] - INFO - 🔸 STEP: Fill checkout form
+2025-08-01 17:10:42,566 - [MainThread] - INFO - Filling checkout form
+2025-08-01 17:10:42,566 - [MainThread] - INFO - Using customer data: {'name': 'John Smith', 'email': 'puyfv6qd@hotmail.com', 'phone': '+880 1712-345678', 'city': 'Chittagong', 'address': 'Halishahar, Chittagong'}
+2025-08-01 17:10:43,635 - [MainThread] - INFO - Waiting for Place Order button to be ready...
+2025-08-01 17:10:43,676 - [MainThread] - INFO - Checkout form filled successfully
+2025-08-01 17:10:43,891 - [MainThread] - INFO - 🔸 STEP: Click place order
+2025-08-01 17:10:43,891 - [MainThread] - INFO - Clicking Place Order button
+2025-08-01 17:10:43,953 - [MainThread] - INFO - Place Order clicked
+2025-08-01 17:10:44,171 - [MainThread] - INFO - 🔸 STEP: Verify purchase success
+2025-08-01 17:10:44,171 - [MainThread] - INFO - Verifying purchase success and customer information
+2025-08-01 17:10:44,203 - [MainThread] - WARNING - Thank you page not found
+2025-08-01 17:10:44,405 - [MainThread] - INFO - Single run results: {'homepage_navigation': True, 'random_product_click': True, 'random_size_selection': True, 'random_quantity_set': True, 'add_to_cart_click': True, 'view_cart_click': True, 'order_now_click': True, 'checkout_form_fill': True, 'place_order_click': True, 'purchase_verification': False}
+2025-08-01 17:10:44,405 - [MainThread] - INFO - All steps passed: False
+2025-08-01 17:10:44,405 - [MainThread] - INFO - ✅ TEST COMPLETED: Complete Purchase Flow - FAILED
+2025-08-01 17:10:44,405 - [MainThread] - ERROR - ❌ RUN 1 - FAILED
+2025-08-01 17:10:44,405 - [MainThread] - INFO - Progress: 0/1 successful
+2025-08-01 17:10:44,405 - [MainThread] - INFO - 
+=== RUN 2/20 ===
+2025-08-01 17:10:44,405 - [MainThread] - INFO - 🧪 STARTING TEST: Complete Purchase Flow
+2025-08-01 17:10:44,405 - [MainThread] - INFO - 🔸 STEP: Navigate to homepage
+2025-08-01 17:10:44,406 - [MainThread] - INFO - Navigating to homepage
+2025-08-01 17:10:51,148 - [MainThread] - INFO - Homepage loaded successfully
+2025-08-01 17:10:51,840 - [MainThread] - INFO - 🔸 STEP: Click random product
+2025-08-01 17:10:51,840 - [MainThread] - INFO - Clicking random product
+2025-08-01 17:10:54,885 - [MainThread] - INFO - Random product clicked successfully
+2025-08-01 17:10:58,126 - [MainThread] - INFO - 🔸 STEP: Select random size
+2025-08-01 17:10:58,127 - [MainThread] - INFO - Selecting random size
+2025-08-01 17:10:58,222 - [MainThread] - INFO - Random size selected
+2025-08-01 17:10:58,415 - [MainThread] - INFO - 🔸 STEP: Set random quantity
+2025-08-01 17:10:58,415 - [MainThread] - INFO - Setting random quantity
+2025-08-01 17:10:58,530 - [MainThread] - INFO - Quantity set to 7
+2025-08-01 17:10:58,783 - [MainThread] - INFO - 🔸 STEP: Click add to cart
+2025-08-01 17:10:58,784 - [MainThread] - INFO - Clicking add to cart
+2025-08-01 17:11:00,480 - [MainThread] - INFO - Add to cart clicked
+2025-08-01 17:11:00,786 - [MainThread] - INFO - 🔸 STEP: Click view cart
+2025-08-01 17:11:00,786 - [MainThread] - INFO - Clicking view cart
+2025-08-01 17:11:03,211 - [MainThread] - INFO - View cart clicked
+2025-08-01 17:11:03,487 - [MainThread] - INFO - 🔸 STEP: Click order now
+2025-08-01 17:11:03,487 - [MainThread] - INFO - Clicking Order Now button
+2025-08-01 17:11:05,366 - [MainThread] - INFO - Order Now clicked
+2025-08-01 17:11:05,558 - [MainThread] - INFO - 🔸 STEP: Fill checkout form
+2025-08-01 17:11:05,558 - [MainThread] - INFO - Filling checkout form
+2025-08-01 17:11:05,558 - [MainThread] - INFO - Using customer data: {'name': nan, 'email': '65lj9tu8@hotmail.com', 'phone': '+880 1823-456789', 'city': 'Chittagong', 'address': 'Agrabad, Chittagong'}
+2025-08-01 17:11:06,329 - [MainThread] - INFO - Waiting for Place Order button to be ready...
+2025-08-01 17:11:06,357 - [MainThread] - INFO - Checkout form filled successfully
+2025-08-01 17:11:06,586 - [MainThread] - INFO - 🔸 STEP: Click place order
+2025-08-01 17:11:06,586 - [MainThread] - INFO - Clicking Place Order button
+2025-08-01 17:11:06,634 - [MainThread] - INFO - Place Order clicked
+2025-08-01 17:11:06,828 - [MainThread] - INFO - 🔸 STEP: Verify purchase success
+2025-08-01 17:11:06,828 - [MainThread] - INFO - Verifying purchase success and customer information
+2025-08-01 17:11:06,848 - [MainThread] - WARNING - Thank you page not found
+2025-08-01 17:11:07,040 - [MainThread] - INFO - Single run results: {'homepage_navigation': True, 'random_product_click': True, 'random_size_selection': True, 'random_quantity_set': True, 'add_to_cart_click': True, 'view_cart_click': True, 'order_now_click': True, 'checkout_form_fill': True, 'place_order_click': True, 'purchase_verification': False}
+2025-08-01 17:11:07,040 - [MainThread] - INFO - All steps passed: False
+2025-08-01 17:11:07,040 - [MainThread] - INFO - ✅ TEST COMPLETED: Complete Purchase Flow - FAILED
+2025-08-01 17:11:07,040 - [MainThread] - ERROR - ❌ RUN 2 - FAILED
+2025-08-01 17:11:07,040 - [MainThread] - INFO - Progress: 0/2 successful
+2025-08-01 17:11:07,040 - [MainThread] - INFO - 
+=== RUN 3/20 ===
+2025-08-01 17:11:07,040 - [MainThread] - INFO - 🧪 STARTING TEST: Complete Purchase Flow
+2025-08-01 17:11:07,040 - [MainThread] - INFO - 🔸 STEP: Navigate to homepage
+2025-08-01 17:11:07,040 - [MainThread] - INFO - Navigating to homepage
+2025-08-01 17:11:14,125 - [MainThread] - INFO - Homepage loaded successfully
+2025-08-01 17:11:14,854 - [MainThread] - INFO - 🔸 STEP: Click random product
+2025-08-01 17:11:14,854 - [MainThread] - INFO - Clicking random product
+2025-08-01 17:11:18,981 - [MainThread] - INFO - Random product clicked successfully
+2025-08-01 17:11:22,221 - [MainThread] - INFO - 🔸 STEP: Select random size
+2025-08-01 17:11:22,221 - [MainThread] - INFO - Selecting random size
+2025-08-01 17:11:22,318 - [MainThread] - INFO - Random size selected
+2025-08-01 17:11:22,479 - [MainThread] - INFO - 🔸 STEP: Set random quantity
+2025-08-01 17:11:22,479 - [MainThread] - INFO - Setting random quantity
+2025-08-01 17:11:22,569 - [MainThread] - INFO - Quantity set to 4
+2025-08-01 17:11:22,813 - [MainThread] - INFO - 🔸 STEP: Click add to cart
+2025-08-01 17:11:22,813 - [MainThread] - INFO - Clicking add to cart
+2025-08-01 17:11:24,878 - [MainThread] - INFO - Add to cart clicked
+2025-08-01 17:11:25,175 - [MainThread] - INFO - 🔸 STEP: Click view cart
+2025-08-01 17:11:25,176 - [MainThread] - INFO - Clicking view cart
+2025-08-01 17:11:27,168 - [MainThread] - INFO - View cart clicked
+2025-08-01 17:11:27,349 - [MainThread] - INFO - 🔸 STEP: Click order now
+2025-08-01 17:11:27,349 - [MainThread] - INFO - Clicking Order Now button
+2025-08-01 17:11:29,353 - [MainThread] - INFO - Order Now clicked
+2025-08-01 17:11:29,617 - [MainThread] - INFO - 🔸 STEP: Fill checkout form
+2025-08-01 17:11:29,618 - [MainThread] - INFO - Filling checkout form
+2025-08-01 17:11:29,618 - [MainThread] - INFO - Using customer data: {'name': 'Sarah Johnson', 'email': 'pe8gog67@yahoo.com', 'phone': nan, 'city': 'Dhaka', 'address': 'Uttara, Dhaka'}
+2025-08-01 17:11:30,429 - [MainThread] - INFO - Waiting for Place Order button to be ready...
+2025-08-01 17:11:30,463 - [MainThread] - INFO - Checkout form filled successfully
+2025-08-01 17:11:30,680 - [MainThread] - INFO - 🔸 STEP: Click place order
+2025-08-01 17:11:30,680 - [MainThread] - INFO - Clicking Place Order button
+2025-08-01 17:11:30,729 - [MainThread] - INFO - Place Order clicked
+2025-08-01 17:11:30,928 - [MainThread] - INFO - 🔸 STEP: Verify purchase success
+2025-08-01 17:11:30,928 - [MainThread] - INFO - Verifying purchase success and customer information
+2025-08-01 17:11:30,960 - [MainThread] - WARNING - Thank you page not found
+2025-08-01 17:11:31,186 - [MainThread] - INFO - Single run results: {'homepage_navigation': True, 'random_product_click': True, 'random_size_selection': True, 'random_quantity_set': True, 'add_to_cart_click': True, 'view_cart_click': True, 'order_now_click': True, 'checkout_form_fill': True, 'place_order_click': True, 'purchase_verification': False}
+2025-08-01 17:11:31,186 - [MainThread] - INFO - All steps passed: False
+2025-08-01 17:11:31,187 - [MainThread] - INFO - ✅ TEST COMPLETED: Complete Purchase Flow - FAILED
+2025-08-01 17:11:31,187 - [MainThread] - ERROR - ❌ RUN 3 - FAILED
+2025-08-01 17:11:31,187 - [MainThread] - INFO - Progress: 0/3 successful
+2025-08-01 17:11:31,188 - [MainThread] - INFO - 
+=== RUN 4/20 ===
+2025-08-01 17:11:31,188 - [MainThread] - INFO - 🧪 STARTING TEST: Complete Purchase Flow
+2025-08-01 17:11:31,188 - [MainThread] - INFO - 🔸 STEP: Navigate to homepage
+2025-08-01 17:11:31,189 - [MainThread] - INFO - Navigating to homepage
+2025-08-01 17:11:31,260 - [MainThread] - INFO - Homepage loaded successfully
+2025-08-01 17:11:31,498 - [MainThread] - INFO - 🔸 STEP: Click random product
+2025-08-01 17:11:31,498 - [MainThread] - INFO - Clicking random product
+2025-08-01 17:11:31,515 - [MainThread] - ERROR - Error clicking random product: Message: no such element: Unable to locate element: {"method":"css selector","selector":".products.columns-4"}
+  (Session info: chrome=138.0.7204.168); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+#0 0x61144aa342ca <unknown>
+#1 0x61144a4db550 <unknown>
+#2 0x61144a52d0f0 <unknown>
+#3 0x61144a52d2e1 <unknown>
+#4 0x61144a57b5e4 <unknown>
+#5 0x61144a552bed <unknown>
+#6 0x61144a5789e6 <unknown>
+#7 0x61144a552993 <unknown>
+#8 0x61144a51ed6b <unknown>
+#9 0x61144a520141 <unknown>
+#10 0x61144a9f92ab <unknown>
+#11 0x61144a9fd0b9 <unknown>
+#12 0x61144a9e0139 <unknown>
+#13 0x61144a9fdc68 <unknown>
+#14 0x61144a9c460f <unknown>
+#15 0x61144aa221f8 <unknown>
+#16 0x61144aa223d6 <unknown>
+#17 0x61144aa335e6 <unknown>
+#18 0x7c9ffa49caa4 <unknown>
+#19 0x7c9ffa529c3c <unknown>
+
+2025-08-01 17:11:31,835 - [MainThread] - INFO - 🔸 STEP: Select random size
+2025-08-01 17:11:31,835 - [MainThread] - INFO - Selecting random size
+2025-08-01 17:11:37,413 - [MainThread] - ERROR - Error selecting random size: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=138.0.7204.168)
+Stacktrace:
+#0 0x61144aa342ca <unknown>
+#1 0x61144a4db550 <unknown>
+#2 0x61144a4c215e <unknown>
+#3 0x61144a4ea099 <unknown>
+#4 0x61144a55b09f <unknown>
+#5 0x61144a57838c <unknown>
+#6 0x61144a552993 <unknown>
+#7 0x61144a51ed6b <unknown>
+#8 0x61144a520141 <unknown>
+#9 0x61144a9f92ab <unknown>
+#10 0x61144a9fd0b9 <unknown>
+#11 0x61144a9e0139 <unknown>
+#12 0x61144a9fdc68 <unknown>
+#13 0x61144a9c460f <unknown>
+#14 0x61144aa221f8 <unknown>
+#15 0x61144aa223d6 <unknown>
+#16 0x61144aa335e6 <unknown>
+#17 0x7c9ffa49caa4 <unknown>
+#18 0x7c9ffa529c3c <unknown>
+
+2025-08-01 17:11:37,442 - [MainThread] - INFO - 🔸 STEP: Set random quantity
+2025-08-01 17:11:37,442 - [MainThread] - INFO - Setting random quantity
+2025-08-01 17:11:37,449 - [MainThread] - ERROR - Error setting random quantity: Message: invalid session id
+Stacktrace:
+#0 0x61144aa342ca <unknown>
+#1 0x61144a4db3a3 <unknown>
+#2 0x61144a51e69f <unknown>
+#3 0x61144a552ac6 <unknown>
+#4 0x61144a54d5c6 <unknown>
+#5 0x61144a54c705 <unknown>
+#6 0x61144a4a33d8 <unknown>
+#7 0x61144a9f92ab <unknown>
+#8 0x61144a9fd0b9 <unknown>
+#9 0x61144a9e0139 <unknown>
+#10 0x61144a9fdc68 <unknown>
+#11 0x61144a9c460f <unknown>
+#12 0x61144a4a11f2 <unknown>
+#13 0x7c9ffa42a1ca <unknown>
+#14 0x7c9ffa42a28b __libc_start_main
+#15 0x61144a468b2a _start
+
+2025-08-01 17:11:37,455 - [MainThread] - INFO - 🔸 STEP: Click add to cart
+2025-08-01 17:11:37,455 - [MainThread] - INFO - Clicking add to cart
+2025-08-01 17:11:37,462 - [MainThread] - ERROR - Error clicking add to cart: Message: invalid session id
+Stacktrace:
+#0 0x61144aa342ca <unknown>
+#1 0x61144a4db3a3 <unknown>
+#2 0x61144a51e69f <unknown>
+#3 0x61144a552ac6 <unknown>
+#4 0x61144a54d5c6 <unknown>
+#5 0x61144a54c705 <unknown>
+#6 0x61144a4a33d8 <unknown>
+#7 0x61144a9f92ab <unknown>
+#8 0x61144a9fd0b9 <unknown>
+#9 0x61144a9e0139 <unknown>
+#10 0x61144a9fdc68 <unknown>
+#11 0x61144a9c460f <unknown>
+#12 0x61144a4a11f2 <unknown>
+#13 0x7c9ffa42a1ca <unknown>
+#14 0x7c9ffa42a28b __libc_start_main
+#15 0x61144a468b2a _start
+
+2025-08-01 17:11:37,470 - [MainThread] - INFO - 🔸 STEP: Click view cart
+2025-08-01 17:11:37,471 - [MainThread] - INFO - Clicking view cart
+2025-08-01 17:11:37,478 - [MainThread] - ERROR - Error clicking view cart: Message: invalid session id
+Stacktrace:
+#0 0x61144aa342ca <unknown>
+#1 0x61144a4db3a3 <unknown>
+#2 0x61144a51e69f <unknown>
+#3 0x61144a552ac6 <unknown>
+#4 0x61144a54d5c6 <unknown>
+#5 0x61144a54c705 <unknown>
+#6 0x61144a4a33d8 <unknown>
+#7 0x61144a9f92ab <unknown>
+#8 0x61144a9fd0b9 <unknown>
+#9 0x61144a9e0139 <unknown>
+#10 0x61144a9fdc68 <unknown>
+#11 0x61144a9c460f <unknown>
+#12 0x61144a4a11f2 <unknown>
+#13 0x7c9ffa42a1ca <unknown>
+#14 0x7c9ffa42a28b __libc_start_main
+#15 0x61144a468b2a _start
+
+2025-08-01 17:11:37,485 - [MainThread] - INFO - 🔸 STEP: Click order now
+2025-08-01 17:11:37,485 - [MainThread] - INFO - Clicking Order Now button
+2025-08-01 17:11:37,492 - [MainThread] - ERROR - Error clicking Order Now: Message: invalid session id
+Stacktrace:
+#0 0x61144aa342ca <unknown>
+#1 0x61144a4db3a3 <unknown>
+#2 0x61144a51e69f <unknown>
+#3 0x61144a552ac6 <unknown>
+#4 0x61144a54d5c6 <unknown>
+#5 0x61144a54c705 <unknown>
+#6 0x61144a4a33d8 <unknown>
+#7 0x61144a9f92ab <unknown>
+#8 0x61144a9fd0b9 <unknown>
+#9 0x61144a9e0139 <unknown>
+#10 0x61144a9fdc68 <unknown>
+#11 0x61144a9c460f <unknown>
+#12 0x61144a4a11f2 <unknown>
+#13 0x7c9ffa42a1ca <unknown>
+#14 0x7c9ffa42a28b __libc_start_main
+#15 0x61144a468b2a _start
+
+2025-08-01 17:11:37,498 - [MainThread] - INFO - 🔸 STEP: Fill checkout form
+2025-08-01 17:11:37,498 - [MainThread] - INFO - Filling checkout form
+2025-08-01 17:11:37,498 - [MainThread] - INFO - Using customer data: {'name': 'Mike Wilson', 'email': 'd35lr69z@outlook.com', 'phone': '+880 1934-567890', 'city': 'Dhaka', 'address': 'Banani, Dhaka'}
+2025-08-01 17:11:37,504 - [MainThread] - ERROR - Error filling checkout form: Message: invalid session id
+Stacktrace:
+#0 0x61144aa342ca <unknown>
+#1 0x61144a4db3a3 <unknown>
+#2 0x61144a51e69f <unknown>
+#3 0x61144a552ac6 <unknown>
+#4 0x61144a54d5c6 <unknown>
+#5 0x61144a54c705 <unknown>
+#6 0x61144a4a33d8 <unknown>
+#7 0x61144a9f92ab <unknown>
+#8 0x61144a9fd0b9 <unknown>
+#9 0x61144a9e0139 <unknown>
+#10 0x61144a9fdc68 <unknown>
+#11 0x61144a9c460f <unknown>
+#12 0x61144a4a11f2 <unknown>
+#13 0x7c9ffa42a1ca <unknown>
+#14 0x7c9ffa42a28b __libc_start_main
+#15 0x61144a468b2a _start
+
+2025-08-01 17:11:37,510 - [MainThread] - INFO - 🔸 STEP: Click place order
+2025-08-01 17:11:37,511 - [MainThread] - INFO - Clicking Place Order button
+2025-08-01 17:11:37,516 - [MainThread] - ERROR - Error clicking Place Order: Message: invalid session id
+Stacktrace:
+#0 0x61144aa342ca <unknown>
+#1 0x61144a4db3a3 <unknown>
+#2 0x61144a51e69f <unknown>
+#3 0x61144a552ac6 <unknown>
+#4 0x61144a54d5c6 <unknown>
+#5 0x61144a54c705 <unknown>
+#6 0x61144a4a33d8 <unknown>
+#7 0x61144a9f92ab <unknown>
+#8 0x61144a9fd0b9 <unknown>
+#9 0x61144a9e0139 <unknown>
+#10 0x61144a9fdc68 <unknown>
+#11 0x61144a9c460f <unknown>
+#12 0x61144a4a11f2 <unknown>
+#13 0x7c9ffa42a1ca <unknown>
+#14 0x7c9ffa42a28b __libc_start_main
+#15 0x61144a468b2a _start
+
+2025-08-01 17:11:37,522 - [MainThread] - INFO - 🔸 STEP: Verify purchase success
+2025-08-01 17:11:37,522 - [MainThread] - INFO - Verifying purchase success and customer information
+2025-08-01 17:11:37,528 - [MainThread] - ERROR - Error verifying purchase: Message: invalid session id
+Stacktrace:
+#0 0x61144aa342ca <unknown>
+#1 0x61144a4db3a3 <unknown>
+#2 0x61144a51e69f <unknown>
+#3 0x61144a552ac6 <unknown>
+#4 0x61144a54d5c6 <unknown>
+#5 0x61144a54c705 <unknown>
+#6 0x61144a4a33d8 <unknown>
+#7 0x61144a9f92ab <unknown>
+#8 0x61144a9fd0b9 <unknown>
+#9 0x61144a9e0139 <unknown>
+#10 0x61144a9fdc68 <unknown>
+#11 0x61144a9c460f <unknown>
+#12 0x61144a4a11f2 <unknown>
+#13 0x7c9ffa42a1ca <unknown>
+#14 0x7c9ffa42a28b __libc_start_main
+#15 0x61144a468b2a _start
+
+2025-08-01 17:11:37,533 - [MainThread] - INFO - Single run results: {'homepage_navigation': True, 'random_product_click': False, 'random_size_selection': False, 'random_quantity_set': False, 'add_to_cart_click': False, 'view_cart_click': False, 'order_now_click': False, 'checkout_form_fill': False, 'place_order_click': False, 'purchase_verification': False}
+2025-08-01 17:11:37,534 - [MainThread] - INFO - All steps passed: False
+2025-08-01 17:11:37,534 - [MainThread] - INFO - ✅ TEST COMPLETED: Complete Purchase Flow - FAILED
+2025-08-01 17:11:37,534 - [MainThread] - ERROR - ❌ RUN 4 - FAILED
+2025-08-01 17:11:37,534 - [MainThread] - INFO - Progress: 0/4 successful
+2025-08-01 17:11:37,534 - [MainThread] - INFO - 
+=== RUN 5/20 ===
+2025-08-01 17:11:37,534 - [MainThread] - INFO - 🧪 STARTING TEST: Complete Purchase Flow
+2025-08-01 17:11:37,534 - [MainThread] - INFO - 🔸 STEP: Navigate to homepage
+2025-08-01 17:11:37,534 - [MainThread] - INFO - Navigating to homepage
+2025-08-01 17:11:37,545 - [MainThread] - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x61144aa342ca <unknown>
+#1 0x61144a4db3a3 <unknown>
+#2 0x61144a51e69f <unknown>
+#3 0x61144a552ac6 <unknown>
+#4 0x61144a54d5c6 <unknown>
+#5 0x61144a54c705 <unknown>
+#6 0x61144a4a33d8 <unknown>
+#7 0x61144a9f92ab <unknown>
+#8 0x61144a9fd0b9 <unknown>
+#9 0x61144a9e0139 <unknown>
+#10 0x61144a9fdc68 <unknown>
+#11 0x61144a9c460f <unknown>
+#12 0x61144a4a11f2 <unknown>
+#13 0x7c9ffa42a1ca <unknown>
+#14 0x7c9ffa42a28b __libc_start_main
+#15 0x61144a468b2a _start
+
+2025-08-01 17:11:37,545 - [MainThread] - INFO - ✅ TEST COMPLETED: Complete Purchase Flow - FAILED
+2025-08-01 17:11:37,545 - [MainThread] - ERROR - ❌ RUN 5 - FAILED
+2025-08-01 17:11:37,545 - [MainThread] - INFO - Progress: 0/5 successful
+2025-08-01 17:11:37,545 - [MainThread] - INFO - 
+=== RUN 6/20 ===
+2025-08-01 17:11:37,545 - [MainThread] - INFO - 🧪 STARTING TEST: Complete Purchase Flow
+2025-08-01 17:11:37,545 - [MainThread] - INFO - 🔸 STEP: Navigate to homepage
+2025-08-01 17:11:37,545 - [MainThread] - INFO - Navigating to homepage
+2025-08-01 17:11:37,556 - [MainThread] - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x61144aa342ca <unknown>
+#1 0x61144a4db3a3 <unknown>
+#2 0x61144a51e69f <unknown>
+#3 0x61144a552ac6 <unknown>
+#4 0x61144a54d5c6 <unknown>
+#5 0x61144a54c705 <unknown>
+#6 0x61144a4a33d8 <unknown>
+#7 0x61144a9f92ab <unknown>
+#8 0x61144a9fd0b9 <unknown>
+#9 0x61144a9e0139 <unknown>
+#10 0x61144a9fdc68 <unknown>
+#11 0x61144a9c460f <unknown>
+#12 0x61144a4a11f2 <unknown>
+#13 0x7c9ffa42a1ca <unknown>
+#14 0x7c9ffa42a28b __libc_start_main
+#15 0x61144a468b2a _start
+
+2025-08-01 17:11:37,556 - [MainThread] - INFO - ✅ TEST COMPLETED: Complete Purchase Flow - FAILED
+2025-08-01 17:11:37,556 - [MainThread] - ERROR - ❌ RUN 6 - FAILED
+2025-08-01 17:11:37,556 - [MainThread] - INFO - Progress: 0/6 successful
+2025-08-01 17:11:37,556 - [MainThread] - INFO - 
+=== RUN 7/20 ===
+2025-08-01 17:11:37,556 - [MainThread] - INFO - 🧪 STARTING TEST: Complete Purchase Flow
+2025-08-01 17:11:37,557 - [MainThread] - INFO - 🔸 STEP: Navigate to homepage
+2025-08-01 17:11:37,557 - [MainThread] - INFO - Navigating to homepage
+2025-08-01 17:11:37,568 - [MainThread] - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x61144aa342ca <unknown>
+#1 0x61144a4db3a3 <unknown>
+#2 0x61144a51e69f <unknown>
+#3 0x61144a552ac6 <unknown>
+#4 0x61144a54d5c6 <unknown>
+#5 0x61144a54c705 <unknown>
+#6 0x61144a4a33d8 <unknown>
+#7 0x61144a9f92ab <unknown>
+#8 0x61144a9fd0b9 <unknown>
+#9 0x61144a9e0139 <unknown>
+#10 0x61144a9fdc68 <unknown>
+#11 0x61144a9c460f <unknown>
+#12 0x61144a4a11f2 <unknown>
+#13 0x7c9ffa42a1ca <unknown>
+#14 0x7c9ffa42a28b __libc_start_main
+#15 0x61144a468b2a _start
+
+2025-08-01 17:11:37,568 - [MainThread] - INFO - ✅ TEST COMPLETED: Complete Purchase Flow - FAILED
+2025-08-01 17:11:37,568 - [MainThread] - ERROR - ❌ RUN 7 - FAILED
+2025-08-01 17:11:37,568 - [MainThread] - INFO - Progress: 0/7 successful
+2025-08-01 17:11:37,569 - [MainThread] - INFO - 
+=== RUN 8/20 ===
+2025-08-01 17:11:37,569 - [MainThread] - INFO - 🧪 STARTING TEST: Complete Purchase Flow
+2025-08-01 17:11:37,569 - [MainThread] - INFO - 🔸 STEP: Navigate to homepage
+2025-08-01 17:11:37,569 - [MainThread] - INFO - Navigating to homepage
+2025-08-01 17:11:37,580 - [MainThread] - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x61144aa342ca <unknown>
+#1 0x61144a4db3a3 <unknown>
+#2 0x61144a51e69f <unknown>
+#3 0x61144a552ac6 <unknown>
+#4 0x61144a54d5c6 <unknown>
+#5 0x61144a54c705 <unknown>
+#6 0x61144a4a33d8 <unknown>
+#7 0x61144a9f92ab <unknown>
+#8 0x61144a9fd0b9 <unknown>
+#9 0x61144a9e0139 <unknown>
+#10 0x61144a9fdc68 <unknown>
+#11 0x61144a9c460f <unknown>
+#12 0x61144a4a11f2 <unknown>
+#13 0x7c9ffa42a1ca <unknown>
+#14 0x7c9ffa42a28b __libc_start_main
+#15 0x61144a468b2a _start
+
+2025-08-01 17:11:37,580 - [MainThread] - INFO - ✅ TEST COMPLETED: Complete Purchase Flow - FAILED
+2025-08-01 17:11:37,580 - [MainThread] - ERROR - ❌ RUN 8 - FAILED
+2025-08-01 17:11:37,580 - [MainThread] - INFO - Progress: 0/8 successful
+2025-08-01 17:11:37,580 - [MainThread] - INFO - 
+=== RUN 9/20 ===
+2025-08-01 17:11:37,580 - [MainThread] - INFO - 🧪 STARTING TEST: Complete Purchase Flow
+2025-08-01 17:11:37,580 - [MainThread] - INFO - 🔸 STEP: Navigate to homepage
+2025-08-01 17:11:37,581 - [MainThread] - INFO - Navigating to homepage
+2025-08-01 17:11:37,591 - [MainThread] - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x61144aa342ca <unknown>
+#1 0x61144a4db3a3 <unknown>
+#2 0x61144a51e69f <unknown>
+#3 0x61144a552ac6 <unknown>
+#4 0x61144a54d5c6 <unknown>
+#5 0x61144a54c705 <unknown>
+#6 0x61144a4a33d8 <unknown>
+#7 0x61144a9f92ab <unknown>
+#8 0x61144a9fd0b9 <unknown>
+#9 0x61144a9e0139 <unknown>
+#10 0x61144a9fdc68 <unknown>
+#11 0x61144a9c460f <unknown>
+#12 0x61144a4a11f2 <unknown>
+#13 0x7c9ffa42a1ca <unknown>
+#14 0x7c9ffa42a28b __libc_start_main
+#15 0x61144a468b2a _start
+
+2025-08-01 17:11:37,591 - [MainThread] - INFO - ✅ TEST COMPLETED: Complete Purchase Flow - FAILED
+2025-08-01 17:11:37,591 - [MainThread] - ERROR - ❌ RUN 9 - FAILED
+2025-08-01 17:11:37,592 - [MainThread] - INFO - Progress: 0/9 successful
+2025-08-01 17:11:37,592 - [MainThread] - INFO - 
+=== RUN 10/20 ===
+2025-08-01 17:11:37,592 - [MainThread] - INFO - 🧪 STARTING TEST: Complete Purchase Flow
+2025-08-01 17:11:37,592 - [MainThread] - INFO - 🔸 STEP: Navigate to homepage
+2025-08-01 17:11:37,592 - [MainThread] - INFO - Navigating to homepage
+2025-08-01 17:11:37,603 - [MainThread] - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x61144aa342ca <unknown>
+#1 0x61144a4db3a3 <unknown>
+#2 0x61144a51e69f <unknown>
+#3 0x61144a552ac6 <unknown>
+#4 0x61144a54d5c6 <unknown>
+#5 0x61144a54c705 <unknown>
+#6 0x61144a4a33d8 <unknown>
+#7 0x61144a9f92ab <unknown>
+#8 0x61144a9fd0b9 <unknown>
+#9 0x61144a9e0139 <unknown>
+#10 0x61144a9fdc68 <unknown>
+#11 0x61144a9c460f <unknown>
+#12 0x61144a4a11f2 <unknown>
+#13 0x7c9ffa42a1ca <unknown>
+#14 0x7c9ffa42a28b __libc_start_main
+#15 0x61144a468b2a _start
+
+2025-08-01 17:11:37,603 - [MainThread] - INFO - ✅ TEST COMPLETED: Complete Purchase Flow - FAILED
+2025-08-01 17:11:37,603 - [MainThread] - ERROR - ❌ RUN 10 - FAILED
+2025-08-01 17:11:37,603 - [MainThread] - INFO - Progress: 0/10 successful
+2025-08-01 17:11:37,603 - [MainThread] - INFO - 
+=== RUN 11/20 ===
+2025-08-01 17:11:37,603 - [MainThread] - INFO - 🧪 STARTING TEST: Complete Purchase Flow
+2025-08-01 17:11:37,603 - [MainThread] - INFO - 🔸 STEP: Navigate to homepage
+2025-08-01 17:11:37,604 - [MainThread] - INFO - Navigating to homepage
+2025-08-01 17:11:37,615 - [MainThread] - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x61144aa342ca <unknown>
+#1 0x61144a4db3a3 <unknown>
+#2 0x61144a51e69f <unknown>
+#3 0x61144a552ac6 <unknown>
+#4 0x61144a54d5c6 <unknown>
+#5 0x61144a54c705 <unknown>
+#6 0x61144a4a33d8 <unknown>
+#7 0x61144a9f92ab <unknown>
+#8 0x61144a9fd0b9 <unknown>
+#9 0x61144a9e0139 <unknown>
+#10 0x61144a9fdc68 <unknown>
+#11 0x61144a9c460f <unknown>
+#12 0x61144a4a11f2 <unknown>
+#13 0x7c9ffa42a1ca <unknown>
+#14 0x7c9ffa42a28b __libc_start_main
+#15 0x61144a468b2a _start
+
+2025-08-01 17:11:37,615 - [MainThread] - INFO - ✅ TEST COMPLETED: Complete Purchase Flow - FAILED
+2025-08-01 17:11:37,615 - [MainThread] - ERROR - ❌ RUN 11 - FAILED
+2025-08-01 17:11:37,615 - [MainThread] - INFO - Progress: 0/11 successful
+2025-08-01 17:11:37,615 - [MainThread] - INFO - 
+=== RUN 12/20 ===
+2025-08-01 17:11:37,615 - [MainThread] - INFO - 🧪 STARTING TEST: Complete Purchase Flow
+2025-08-01 17:11:37,615 - [MainThread] - INFO - 🔸 STEP: Navigate to homepage
+2025-08-01 17:11:37,615 - [MainThread] - INFO - Navigating to homepage
+2025-08-01 17:11:37,628 - [MainThread] - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x61144aa342ca <unknown>
+#1 0x61144a4db3a3 <unknown>
+#2 0x61144a51e69f <unknown>
+#3 0x61144a552ac6 <unknown>
+#4 0x61144a54d5c6 <unknown>
+#5 0x61144a54c705 <unknown>
+#6 0x61144a4a33d8 <unknown>
+#7 0x61144a9f92ab <unknown>
+#8 0x61144a9fd0b9 <unknown>
+#9 0x61144a9e0139 <unknown>
+#10 0x61144a9fdc68 <unknown>
+#11 0x61144a9c460f <unknown>
+#12 0x61144a4a11f2 <unknown>
+#13 0x7c9ffa42a1ca <unknown>
+#14 0x7c9ffa42a28b __libc_start_main
+#15 0x61144a468b2a _start
+
+2025-08-01 17:11:37,628 - [MainThread] - INFO - ✅ TEST COMPLETED: Complete Purchase Flow - FAILED
+2025-08-01 17:11:37,628 - [MainThread] - ERROR - ❌ RUN 12 - FAILED
+2025-08-01 17:11:37,628 - [MainThread] - INFO - Progress: 0/12 successful
+2025-08-01 17:11:37,628 - [MainThread] - INFO - 
+=== RUN 13/20 ===
+2025-08-01 17:11:37,628 - [MainThread] - INFO - 🧪 STARTING TEST: Complete Purchase Flow
+2025-08-01 17:11:37,628 - [MainThread] - INFO - 🔸 STEP: Navigate to homepage
+2025-08-01 17:11:37,628 - [MainThread] - INFO - Navigating to homepage
+2025-08-01 17:11:37,641 - [MainThread] - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x61144aa342ca <unknown>
+#1 0x61144a4db3a3 <unknown>
+#2 0x61144a51e69f <unknown>
+#3 0x61144a552ac6 <unknown>
+#4 0x61144a54d5c6 <unknown>
+#5 0x61144a54c705 <unknown>
+#6 0x61144a4a33d8 <unknown>
+#7 0x61144a9f92ab <unknown>
+#8 0x61144a9fd0b9 <unknown>
+#9 0x61144a9e0139 <unknown>
+#10 0x61144a9fdc68 <unknown>
+#11 0x61144a9c460f <unknown>
+#12 0x61144a4a11f2 <unknown>
+#13 0x7c9ffa42a1ca <unknown>
+#14 0x7c9ffa42a28b __libc_start_main
+#15 0x61144a468b2a _start
+
+2025-08-01 17:11:37,642 - [MainThread] - INFO - ✅ TEST COMPLETED: Complete Purchase Flow - FAILED
+2025-08-01 17:11:37,642 - [MainThread] - ERROR - ❌ RUN 13 - FAILED
+2025-08-01 17:11:37,642 - [MainThread] - INFO - Progress: 0/13 successful
+2025-08-01 17:11:37,642 - [MainThread] - INFO - 
+=== RUN 14/20 ===
+2025-08-01 17:11:37,642 - [MainThread] - INFO - 🧪 STARTING TEST: Complete Purchase Flow
+2025-08-01 17:11:37,642 - [MainThread] - INFO - 🔸 STEP: Navigate to homepage
+2025-08-01 17:11:37,642 - [MainThread] - INFO - Navigating to homepage
+2025-08-01 17:11:37,655 - [MainThread] - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x61144aa342ca <unknown>
+#1 0x61144a4db3a3 <unknown>
+#2 0x61144a51e69f <unknown>
+#3 0x61144a552ac6 <unknown>
+#4 0x61144a54d5c6 <unknown>
+#5 0x61144a54c705 <unknown>
+#6 0x61144a4a33d8 <unknown>
+#7 0x61144a9f92ab <unknown>
+#8 0x61144a9fd0b9 <unknown>
+#9 0x61144a9e0139 <unknown>
+#10 0x61144a9fdc68 <unknown>
+#11 0x61144a9c460f <unknown>
+#12 0x61144a4a11f2 <unknown>
+#13 0x7c9ffa42a1ca <unknown>
+#14 0x7c9ffa42a28b __libc_start_main
+#15 0x61144a468b2a _start
+
+2025-08-01 17:11:37,655 - [MainThread] - INFO - ✅ TEST COMPLETED: Complete Purchase Flow - FAILED
+2025-08-01 17:11:37,655 - [MainThread] - ERROR - ❌ RUN 14 - FAILED
+2025-08-01 17:11:37,655 - [MainThread] - INFO - Progress: 0/14 successful
+2025-08-01 17:11:37,655 - [MainThread] - INFO - 
+=== RUN 15/20 ===
+2025-08-01 17:11:37,655 - [MainThread] - INFO - 🧪 STARTING TEST: Complete Purchase Flow
+2025-08-01 17:11:37,656 - [MainThread] - INFO - 🔸 STEP: Navigate to homepage
+2025-08-01 17:11:37,656 - [MainThread] - INFO - Navigating to homepage
+2025-08-01 17:11:37,669 - [MainThread] - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x61144aa342ca <unknown>
+#1 0x61144a4db3a3 <unknown>
+#2 0x61144a51e69f <unknown>
+#3 0x61144a552ac6 <unknown>
+#4 0x61144a54d5c6 <unknown>
+#5 0x61144a54c705 <unknown>
+#6 0x61144a4a33d8 <unknown>
+#7 0x61144a9f92ab <unknown>
+#8 0x61144a9fd0b9 <unknown>
+#9 0x61144a9e0139 <unknown>
+#10 0x61144a9fdc68 <unknown>
+#11 0x61144a9c460f <unknown>
+#12 0x61144a4a11f2 <unknown>
+#13 0x7c9ffa42a1ca <unknown>
+#14 0x7c9ffa42a28b __libc_start_main
+#15 0x61144a468b2a _start
+
+2025-08-01 17:11:37,669 - [MainThread] - INFO - ✅ TEST COMPLETED: Complete Purchase Flow - FAILED
+2025-08-01 17:11:37,669 - [MainThread] - ERROR - ❌ RUN 15 - FAILED
+2025-08-01 17:11:37,669 - [MainThread] - INFO - Progress: 0/15 successful
+2025-08-01 17:11:37,669 - [MainThread] - INFO - 
+=== RUN 16/20 ===
+2025-08-01 17:11:37,669 - [MainThread] - INFO - 🧪 STARTING TEST: Complete Purchase Flow
+2025-08-01 17:11:37,669 - [MainThread] - INFO - 🔸 STEP: Navigate to homepage
+2025-08-01 17:11:37,669 - [MainThread] - INFO - Navigating to homepage
+2025-08-01 17:11:37,683 - [MainThread] - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x61144aa342ca <unknown>
+#1 0x61144a4db3a3 <unknown>
+#2 0x61144a51e69f <unknown>
+#3 0x61144a552ac6 <unknown>
+#4 0x61144a54d5c6 <unknown>
+#5 0x61144a54c705 <unknown>
+#6 0x61144a4a33d8 <unknown>
+#7 0x61144a9f92ab <unknown>
+#8 0x61144a9fd0b9 <unknown>
+#9 0x61144a9e0139 <unknown>
+#10 0x61144a9fdc68 <unknown>
+#11 0x61144a9c460f <unknown>
+#12 0x61144a4a11f2 <unknown>
+#13 0x7c9ffa42a1ca <unknown>
+#14 0x7c9ffa42a28b __libc_start_main
+#15 0x61144a468b2a _start
+
+2025-08-01 17:11:37,684 - [MainThread] - INFO - ✅ TEST COMPLETED: Complete Purchase Flow - FAILED
+2025-08-01 17:11:37,684 - [MainThread] - ERROR - ❌ RUN 16 - FAILED
+2025-08-01 17:11:37,684 - [MainThread] - INFO - Progress: 0/16 successful
+2025-08-01 17:11:37,684 - [MainThread] - INFO - 
+=== RUN 17/20 ===
+2025-08-01 17:11:37,684 - [MainThread] - INFO - 🧪 STARTING TEST: Complete Purchase Flow
+2025-08-01 17:11:37,684 - [MainThread] - INFO - 🔸 STEP: Navigate to homepage
+2025-08-01 17:11:37,684 - [MainThread] - INFO - Navigating to homepage
+2025-08-01 17:11:37,705 - [MainThread] - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x61144aa342ca <unknown>
+#1 0x61144a4db3a3 <unknown>
+#2 0x61144a51e69f <unknown>
+#3 0x61144a552ac6 <unknown>
+#4 0x61144a54d5c6 <unknown>
+#5 0x61144a54c705 <unknown>
+#6 0x61144a4a33d8 <unknown>
+#7 0x61144a9f92ab <unknown>
+#8 0x61144a9fd0b9 <unknown>
+#9 0x61144a9e0139 <unknown>
+#10 0x61144a9fdc68 <unknown>
+#11 0x61144a9c460f <unknown>
+#12 0x61144a4a11f2 <unknown>
+#13 0x7c9ffa42a1ca <unknown>
+#14 0x7c9ffa42a28b __libc_start_main
+#15 0x61144a468b2a _start
+
+2025-08-01 17:11:37,705 - [MainThread] - INFO - ✅ TEST COMPLETED: Complete Purchase Flow - FAILED
+2025-08-01 17:11:37,705 - [MainThread] - ERROR - ❌ RUN 17 - FAILED
+2025-08-01 17:11:37,705 - [MainThread] - INFO - Progress: 0/17 successful
+2025-08-01 17:11:37,705 - [MainThread] - INFO - 
+=== RUN 18/20 ===
+2025-08-01 17:11:37,705 - [MainThread] - INFO - 🧪 STARTING TEST: Complete Purchase Flow
+2025-08-01 17:11:37,705 - [MainThread] - INFO - 🔸 STEP: Navigate to homepage
+2025-08-01 17:11:37,705 - [MainThread] - INFO - Navigating to homepage
+2025-08-01 17:11:37,721 - [MainThread] - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x61144aa342ca <unknown>
+#1 0x61144a4db3a3 <unknown>
+#2 0x61144a51e69f <unknown>
+#3 0x61144a552ac6 <unknown>
+#4 0x61144a54d5c6 <unknown>
+#5 0x61144a54c705 <unknown>
+#6 0x61144a4a33d8 <unknown>
+#7 0x61144a9f92ab <unknown>
+#8 0x61144a9fd0b9 <unknown>
+#9 0x61144a9e0139 <unknown>
+#10 0x61144a9fdc68 <unknown>
+#11 0x61144a9c460f <unknown>
+#12 0x61144a4a11f2 <unknown>
+#13 0x7c9ffa42a1ca <unknown>
+#14 0x7c9ffa42a28b __libc_start_main
+#15 0x61144a468b2a _start
+
+2025-08-01 17:11:37,721 - [MainThread] - INFO - ✅ TEST COMPLETED: Complete Purchase Flow - FAILED
+2025-08-01 17:11:37,721 - [MainThread] - ERROR - ❌ RUN 18 - FAILED
+2025-08-01 17:11:37,721 - [MainThread] - INFO - Progress: 0/18 successful
+2025-08-01 17:11:37,722 - [MainThread] - INFO - 
+=== RUN 19/20 ===
+2025-08-01 17:11:37,722 - [MainThread] - INFO - 🧪 STARTING TEST: Complete Purchase Flow
+2025-08-01 17:11:37,722 - [MainThread] - INFO - 🔸 STEP: Navigate to homepage
+2025-08-01 17:11:37,722 - [MainThread] - INFO - Navigating to homepage
+2025-08-01 17:11:37,736 - [MainThread] - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x61144aa342ca <unknown>
+#1 0x61144a4db3a3 <unknown>
+#2 0x61144a51e69f <unknown>
+#3 0x61144a552ac6 <unknown>
+#4 0x61144a54d5c6 <unknown>
+#5 0x61144a54c705 <unknown>
+#6 0x61144a4a33d8 <unknown>
+#7 0x61144a9f92ab <unknown>
+#8 0x61144a9fd0b9 <unknown>
+#9 0x61144a9e0139 <unknown>
+#10 0x61144a9fdc68 <unknown>
+#11 0x61144a9c460f <unknown>
+#12 0x61144a4a11f2 <unknown>
+#13 0x7c9ffa42a1ca <unknown>
+#14 0x7c9ffa42a28b __libc_start_main
+#15 0x61144a468b2a _start
+
+2025-08-01 17:11:37,736 - [MainThread] - INFO - ✅ TEST COMPLETED: Complete Purchase Flow - FAILED
+2025-08-01 17:11:37,736 - [MainThread] - ERROR - ❌ RUN 19 - FAILED
+2025-08-01 17:11:37,737 - [MainThread] - INFO - Progress: 0/19 successful
+2025-08-01 17:11:37,737 - [MainThread] - INFO - 
+=== RUN 20/20 ===
+2025-08-01 17:11:37,737 - [MainThread] - INFO - 🧪 STARTING TEST: Complete Purchase Flow
+2025-08-01 17:11:37,737 - [MainThread] - INFO - 🔸 STEP: Navigate to homepage
+2025-08-01 17:11:37,737 - [MainThread] - INFO - Navigating to homepage
+2025-08-01 17:11:37,751 - [MainThread] - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x61144aa342ca <unknown>
+#1 0x61144a4db3a3 <unknown>
+#2 0x61144a51e69f <unknown>
+#3 0x61144a552ac6 <unknown>
+#4 0x61144a54d5c6 <unknown>
+#5 0x61144a54c705 <unknown>
+#6 0x61144a4a33d8 <unknown>
+#7 0x61144a9f92ab <unknown>
+#8 0x61144a9fd0b9 <unknown>
+#9 0x61144a9e0139 <unknown>
+#10 0x61144a9fdc68 <unknown>
+#11 0x61144a9c460f <unknown>
+#12 0x61144a4a11f2 <unknown>
+#13 0x7c9ffa42a1ca <unknown>
+#14 0x7c9ffa42a28b __libc_start_main
+#15 0x61144a468b2a _start
+
+2025-08-01 17:11:37,751 - [MainThread] - INFO - ✅ TEST COMPLETED: Complete Purchase Flow - FAILED
+2025-08-01 17:11:37,751 - [MainThread] - ERROR - ❌ RUN 20 - FAILED
+2025-08-01 17:11:37,751 - [MainThread] - INFO - Progress: 0/20 successful
+2025-08-01 17:11:37,751 - [MainThread] - INFO - 
+🔄 RETRYING 20 FAILED RUNS...
+2025-08-01 17:11:37,751 - [MainThread] - INFO - ============================================================
+2025-08-01 17:11:37,751 - [MainThread] - INFO - 
+=== RETRY 1/20 (Original Run #1) ===
+2025-08-01 17:11:37,751 - [MainThread] - INFO - 🧪 STARTING TEST: Complete Purchase Flow
+2025-08-01 17:11:37,751 - [MainThread] - INFO - 🔸 STEP: Navigate to homepage
+2025-08-01 17:11:37,751 - [MainThread] - INFO - Navigating to homepage
+2025-08-01 17:11:37,764 - [MainThread] - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x61144aa342ca <unknown>
+#1 0x61144a4db3a3 <unknown>
+#2 0x61144a51e69f <unknown>
+#3 0x61144a552ac6 <unknown>
+#4 0x61144a54d5c6 <unknown>
+#5 0x61144a54c705 <unknown>
+#6 0x61144a4a33d8 <unknown>
+#7 0x61144a9f92ab <unknown>
+#8 0x61144a9fd0b9 <unknown>
+#9 0x61144a9e0139 <unknown>
+#10 0x61144a9fdc68 <unknown>
+#11 0x61144a9c460f <unknown>
+#12 0x61144a4a11f2 <unknown>
+#13 0x7c9ffa42a1ca <unknown>
+#14 0x7c9ffa42a28b __libc_start_main
+#15 0x61144a468b2a _start
+
+2025-08-01 17:11:37,764 - [MainThread] - INFO - ✅ TEST COMPLETED: Complete Purchase Flow - FAILED
+2025-08-01 17:11:37,764 - [MainThread] - ERROR - ❌ RETRY 1 - FAILED AGAIN
+2025-08-01 17:11:37,765 - [MainThread] - INFO - 
+=== RETRY 2/20 (Original Run #2) ===
+2025-08-01 17:11:37,765 - [MainThread] - INFO - 🧪 STARTING TEST: Complete Purchase Flow
+2025-08-01 17:11:37,765 - [MainThread] - INFO - 🔸 STEP: Navigate to homepage
+2025-08-01 17:11:37,765 - [MainThread] - INFO - Navigating to homepage
+2025-08-01 17:11:37,777 - [MainThread] - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x61144aa342ca <unknown>
+#1 0x61144a4db3a3 <unknown>
+#2 0x61144a51e69f <unknown>
+#3 0x61144a552ac6 <unknown>
+#4 0x61144a54d5c6 <unknown>
+#5 0x61144a54c705 <unknown>
+#6 0x61144a4a33d8 <unknown>
+#7 0x61144a9f92ab <unknown>
+#8 0x61144a9fd0b9 <unknown>
+#9 0x61144a9e0139 <unknown>
+#10 0x61144a9fdc68 <unknown>
+#11 0x61144a9c460f <unknown>
+#12 0x61144a4a11f2 <unknown>
+#13 0x7c9ffa42a1ca <unknown>
+#14 0x7c9ffa42a28b __libc_start_main
+#15 0x61144a468b2a _start
+
+2025-08-01 17:11:37,777 - [MainThread] - INFO - ✅ TEST COMPLETED: Complete Purchase Flow - FAILED
+2025-08-01 17:11:37,777 - [MainThread] - ERROR - ❌ RETRY 2 - FAILED AGAIN
+2025-08-01 17:11:37,778 - [MainThread] - INFO - 
+=== RETRY 3/20 (Original Run #3) ===
+2025-08-01 17:11:37,778 - [MainThread] - INFO - 🧪 STARTING TEST: Complete Purchase Flow
+2025-08-01 17:11:37,778 - [MainThread] - INFO - 🔸 STEP: Navigate to homepage
+2025-08-01 17:11:37,778 - [MainThread] - INFO - Navigating to homepage
+2025-08-01 17:11:37,790 - [MainThread] - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x61144aa342ca <unknown>
+#1 0x61144a4db3a3 <unknown>
+#2 0x61144a51e69f <unknown>
+#3 0x61144a552ac6 <unknown>
+#4 0x61144a54d5c6 <unknown>
+#5 0x61144a54c705 <unknown>
+#6 0x61144a4a33d8 <unknown>
+#7 0x61144a9f92ab <unknown>
+#8 0x61144a9fd0b9 <unknown>
+#9 0x61144a9e0139 <unknown>
+#10 0x61144a9fdc68 <unknown>
+#11 0x61144a9c460f <unknown>
+#12 0x61144a4a11f2 <unknown>
+#13 0x7c9ffa42a1ca <unknown>
+#14 0x7c9ffa42a28b __libc_start_main
+#15 0x61144a468b2a _start
+
+2025-08-01 17:11:37,791 - [MainThread] - INFO - ✅ TEST COMPLETED: Complete Purchase Flow - FAILED
+2025-08-01 17:11:37,791 - [MainThread] - ERROR - ❌ RETRY 3 - FAILED AGAIN
+2025-08-01 17:11:37,791 - [MainThread] - INFO - 
+=== RETRY 4/20 (Original Run #4) ===
+2025-08-01 17:11:37,791 - [MainThread] - INFO - 🧪 STARTING TEST: Complete Purchase Flow
+2025-08-01 17:11:37,791 - [MainThread] - INFO - 🔸 STEP: Navigate to homepage
+2025-08-01 17:11:37,791 - [MainThread] - INFO - Navigating to homepage
+2025-08-01 17:11:37,803 - [MainThread] - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x61144aa342ca <unknown>
+#1 0x61144a4db3a3 <unknown>
+#2 0x61144a51e69f <unknown>
+#3 0x61144a552ac6 <unknown>
+#4 0x61144a54d5c6 <unknown>
+#5 0x61144a54c705 <unknown>
+#6 0x61144a4a33d8 <unknown>
+#7 0x61144a9f92ab <unknown>
+#8 0x61144a9fd0b9 <unknown>
+#9 0x61144a9e0139 <unknown>
+#10 0x61144a9fdc68 <unknown>
+#11 0x61144a9c460f <unknown>
+#12 0x61144a4a11f2 <unknown>
+#13 0x7c9ffa42a1ca <unknown>
+#14 0x7c9ffa42a28b __libc_start_main
+#15 0x61144a468b2a _start
+
+2025-08-01 17:11:37,803 - [MainThread] - INFO - ✅ TEST COMPLETED: Complete Purchase Flow - FAILED
+2025-08-01 17:11:37,803 - [MainThread] - ERROR - ❌ RETRY 4 - FAILED AGAIN
+2025-08-01 17:11:37,803 - [MainThread] - INFO - 
+=== RETRY 5/20 (Original Run #5) ===
+2025-08-01 17:11:37,803 - [MainThread] - INFO - 🧪 STARTING TEST: Complete Purchase Flow
+2025-08-01 17:11:37,803 - [MainThread] - INFO - 🔸 STEP: Navigate to homepage
+2025-08-01 17:11:37,803 - [MainThread] - INFO - Navigating to homepage
+2025-08-01 17:11:37,815 - [MainThread] - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x61144aa342ca <unknown>
+#1 0x61144a4db3a3 <unknown>
+#2 0x61144a51e69f <unknown>
+#3 0x61144a552ac6 <unknown>
+#4 0x61144a54d5c6 <unknown>
+#5 0x61144a54c705 <unknown>
+#6 0x61144a4a33d8 <unknown>
+#7 0x61144a9f92ab <unknown>
+#8 0x61144a9fd0b9 <unknown>
+#9 0x61144a9e0139 <unknown>
+#10 0x61144a9fdc68 <unknown>
+#11 0x61144a9c460f <unknown>
+#12 0x61144a4a11f2 <unknown>
+#13 0x7c9ffa42a1ca <unknown>
+#14 0x7c9ffa42a28b __libc_start_main
+#15 0x61144a468b2a _start
+
+2025-08-01 17:11:37,815 - [MainThread] - INFO - ✅ TEST COMPLETED: Complete Purchase Flow - FAILED
+2025-08-01 17:11:37,815 - [MainThread] - ERROR - ❌ RETRY 5 - FAILED AGAIN
+2025-08-01 17:11:37,816 - [MainThread] - INFO - 
+=== RETRY 6/20 (Original Run #6) ===
+2025-08-01 17:11:37,816 - [MainThread] - INFO - 🧪 STARTING TEST: Complete Purchase Flow
+2025-08-01 17:11:37,816 - [MainThread] - INFO - 🔸 STEP: Navigate to homepage
+2025-08-01 17:11:37,816 - [MainThread] - INFO - Navigating to homepage
+2025-08-01 17:11:37,828 - [MainThread] - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x61144aa342ca <unknown>
+#1 0x61144a4db3a3 <unknown>
+#2 0x61144a51e69f <unknown>
+#3 0x61144a552ac6 <unknown>
+#4 0x61144a54d5c6 <unknown>
+#5 0x61144a54c705 <unknown>
+#6 0x61144a4a33d8 <unknown>
+#7 0x61144a9f92ab <unknown>
+#8 0x61144a9fd0b9 <unknown>
+#9 0x61144a9e0139 <unknown>
+#10 0x61144a9fdc68 <unknown>
+#11 0x61144a9c460f <unknown>
+#12 0x61144a4a11f2 <unknown>
+#13 0x7c9ffa42a1ca <unknown>
+#14 0x7c9ffa42a28b __libc_start_main
+#15 0x61144a468b2a _start
+
+2025-08-01 17:11:37,828 - [MainThread] - INFO - ✅ TEST COMPLETED: Complete Purchase Flow - FAILED
+2025-08-01 17:11:37,828 - [MainThread] - ERROR - ❌ RETRY 6 - FAILED AGAIN
+2025-08-01 17:11:37,828 - [MainThread] - INFO - 
+=== RETRY 7/20 (Original Run #7) ===
+2025-08-01 17:11:37,828 - [MainThread] - INFO - 🧪 STARTING TEST: Complete Purchase Flow
+2025-08-01 17:11:37,828 - [MainThread] - INFO - 🔸 STEP: Navigate to homepage
+2025-08-01 17:11:37,828 - [MainThread] - INFO - Navigating to homepage
+2025-08-01 17:11:37,841 - [MainThread] - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x61144aa342ca <unknown>
+#1 0x61144a4db3a3 <unknown>
+#2 0x61144a51e69f <unknown>
+#3 0x61144a552ac6 <unknown>
+#4 0x61144a54d5c6 <unknown>
+#5 0x61144a54c705 <unknown>
+#6 0x61144a4a33d8 <unknown>
+#7 0x61144a9f92ab <unknown>
+#8 0x61144a9fd0b9 <unknown>
+#9 0x61144a9e0139 <unknown>
+#10 0x61144a9fdc68 <unknown>
+#11 0x61144a9c460f <unknown>
+#12 0x61144a4a11f2 <unknown>
+#13 0x7c9ffa42a1ca <unknown>
+#14 0x7c9ffa42a28b __libc_start_main
+#15 0x61144a468b2a _start
+
+2025-08-01 17:11:37,841 - [MainThread] - INFO - ✅ TEST COMPLETED: Complete Purchase Flow - FAILED
+2025-08-01 17:11:37,841 - [MainThread] - ERROR - ❌ RETRY 7 - FAILED AGAIN
+2025-08-01 17:11:37,841 - [MainThread] - INFO - 
+=== RETRY 8/20 (Original Run #8) ===
+2025-08-01 17:11:37,841 - [MainThread] - INFO - 🧪 STARTING TEST: Complete Purchase Flow
+2025-08-01 17:11:37,841 - [MainThread] - INFO - 🔸 STEP: Navigate to homepage
+2025-08-01 17:11:37,841 - [MainThread] - INFO - Navigating to homepage
+2025-08-01 17:11:37,853 - [MainThread] - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x61144aa342ca <unknown>
+#1 0x61144a4db3a3 <unknown>
+#2 0x61144a51e69f <unknown>
+#3 0x61144a552ac6 <unknown>
+#4 0x61144a54d5c6 <unknown>
+#5 0x61144a54c705 <unknown>
+#6 0x61144a4a33d8 <unknown>
+#7 0x61144a9f92ab <unknown>
+#8 0x61144a9fd0b9 <unknown>
+#9 0x61144a9e0139 <unknown>
+#10 0x61144a9fdc68 <unknown>
+#11 0x61144a9c460f <unknown>
+#12 0x61144a4a11f2 <unknown>
+#13 0x7c9ffa42a1ca <unknown>
+#14 0x7c9ffa42a28b __libc_start_main
+#15 0x61144a468b2a _start
+
+2025-08-01 17:11:37,854 - [MainThread] - INFO - ✅ TEST COMPLETED: Complete Purchase Flow - FAILED
+2025-08-01 17:11:37,854 - [MainThread] - ERROR - ❌ RETRY 8 - FAILED AGAIN
+2025-08-01 17:11:37,854 - [MainThread] - INFO - 
+=== RETRY 9/20 (Original Run #9) ===
+2025-08-01 17:11:37,854 - [MainThread] - INFO - 🧪 STARTING TEST: Complete Purchase Flow
+2025-08-01 17:11:37,854 - [MainThread] - INFO - 🔸 STEP: Navigate to homepage
+2025-08-01 17:11:37,854 - [MainThread] - INFO - Navigating to homepage
+2025-08-01 17:11:37,866 - [MainThread] - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x61144aa342ca <unknown>
+#1 0x61144a4db3a3 <unknown>
+#2 0x61144a51e69f <unknown>
+#3 0x61144a552ac6 <unknown>
+#4 0x61144a54d5c6 <unknown>
+#5 0x61144a54c705 <unknown>
+#6 0x61144a4a33d8 <unknown>
+#7 0x61144a9f92ab <unknown>
+#8 0x61144a9fd0b9 <unknown>
+#9 0x61144a9e0139 <unknown>
+#10 0x61144a9fdc68 <unknown>
+#11 0x61144a9c460f <unknown>
+#12 0x61144a4a11f2 <unknown>
+#13 0x7c9ffa42a1ca <unknown>
+#14 0x7c9ffa42a28b __libc_start_main
+#15 0x61144a468b2a _start
+
+2025-08-01 17:11:37,866 - [MainThread] - INFO - ✅ TEST COMPLETED: Complete Purchase Flow - FAILED
+2025-08-01 17:11:37,866 - [MainThread] - ERROR - ❌ RETRY 9 - FAILED AGAIN
+2025-08-01 17:11:37,866 - [MainThread] - INFO - 
+=== RETRY 10/20 (Original Run #10) ===
+2025-08-01 17:11:37,866 - [MainThread] - INFO - 🧪 STARTING TEST: Complete Purchase Flow
+2025-08-01 17:11:37,866 - [MainThread] - INFO - 🔸 STEP: Navigate to homepage
+2025-08-01 17:11:37,866 - [MainThread] - INFO - Navigating to homepage
+2025-08-01 17:11:37,883 - [MainThread] - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x61144aa342ca <unknown>
+#1 0x61144a4db3a3 <unknown>
+#2 0x61144a51e69f <unknown>
+#3 0x61144a552ac6 <unknown>
+#4 0x61144a54d5c6 <unknown>
+#5 0x61144a54c705 <unknown>
+#6 0x61144a4a33d8 <unknown>
+#7 0x61144a9f92ab <unknown>
+#8 0x61144a9fd0b9 <unknown>
+#9 0x61144a9e0139 <unknown>
+#10 0x61144a9fdc68 <unknown>
+#11 0x61144a9c460f <unknown>
+#12 0x61144a4a11f2 <unknown>
+#13 0x7c9ffa42a1ca <unknown>
+#14 0x7c9ffa42a28b __libc_start_main
+#15 0x61144a468b2a _start
+
+2025-08-01 17:11:37,883 - [MainThread] - INFO - ✅ TEST COMPLETED: Complete Purchase Flow - FAILED
+2025-08-01 17:11:37,883 - [MainThread] - ERROR - ❌ RETRY 10 - FAILED AGAIN
+2025-08-01 17:11:37,883 - [MainThread] - INFO - 
+=== RETRY 11/20 (Original Run #11) ===
+2025-08-01 17:11:37,883 - [MainThread] - INFO - 🧪 STARTING TEST: Complete Purchase Flow
+2025-08-01 17:11:37,883 - [MainThread] - INFO - 🔸 STEP: Navigate to homepage
+2025-08-01 17:11:37,884 - [MainThread] - INFO - Navigating to homepage
+2025-08-01 17:11:37,915 - [MainThread] - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x61144aa342ca <unknown>
+#1 0x61144a4db3a3 <unknown>
+#2 0x61144a51e69f <unknown>
+#3 0x61144a552ac6 <unknown>
+#4 0x61144a54d5c6 <unknown>
+#5 0x61144a54c705 <unknown>
+#6 0x61144a4a33d8 <unknown>
+#7 0x61144a9f92ab <unknown>
+#8 0x61144a9fd0b9 <unknown>
+#9 0x61144a9e0139 <unknown>
+#10 0x61144a9fdc68 <unknown>
+#11 0x61144a9c460f <unknown>
+#12 0x61144a4a11f2 <unknown>
+#13 0x7c9ffa42a1ca <unknown>
+#14 0x7c9ffa42a28b __libc_start_main
+#15 0x61144a468b2a _start
+
+2025-08-01 17:11:37,915 - [MainThread] - INFO - ✅ TEST COMPLETED: Complete Purchase Flow - FAILED
+2025-08-01 17:11:37,915 - [MainThread] - ERROR - ❌ RETRY 11 - FAILED AGAIN
+2025-08-01 17:11:37,915 - [MainThread] - INFO - 
+=== RETRY 12/20 (Original Run #12) ===
+2025-08-01 17:11:37,915 - [MainThread] - INFO - 🧪 STARTING TEST: Complete Purchase Flow
+2025-08-01 17:11:37,915 - [MainThread] - INFO - 🔸 STEP: Navigate to homepage
+2025-08-01 17:11:37,916 - [MainThread] - INFO - Navigating to homepage
+2025-08-01 17:11:37,935 - [MainThread] - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x61144aa342ca <unknown>
+#1 0x61144a4db3a3 <unknown>
+#2 0x61144a51e69f <unknown>
+#3 0x61144a552ac6 <unknown>
+#4 0x61144a54d5c6 <unknown>
+#5 0x61144a54c705 <unknown>
+#6 0x61144a4a33d8 <unknown>
+#7 0x61144a9f92ab <unknown>
+#8 0x61144a9fd0b9 <unknown>
+#9 0x61144a9e0139 <unknown>
+#10 0x61144a9fdc68 <unknown>
+#11 0x61144a9c460f <unknown>
+#12 0x61144a4a11f2 <unknown>
+#13 0x7c9ffa42a1ca <unknown>
+#14 0x7c9ffa42a28b __libc_start_main
+#15 0x61144a468b2a _start
+
+2025-08-01 17:11:37,935 - [MainThread] - INFO - ✅ TEST COMPLETED: Complete Purchase Flow - FAILED
+2025-08-01 17:11:37,935 - [MainThread] - ERROR - ❌ RETRY 12 - FAILED AGAIN
+2025-08-01 17:11:37,935 - [MainThread] - INFO - 
+=== RETRY 13/20 (Original Run #13) ===
+2025-08-01 17:11:37,935 - [MainThread] - INFO - 🧪 STARTING TEST: Complete Purchase Flow
+2025-08-01 17:11:37,935 - [MainThread] - INFO - 🔸 STEP: Navigate to homepage
+2025-08-01 17:11:37,935 - [MainThread] - INFO - Navigating to homepage
+2025-08-01 17:11:37,950 - [MainThread] - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x61144aa342ca <unknown>
+#1 0x61144a4db3a3 <unknown>
+#2 0x61144a51e69f <unknown>
+#3 0x61144a552ac6 <unknown>
+#4 0x61144a54d5c6 <unknown>
+#5 0x61144a54c705 <unknown>
+#6 0x61144a4a33d8 <unknown>
+#7 0x61144a9f92ab <unknown>
+#8 0x61144a9fd0b9 <unknown>
+#9 0x61144a9e0139 <unknown>
+#10 0x61144a9fdc68 <unknown>
+#11 0x61144a9c460f <unknown>
+#12 0x61144a4a11f2 <unknown>
+#13 0x7c9ffa42a1ca <unknown>
+#14 0x7c9ffa42a28b __libc_start_main
+#15 0x61144a468b2a _start
+
+2025-08-01 17:11:37,950 - [MainThread] - INFO - ✅ TEST COMPLETED: Complete Purchase Flow - FAILED
+2025-08-01 17:11:37,950 - [MainThread] - ERROR - ❌ RETRY 13 - FAILED AGAIN
+2025-08-01 17:11:37,950 - [MainThread] - INFO - 
+=== RETRY 14/20 (Original Run #14) ===
+2025-08-01 17:11:37,951 - [MainThread] - INFO - 🧪 STARTING TEST: Complete Purchase Flow
+2025-08-01 17:11:37,951 - [MainThread] - INFO - 🔸 STEP: Navigate to homepage
+2025-08-01 17:11:37,951 - [MainThread] - INFO - Navigating to homepage
+2025-08-01 17:11:37,964 - [MainThread] - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x61144aa342ca <unknown>
+#1 0x61144a4db3a3 <unknown>
+#2 0x61144a51e69f <unknown>
+#3 0x61144a552ac6 <unknown>
+#4 0x61144a54d5c6 <unknown>
+#5 0x61144a54c705 <unknown>
+#6 0x61144a4a33d8 <unknown>
+#7 0x61144a9f92ab <unknown>
+#8 0x61144a9fd0b9 <unknown>
+#9 0x61144a9e0139 <unknown>
+#10 0x61144a9fdc68 <unknown>
+#11 0x61144a9c460f <unknown>
+#12 0x61144a4a11f2 <unknown>
+#13 0x7c9ffa42a1ca <unknown>
+#14 0x7c9ffa42a28b __libc_start_main
+#15 0x61144a468b2a _start
+
+2025-08-01 17:11:37,965 - [MainThread] - INFO - ✅ TEST COMPLETED: Complete Purchase Flow - FAILED
+2025-08-01 17:11:37,965 - [MainThread] - ERROR - ❌ RETRY 14 - FAILED AGAIN
+2025-08-01 17:11:37,965 - [MainThread] - INFO - 
+=== RETRY 15/20 (Original Run #15) ===
+2025-08-01 17:11:37,965 - [MainThread] - INFO - 🧪 STARTING TEST: Complete Purchase Flow
+2025-08-01 17:11:37,965 - [MainThread] - INFO - 🔸 STEP: Navigate to homepage
+2025-08-01 17:11:37,965 - [MainThread] - INFO - Navigating to homepage
+2025-08-01 17:11:37,978 - [MainThread] - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x61144aa342ca <unknown>
+#1 0x61144a4db3a3 <unknown>
+#2 0x61144a51e69f <unknown>
+#3 0x61144a552ac6 <unknown>
+#4 0x61144a54d5c6 <unknown>
+#5 0x61144a54c705 <unknown>
+#6 0x61144a4a33d8 <unknown>
+#7 0x61144a9f92ab <unknown>
+#8 0x61144a9fd0b9 <unknown>
+#9 0x61144a9e0139 <unknown>
+#10 0x61144a9fdc68 <unknown>
+#11 0x61144a9c460f <unknown>
+#12 0x61144a4a11f2 <unknown>
+#13 0x7c9ffa42a1ca <unknown>
+#14 0x7c9ffa42a28b __libc_start_main
+#15 0x61144a468b2a _start
+
+2025-08-01 17:11:37,978 - [MainThread] - INFO - ✅ TEST COMPLETED: Complete Purchase Flow - FAILED
+2025-08-01 17:11:37,978 - [MainThread] - ERROR - ❌ RETRY 15 - FAILED AGAIN
+2025-08-01 17:11:37,978 - [MainThread] - INFO - 
+=== RETRY 16/20 (Original Run #16) ===
+2025-08-01 17:11:37,979 - [MainThread] - INFO - 🧪 STARTING TEST: Complete Purchase Flow
+2025-08-01 17:11:37,979 - [MainThread] - INFO - 🔸 STEP: Navigate to homepage
+2025-08-01 17:11:37,979 - [MainThread] - INFO - Navigating to homepage
+2025-08-01 17:11:37,991 - [MainThread] - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x61144aa342ca <unknown>
+#1 0x61144a4db3a3 <unknown>
+#2 0x61144a51e69f <unknown>
+#3 0x61144a552ac6 <unknown>
+#4 0x61144a54d5c6 <unknown>
+#5 0x61144a54c705 <unknown>
+#6 0x61144a4a33d8 <unknown>
+#7 0x61144a9f92ab <unknown>
+#8 0x61144a9fd0b9 <unknown>
+#9 0x61144a9e0139 <unknown>
+#10 0x61144a9fdc68 <unknown>
+#11 0x61144a9c460f <unknown>
+#12 0x61144a4a11f2 <unknown>
+#13 0x7c9ffa42a1ca <unknown>
+#14 0x7c9ffa42a28b __libc_start_main
+#15 0x61144a468b2a _start
+
+2025-08-01 17:11:37,991 - [MainThread] - INFO - ✅ TEST COMPLETED: Complete Purchase Flow - FAILED
+2025-08-01 17:11:37,992 - [MainThread] - ERROR - ❌ RETRY 16 - FAILED AGAIN
+2025-08-01 17:11:37,992 - [MainThread] - INFO - 
+=== RETRY 17/20 (Original Run #17) ===
+2025-08-01 17:11:37,992 - [MainThread] - INFO - 🧪 STARTING TEST: Complete Purchase Flow
+2025-08-01 17:11:37,992 - [MainThread] - INFO - 🔸 STEP: Navigate to homepage
+2025-08-01 17:11:37,992 - [MainThread] - INFO - Navigating to homepage
+2025-08-01 17:11:38,008 - [MainThread] - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x61144aa342ca <unknown>
+#1 0x61144a4db3a3 <unknown>
+#2 0x61144a51e69f <unknown>
+#3 0x61144a552ac6 <unknown>
+#4 0x61144a54d5c6 <unknown>
+#5 0x61144a54c705 <unknown>
+#6 0x61144a4a33d8 <unknown>
+#7 0x61144a9f92ab <unknown>
+#8 0x61144a9fd0b9 <unknown>
+#9 0x61144a9e0139 <unknown>
+#10 0x61144a9fdc68 <unknown>
+#11 0x61144a9c460f <unknown>
+#12 0x61144a4a11f2 <unknown>
+#13 0x7c9ffa42a1ca <unknown>
+#14 0x7c9ffa42a28b __libc_start_main
+#15 0x61144a468b2a _start
+
+2025-08-01 17:11:38,008 - [MainThread] - INFO - ✅ TEST COMPLETED: Complete Purchase Flow - FAILED
+2025-08-01 17:11:38,008 - [MainThread] - ERROR - ❌ RETRY 17 - FAILED AGAIN
+2025-08-01 17:11:38,008 - [MainThread] - INFO - 
+=== RETRY 18/20 (Original Run #18) ===
+2025-08-01 17:11:38,008 - [MainThread] - INFO - 🧪 STARTING TEST: Complete Purchase Flow
+2025-08-01 17:11:38,008 - [MainThread] - INFO - 🔸 STEP: Navigate to homepage
+2025-08-01 17:11:38,008 - [MainThread] - INFO - Navigating to homepage
+2025-08-01 17:11:38,021 - [MainThread] - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x61144aa342ca <unknown>
+#1 0x61144a4db3a3 <unknown>
+#2 0x61144a51e69f <unknown>
+#3 0x61144a552ac6 <unknown>
+#4 0x61144a54d5c6 <unknown>
+#5 0x61144a54c705 <unknown>
+#6 0x61144a4a33d8 <unknown>
+#7 0x61144a9f92ab <unknown>
+#8 0x61144a9fd0b9 <unknown>
+#9 0x61144a9e0139 <unknown>
+#10 0x61144a9fdc68 <unknown>
+#11 0x61144a9c460f <unknown>
+#12 0x61144a4a11f2 <unknown>
+#13 0x7c9ffa42a1ca <unknown>
+#14 0x7c9ffa42a28b __libc_start_main
+#15 0x61144a468b2a _start
+
+2025-08-01 17:11:38,021 - [MainThread] - INFO - ✅ TEST COMPLETED: Complete Purchase Flow - FAILED
+2025-08-01 17:11:38,021 - [MainThread] - ERROR - ❌ RETRY 18 - FAILED AGAIN
+2025-08-01 17:11:38,022 - [MainThread] - INFO - 
+=== RETRY 19/20 (Original Run #19) ===
+2025-08-01 17:11:38,022 - [MainThread] - INFO - 🧪 STARTING TEST: Complete Purchase Flow
+2025-08-01 17:11:38,022 - [MainThread] - INFO - 🔸 STEP: Navigate to homepage
+2025-08-01 17:11:38,022 - [MainThread] - INFO - Navigating to homepage
+2025-08-01 17:11:38,035 - [MainThread] - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x61144aa342ca <unknown>
+#1 0x61144a4db3a3 <unknown>
+#2 0x61144a51e69f <unknown>
+#3 0x61144a552ac6 <unknown>
+#4 0x61144a54d5c6 <unknown>
+#5 0x61144a54c705 <unknown>
+#6 0x61144a4a33d8 <unknown>
+#7 0x61144a9f92ab <unknown>
+#8 0x61144a9fd0b9 <unknown>
+#9 0x61144a9e0139 <unknown>
+#10 0x61144a9fdc68 <unknown>
+#11 0x61144a9c460f <unknown>
+#12 0x61144a4a11f2 <unknown>
+#13 0x7c9ffa42a1ca <unknown>
+#14 0x7c9ffa42a28b __libc_start_main
+#15 0x61144a468b2a _start
+
+2025-08-01 17:11:38,035 - [MainThread] - INFO - ✅ TEST COMPLETED: Complete Purchase Flow - FAILED
+2025-08-01 17:11:38,036 - [MainThread] - ERROR - ❌ RETRY 19 - FAILED AGAIN
+2025-08-01 17:11:38,036 - [MainThread] - INFO - 
+=== RETRY 20/20 (Original Run #20) ===
+2025-08-01 17:11:38,036 - [MainThread] - INFO - 🧪 STARTING TEST: Complete Purchase Flow
+2025-08-01 17:11:38,036 - [MainThread] - INFO - 🔸 STEP: Navigate to homepage
+2025-08-01 17:11:38,036 - [MainThread] - INFO - Navigating to homepage
+2025-08-01 17:11:38,048 - [MainThread] - ERROR - Error during single automation: Message: invalid session id
+Stacktrace:
+#0 0x61144aa342ca <unknown>
+#1 0x61144a4db3a3 <unknown>
+#2 0x61144a51e69f <unknown>
+#3 0x61144a552ac6 <unknown>
+#4 0x61144a54d5c6 <unknown>
+#5 0x61144a54c705 <unknown>
+#6 0x61144a4a33d8 <unknown>
+#7 0x61144a9f92ab <unknown>
+#8 0x61144a9fd0b9 <unknown>
+#9 0x61144a9e0139 <unknown>
+#10 0x61144a9fdc68 <unknown>
+#11 0x61144a9c460f <unknown>
+#12 0x61144a4a11f2 <unknown>
+#13 0x7c9ffa42a1ca <unknown>
+#14 0x7c9ffa42a28b __libc_start_main
+#15 0x61144a468b2a _start
+
+2025-08-01 17:11:38,048 - [MainThread] - INFO - ✅ TEST COMPLETED: Complete Purchase Flow - FAILED
+2025-08-01 17:11:38,048 - [MainThread] - ERROR - ❌ RETRY 20 - FAILED AGAIN
+2025-08-01 17:11:38,055 - [MainThread] - INFO - 🌐 Sequential HTML report generated: sequential_allure_report.html
+2025-08-01 17:11:38,055 - [MainThread] - INFO - 
+=== FINAL SUMMARY ===
+2025-08-01 17:11:38,055 - [MainThread] - INFO - Total Successful: 0
+2025-08-01 17:11:38,055 - [MainThread] - INFO - Total Failed: 20
+2025-08-01 17:11:38,055 - [MainThread] - INFO - Success Rate: 0.0%
+2025-08-01 17:11:38,055 - [MainThread] - INFO - Retried Tests: 20
+2025-08-01 17:11:38,099 - [MainThread] - INFO - Browser closed
+2025-08-01 17:11:38,100 - [MainThread] - INFO - 📊 Allure-style report generated: allure-results-MainThread/test_results.json
+2025-08-01 17:11:38,287 - [MainThread] - INFO - 🌐 Opening report in browser: /media/white-devil/Extended/Automation/sequential_allure_report.html
